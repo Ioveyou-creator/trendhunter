@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-28T04:07:09+00:00",
+  "generated_at": "2026-11-29T03:15:05+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-11-28T03:56:14+00:00"
+      "fetched_at": "2026-11-29T03:03:41+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 429, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 429, r/funkopop: HTTP 404, r/lego: HTTP 404, r/Sneakers: HTTP 429, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 404",
-      "fetched_at": "2026-11-28T04:07:09+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 429, r/funkopop: HTTP 404, r/lego: HTTP 404, r/Sneakers: HTTP 429, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 404",
+      "fetched_at": "2026-11-29T03:15:05+00:00"
     },
     "events": {
       "ok": true,
       "count": 2,
       "error": null,
-      "fetched_at": "2026-11-28T04:07:09+00:00"
+      "fetched_at": "2026-11-29T03:15:05+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 65,
       "reasons": [
-        "이벤트 D-27 (2026-12-25), 지금 준비할 때"
+        "이벤트 D-26 (2026-12-25), 지금 준비할 때"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 27,
+        "days_left": 26,
         "prep_by": "2026-11-25",
         "status": "prepare_now"
       },
@@ -65,7 +65,7 @@
       "category": "season",
       "score": 20,
       "reasons": [
-        "이벤트 D-2 (2026-11-30), 배송 시간 부족"
+        "이벤트 D-1 (2026-11-30), 배송 시간 부족"
       ],
       "sources": [
         "events"
@@ -79,7 +79,7 @@
       ],
       "event": {
         "date": "2026-11-30",
-        "days_left": 2,
+        "days_left": 1,
         "prep_by": "2026-11-02",
         "status": "too_late"
       },
@@ -92,8 +92,8 @@
       },
       "trend": {
         "status": "same",
-        "prev_rank": 4,
-        "rank_change": 2,
+        "prev_rank": 2,
+        "rank_change": 0,
         "streak": 15
       }
     }
@@ -103,7 +103,7 @@
       "name": "Cyber Monday",
       "category": "season",
       "date": "2026-11-30",
-      "days_left": 2,
+      "days_left": 1,
       "prep_by": "2026-11-02",
       "lead_days": 28,
       "status": "too_late",
@@ -121,7 +121,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 27,
+      "days_left": 26,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "prepare_now",
@@ -139,116 +139,101 @@
   ],
   "other_trends": [
     {
-      "keyword": "what time is the parade tomorrow",
-      "traffic_label": "2000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=what+time+is+the+parade+tomorrow&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=what+time+is+the+parade+tomorrow",
-        "naver": "https://search.shopping.naver.com/search/all?query=what+time+is+the+parade+tomorrow"
-      }
-    },
-    {
-      "keyword": "collin sexton",
+      "keyword": "the rookie north",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=collin+sexton&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=collin+sexton",
-        "naver": "https://search.shopping.naver.com/search/all?query=collin+sexton"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=the+rookie+north&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=the+rookie+north",
+        "naver": "https://search.shopping.naver.com/search/all?query=the+rookie+north"
       }
     },
     {
-      "keyword": "ryan yarbrough",
+      "keyword": "jey uso",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ryan+yarbrough&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ryan+yarbrough",
-        "naver": "https://search.shopping.naver.com/search/all?query=ryan+yarbrough"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jey+uso&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jey+uso",
+        "naver": "https://search.shopping.naver.com/search/all?query=jey+uso"
       }
     },
     {
-      "keyword": "scoot henderson",
+      "keyword": "hunting wives season 3",
+      "traffic_label": "1000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=hunting+wives+season+3&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=hunting+wives+season+3",
+        "naver": "https://search.shopping.naver.com/search/all?query=hunting+wives+season+3"
+      }
+    },
+    {
+      "keyword": "myles turner",
+      "traffic_label": "1000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=myles+turner&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=myles+turner",
+        "naver": "https://search.shopping.naver.com/search/all?query=myles+turner"
+      }
+    },
+    {
+      "keyword": "demond williams",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=scoot+henderson&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=scoot+henderson",
-        "naver": "https://search.shopping.naver.com/search/all?query=scoot+henderson"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=demond+williams&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=demond+williams",
+        "naver": "https://search.shopping.naver.com/search/all?query=demond+williams"
       }
     },
     {
-      "keyword": "mockingjay part 1",
+      "keyword": "ice",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=mockingjay+part+1&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=mockingjay+part+1",
-        "naver": "https://search.shopping.naver.com/search/all?query=mockingjay+part+1"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ice&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ice",
+        "naver": "https://search.shopping.naver.com/search/all?query=ice"
       }
     },
     {
-      "keyword": "jake laravia",
+      "keyword": "lakenheath",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jake+laravia&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jake+laravia",
-        "naver": "https://search.shopping.naver.com/search/all?query=jake+laravia"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=lakenheath&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=lakenheath",
+        "naver": "https://search.shopping.naver.com/search/all?query=lakenheath"
       }
     },
     {
-      "keyword": "memphis grizzlies vs timberwolves match player stats",
-      "traffic_label": "200+",
+      "keyword": "pascal siakam",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=memphis+grizzlies+vs+timberwolves+match+player+stats&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=memphis+grizzlies+vs+timberwolves+match+player+stats",
-        "naver": "https://search.shopping.naver.com/search/all?query=memphis+grizzlies+vs+timberwolves+match+player+stats"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pascal+siakam&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=pascal+siakam",
+        "naver": "https://search.shopping.naver.com/search/all?query=pascal+siakam"
       }
     },
     {
-      "keyword": "rsl",
-      "traffic_label": "200+",
+      "keyword": "946 wwe",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=rsl&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=rsl",
-        "naver": "https://search.shopping.naver.com/search/all?query=rsl"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=946+wwe&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=946+wwe",
+        "naver": "https://search.shopping.naver.com/search/all?query=946+wwe"
       }
     },
     {
-      "keyword": "northeastern vs northwestern",
-      "traffic_label": "200+",
+      "keyword": "kel'el ware",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=northeastern+vs+northwestern&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=northeastern+vs+northwestern",
-        "naver": "https://search.shopping.naver.com/search/all?query=northeastern+vs+northwestern"
-      }
-    },
-    {
-      "keyword": "golden state warriors vs portland trail blazers match player stats",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=golden+state+warriors+vs+portland+trail+blazers+match+player+stats&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=golden+state+warriors+vs+portland+trail+blazers+match+player+stats",
-        "naver": "https://search.shopping.naver.com/search/all?query=golden+state+warriors+vs+portland+trail+blazers+match+player+stats"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=kel%27el+ware&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=kel%27el+ware",
+        "naver": "https://search.shopping.naver.com/search/all?query=kel%27el+ware"
       }
     }
   ],
-  "date": "2026-11-28",
-  "dropped": [
-    {
-      "id": "9f80e3750f",
-      "title": "t mobile black friday deals",
-      "query": "t mobile black friday deals",
-      "score": 54,
-      "rank": 2
-    },
-    {
-      "id": "d076c6152a",
-      "title": "Black Friday",
-      "query": "black friday deals",
-      "score": 30,
-      "rank": 3
-    }
-  ],
+  "date": "2026-11-29",
+  "dropped": [],
   "history": {
-    "date": "2026-11-28",
-    "previous_date": "2026-11-27",
+    "date": "2026-11-29",
+    "previous_date": "2026-11-28",
     "new_count": 0
   }
 }
