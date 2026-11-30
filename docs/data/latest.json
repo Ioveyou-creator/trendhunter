@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-29T03:15:05+00:00",
+  "generated_at": "2026-11-30T03:39:42+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-11-29T03:03:41+00:00"
+      "fetched_at": "2026-11-30T03:28:21+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 429, r/funkopop: HTTP 404, r/lego: HTTP 404, r/Sneakers: HTTP 429, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 404",
-      "fetched_at": "2026-11-29T03:15:05+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
+      "fetched_at": "2026-11-30T03:39:42+00:00"
     },
     "events": {
       "ok": true,
       "count": 2,
       "error": null,
-      "fetched_at": "2026-11-29T03:15:05+00:00"
+      "fetched_at": "2026-11-30T03:39:42+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 65,
       "reasons": [
-        "이벤트 D-26 (2026-12-25), 지금 준비할 때"
+        "이벤트 D-25 (2026-12-25), 지금 준비할 때"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 26,
+        "days_left": 25,
         "prep_by": "2026-11-25",
         "status": "prepare_now"
       },
@@ -65,7 +65,7 @@
       "category": "season",
       "score": 20,
       "reasons": [
-        "이벤트 D-1 (2026-11-30), 배송 시간 부족"
+        "이벤트 D-0 (2026-11-30), 배송 시간 부족"
       ],
       "sources": [
         "events"
@@ -79,7 +79,7 @@
       ],
       "event": {
         "date": "2026-11-30",
-        "days_left": 1,
+        "days_left": 0,
         "prep_by": "2026-11-02",
         "status": "too_late"
       },
@@ -103,7 +103,7 @@
       "name": "Cyber Monday",
       "category": "season",
       "date": "2026-11-30",
-      "days_left": 1,
+      "days_left": 0,
       "prep_by": "2026-11-02",
       "lead_days": 28,
       "status": "too_late",
@@ -121,7 +121,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 26,
+      "days_left": 25,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "prepare_now",
@@ -139,101 +139,101 @@
   ],
   "other_trends": [
     {
-      "keyword": "the rookie north",
-      "traffic_label": "1000+",
+      "keyword": "shane bieber",
+      "traffic_label": "5000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=the+rookie+north&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=the+rookie+north",
-        "naver": "https://search.shopping.naver.com/search/all?query=the+rookie+north"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=shane+bieber&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=shane+bieber",
+        "naver": "https://search.shopping.naver.com/search/all?query=shane+bieber"
       }
     },
     {
-      "keyword": "jey uso",
-      "traffic_label": "1000+",
+      "keyword": "cruz azul",
+      "traffic_label": "5000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jey+uso&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jey+uso",
-        "naver": "https://search.shopping.naver.com/search/all?query=jey+uso"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=cruz+azul&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=cruz+azul",
+        "naver": "https://search.shopping.naver.com/search/all?query=cruz+azul"
       }
     },
     {
-      "keyword": "hunting wives season 3",
-      "traffic_label": "1000+",
+      "keyword": "la mansion vip tabla",
+      "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=hunting+wives+season+3&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=hunting+wives+season+3",
-        "naver": "https://search.shopping.naver.com/search/all?query=hunting+wives+season+3"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=la+mansion+vip+tabla&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=la+mansion+vip+tabla",
+        "naver": "https://search.shopping.naver.com/search/all?query=la+mansion+vip+tabla"
       }
     },
     {
-      "keyword": "myles turner",
-      "traffic_label": "1000+",
+      "keyword": "klint kubiak",
+      "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=myles+turner&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=myles+turner",
-        "naver": "https://search.shopping.naver.com/search/all?query=myles+turner"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=klint+kubiak&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=klint+kubiak",
+        "naver": "https://search.shopping.naver.com/search/all?query=klint+kubiak"
       }
     },
     {
-      "keyword": "demond williams",
+      "keyword": "browns new stadium",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=demond+williams&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=demond+williams",
-        "naver": "https://search.shopping.naver.com/search/all?query=demond+williams"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=browns+new+stadium&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=browns+new+stadium",
+        "naver": "https://search.shopping.naver.com/search/all?query=browns+new+stadium"
       }
     },
     {
-      "keyword": "ice",
+      "keyword": "hugo camberos",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ice&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ice",
-        "naver": "https://search.shopping.naver.com/search/all?query=ice"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=hugo+camberos&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=hugo+camberos",
+        "naver": "https://search.shopping.naver.com/search/all?query=hugo+camberos"
       }
     },
     {
-      "keyword": "lakenheath",
-      "traffic_label": "500+",
+      "keyword": "sam elliott",
+      "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=lakenheath&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=lakenheath",
-        "naver": "https://search.shopping.naver.com/search/all?query=lakenheath"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=sam+elliott&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=sam+elliott",
+        "naver": "https://search.shopping.naver.com/search/all?query=sam+elliott"
       }
     },
     {
-      "keyword": "pascal siakam",
-      "traffic_label": "500+",
+      "keyword": "partidos de liga mx",
+      "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pascal+siakam&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=pascal+siakam",
-        "naver": "https://search.shopping.naver.com/search/all?query=pascal+siakam"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=partidos+de+liga+mx&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=partidos+de+liga+mx",
+        "naver": "https://search.shopping.naver.com/search/all?query=partidos+de+liga+mx"
       }
     },
     {
-      "keyword": "946 wwe",
-      "traffic_label": "500+",
+      "keyword": "robert wagner",
+      "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=946+wwe&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=946+wwe",
-        "naver": "https://search.shopping.naver.com/search/all?query=946+wwe"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=robert+wagner&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=robert+wagner",
+        "naver": "https://search.shopping.naver.com/search/all?query=robert+wagner"
       }
     },
     {
-      "keyword": "kel'el ware",
-      "traffic_label": "500+",
+      "keyword": "ian happ",
+      "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=kel%27el+ware&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=kel%27el+ware",
-        "naver": "https://search.shopping.naver.com/search/all?query=kel%27el+ware"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ian+happ&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ian+happ",
+        "naver": "https://search.shopping.naver.com/search/all?query=ian+happ"
       }
     }
   ],
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "dropped": [],
   "history": {
-    "date": "2026-11-29",
-    "previous_date": "2026-11-28",
+    "date": "2026-11-30",
+    "previous_date": "2026-11-29",
     "new_count": 0
   }
 }

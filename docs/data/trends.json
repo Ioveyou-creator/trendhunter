@@ -1,247 +1,242 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-11-29T03:03:41+00:00",
+  "fetched_at": "2026-11-30T03:28:21+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "the rookie north",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Sat, 28 Nov 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIFTxgLnqDGQXyp6vNSzeRaqkRNxfSv8BPH-5ZVqib-o_d248yqJBWRlg8p1o",
+      "keyword": "shane bieber",
+      "traffic": 5000,
+      "traffic_label": "5000+",
+      "pub_date": "Sun, 29 Nov 2026 18:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFB_owAIep4Mdps8eM2t6l6fkNA8eQvqBRnZWvEjz1RlroPySdhv5YVbaVKoI",
       "news": [
         {
-          "title": "Hit TV show spinoff spotted filming in downtown Vancouver",
-          "url": "https://dailyhive.com/vancouver/the-rookie-north-filming-vancouver",
-          "source": "Daily Hive"
+          "title": "Padres To Sign Shane Bieber",
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
+          "source": "MLB Trade Rumors"
         },
         {
-          "title": "The Rookie's Expansion Series Officially Caps Off 2026 With The Best News",
-          "url": "https://screenrant.com/the-rookie-north-season-1-production-wrap-best-news/",
-          "source": "ScreenRant"
+          "title": "Report: Former Blue Jay Shane Bieber agrees to deal with Padres",
+          "url": "https://www.sportsnet.ca/mlb/article/report-former-blue-jay-shane-bieber-agrees-to-deal-with-padres/",
+          "source": "Sportsnet.ca"
         },
         {
-          "title": "The Rookie: North - Season 1 - Promo",
-          "url": "https://www.flicks.com.au/trailer/the-rookie-north-season-1/50567/tv/",
-          "source": "Flicks.com.au"
+          "title": "Shane Bieber reportedly signs with the Padres",
+          "url": "https://www.mlb.com/video/shane-bieber-reportedly-signs-with-the-padres",
+          "source": "MLB.com"
         }
       ]
     },
     {
-      "keyword": "jey uso",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Sat, 28 Nov 2026 18:30:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3HbwxB4aY48RRaTOvkT3PP0kut9ccB2IsMVTaGFmtv4s_8GQxxHvXpLiyh9Q",
+      "keyword": "cruz azul",
+      "traffic": 5000,
+      "traffic_label": "5000+",
+      "pub_date": "Sun, 29 Nov 2026 18:50:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNwxAzO3F-jLnX3i-A4BSe_clxyll5UHh_DtvtDZsie1OSjRshN4RxH6t5gSg",
       "news": [
         {
-          "title": "WATCH: Jey Uso & Jaida Parker Spotted Kissing Before 946 vs. Bloodline at Survivor Series",
-          "url": "https://www.yahoo.com/entertainment/articles/watch-jey-uso-jaida-parker-023827335.html",
-          "source": "Yahoo"
+          "title": "Cruz Azul vs. León - Live Score - November 29, 2026",
+          "url": "https://www.foxsports.com/soccer/liga-mx-cruz-azul-vs-leon-nov-29-2026-game-boxscore-1120025",
+          "source": "FOX Sports"
         },
         {
-          "title": "Are Jey Uso & Jaida Parker Dating Each Other? Here's Everything You Need to Know Behind the Scenes",
-          "url": "https://athlonsports.com/wrestling/are-jey-uso-jaida-parker-dating-heres-everything-you-need-to-know",
+          "title": "Cruz Azul run riot as León’s Liga MX playoff hopes hang by a thread",
+          "url": "https://en.as.com/soccer/cruz-azul-run-riot-as-leons-liga-mx-playoff-hopes-hang-by-a-thread-f202611-n/",
+          "source": "Diario AS"
+        },
+        {
+          "title": "Club León vs. Cruz Azul Lineups, Live Stream, How & Where to Watch Liga MX Liguilla on TV",
+          "url": "https://athlonsports.com/soccer/club-leon-vs-cruz-azul-lineups-live-stream-how-where-to-watch-liga-mx-liguilla-on-tv",
           "source": "Athlon Sports"
-        },
-        {
-          "title": "Jey Uso Defends Privacy After Video of Him Kissing Jaida Parker Surfaces Online",
-          "url": "https://www.aol.com/articles/jey-uso-defends-privacy-video-184417000.html",
-          "source": "AOL.com"
         }
       ]
     },
     {
-      "keyword": "hunting wives season 3",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Sat, 28 Nov 2026 18:30:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnLQa_fR8Bc-R9WC9mbNEDfX_c_xGd7XMyrr8ZX3DUzngn0ox52WN08HuB5Ao",
+      "keyword": "la mansion vip tabla",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Sun, 29 Nov 2026 19:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS15MqV3o_M7hevqc3hRHo63QvMIUzliZQyXr7pR7aj2opR6GyhcuKu4LpFCAw",
       "news": [
         {
-          "title": "The Hunting Wives Season 2 Ending Explained: What Happens to Sophie and Margo?",
-          "url": "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-ending-explained",
-          "source": "Netflix"
+          "title": "La Mansión VIP: así va la tabla de posiciones; Bellakath y La Cukis pasan a la final",
+          "url": "https://www.milenio.com/espectaculos/television/la-mansion-vip-tabla-posiciones-bellakath-cukis-final",
+          "source": "Milenio"
         },
         {
-          "title": "‘The Hunting Wives’ star-crossed lovers return for murder, mayhem and twists in Season 2",
-          "url": "https://www.latimes.com/entertainment-arts/tv/story/2026-11-27/the-hunting-wives-season-2-malin-akerman-brittany-snow",
-          "source": "Los Angeles Times"
+          "title": "¿Cómo van las votaciones de La Mansión VIP hoy 29 de noviembre 2026?",
+          "url": "https://www.razon.com.mx/entretenimiento/2026/11/29/como-van-las-votaciones-de-la-mansion-vip-hoy-29-de-noviembre-2026/",
+          "source": "La Razón de México"
         },
         {
-          "title": "What 'The Hunting Wives' Understands About How to Make Addictive TV",
-          "url": "https://time.com/article/2026/11/26/what-makes-the-hunting-wives-addictive-tv/",
-          "source": "Time Magazine"
+          "title": "La Mansión VIP 2026: ¿Quiénes son las participantes que ya tienen su lugar en la gran final?",
+          "url": "https://www.debate.com.mx/tendencias/la-mansion-vip-2026-quienes-son-las-participantes-que-ya-tienen-su-lugar-en-la-gran-final-20261128-0146.html",
+          "source": "Debate"
         }
       ]
     },
     {
-      "keyword": "myles turner",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Sat, 28 Nov 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-KwG03sKXXZ3yLPyHCwHn8CLGg0xEkxuMihxiuZAHKVQCJKisFoKRyZEPPxk",
+      "keyword": "klint kubiak",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Sun, 29 Nov 2026 18:50:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSd1U7AVsJy9PwuK5i8oKZgp8O80wREgRqUIx3As8f7leRyPeSt-j6P5FVfcDI",
       "news": [
         {
-          "title": "Myles Turner (knee) will not return Saturday",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/myles-turner-knee-will-not-return-saturday",
-          "source": "NBC Sports"
+          "title": "Kubiak Drops Brutal News for Raider Nation Before Browns Clash",
+          "url": "https://www.si.com/nfl/raiders/onsi/las-vegas-kubiak-drops-brutal-news-nation-before-browns-clash",
+          "source": "Sports Illustrated"
         },
         {
-          "title": "Bucks' Kyle Kuzma: Cleared from injury report",
-          "url": "https://www.cbssports.com/fantasy/basketball/news/bucks-kyle-kuzma-cleared-from-injury-report/",
-          "source": "CBS Sports"
-        },
-        {
-          "title": "Bucks vs. Trail Blazers Injury Report Lists Five Total Starters",
-          "url": "https://ca.sports.yahoo.com/news/bucks-vs-trail-blazers-injury-225345243.html",
-          "source": "Yahoo"
-        }
-      ]
-    },
-    {
-      "keyword": "demond williams",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sat, 28 Nov 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvjbSwwBotSrcENPGHiQdRNc2E7uTLIEANc1EgA1Aaz58xzrSNZaIfnNncOx8",
-      "news": [
-        {
-          "title": "Williams Jr. finds Roebuck to put Huskies ahead",
-          "url": "https://www.nbcsports.com/watch/college-football/demond-williams-jr-finds-dezmen-roebuck-to-put-huskies-ahead",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "Williams Jr. finds Roebuck to put Huskies ahead",
-          "url": "https://sports.yahoo.com/general/videos/williams-jr-finds-roebuck-put-014522884.html",
+          "title": "Raiders injury update: Is Quay Walker playing in Week 12?",
+          "url": "https://sports.yahoo.com/nfl/articles/raiders-injury-quay-walker-playing-205816373.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Photos: Washington Huskies take on Oregon Ducks",
-          "url": "https://www.seattletimes.com/sports/washington-huskies-football/photos-washington-huskies-take-on-oregon-ducks-2/",
-          "source": "The Seattle Times"
+          "title": "Raiders Made Eight Roster Moves",
+          "url": "https://nfltraderumors.co/raiders-made-eight-roster-moves/",
+          "source": "NFLTradeRumors.co"
         }
       ]
     },
     {
-      "keyword": "ice",
+      "keyword": "browns new stadium",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Sat, 28 Nov 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQj980Z3VFj0awpWECZMD0wcWwOo48FnMkzdyUoRb1bRbfogXuktnnRwDJzCpU",
+      "pub_date": "Sun, 29 Nov 2026 19:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7w9sSrpfF3JMpwD_QjGi1MOsWAX1UKBzfDD742KtdcjCtaSUtGF9DnckU7OY",
       "news": [
         {
-          "title": "US civil rights group challenges ICE subpoenas as attack on speech",
-          "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech",
-          "source": "Al Jazeera"
+          "title": "Sister Cities: Cleveland’s New Football Stadium Leaves Empty Lakefront Site",
+          "url": "https://chicagoyimby.com/2026/11/sister-cities-clevelands-new-football-stadium-leaves-empty-lakefront-site.html",
+          "source": "Chicago YIMBY"
         },
         {
-          "title": "Trump admin sued over bid to unmask ICE critics, including one who wrote 'I want to kill ICE'",
-          "url": "https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice",
-          "source": "Fox News"
+          "title": "New Browns stadium digs deep",
+          "url": "https://neo-trans.blog/2026/11/27/new-browns-stadium-digs-deep/",
+          "source": "NEOtrans"
         },
         {
-          "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
-          "url": "https://www.wsbradio.com/news/politics/aclu-seeks-court/E3PRWKCOMI3PRNESKBEMMGXMLQ/",
-          "source": "95.5 WSB"
+          "title": "I-Team: Brook Park officials go to court to get land needed for new Browns stadium project",
+          "url": "https://fox8.com/news/i-team/i-team-brook-park-officials-go-to-court-to-get-land-needed-for-new-browns-stadium-project/",
+          "source": "FOX 8 News"
         }
       ]
     },
     {
-      "keyword": "lakenheath",
+      "keyword": "hugo camberos",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Sat, 28 Nov 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1pPqHcCrjxc6pZtxpc2ELxug3gCMsN2ydHC-hYsb3KYXrtjuEuHsaNYAiaTA",
+      "pub_date": "Sun, 29 Nov 2026 19:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSty3ATr9DpRBR7bGQ0v_5vWujpCKGsJrUcrNQj0d-hqCuGD7TVkTrsl8zGSLQ",
       "news": [
         {
-          "title": "US military repelled drones at RAF base",
-          "url": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
-          "source": "Financial Times"
+          "title": "Noticias de Chivas HOY: Hugo Camberos, Cade Cowell, Oussama Idrissi y Benjamín Mora",
+          "url": "https://chivaspasion.bolavip.com/noticias/noticias-de-chivas-hoy-28-de-noviembre-hugo-camberos-cade-cowell-oussama-idrissi-gabriel-milito-y-benjamin-mora-ad1ow9L59LOC",
+          "source": "Rebaño Pasión"
         },
         {
-          "title": "US forces reportedly repel suspected Iranian drone incursion at British air base",
-          "url": "https://www.foxnews.com/world/us-forces-repel-suspected-iranian-drone-incursion-british-air-base",
-          "source": "Fox News"
+          "title": "Afición de Chivas se lanza contra Milito por borrar a Hugo Camberos",
+          "url": "https://cronicadelpoder.com/2026/11/28/aficion-de-chivas-se-lanza-contra-milito-por-borrar-a-hugo-camberos/",
+          "source": "Crónica del Poder"
         },
         {
-          "title": "U.S. repelled drone incursion at British air base",
-          "url": "https://www.washingtonpost.com/world/2026/11/28/us-military-repelled-drone-incursion-british-air-base/",
-          "source": "The Washington Post"
+          "title": "Aficionados de Chivas piden la entrada de Camberos",
+          "url": "https://www.record.com.mx/video/aficionados-de-chivas-piden-la-entrada-de-camberos-2026112702364462743",
+          "source": "Récord"
         }
       ]
     },
     {
-      "keyword": "pascal siakam",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sat, 28 Nov 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo",
+      "keyword": "sam elliott",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Sun, 29 Nov 2026 19:10:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIZOBXYRf1-pUUAqXiSQogh6S8sXsECv_9O8nVaRWKfcwBl-q4NNC56uUTeRg",
       "news": [
         {
-          "title": "Pacers' Pascal Siakam: Struggles mightily in blowout loss",
-          "url": "https://www.cbssports.com/fantasy/basketball/news/pacers-pascal-siakam-struggles-mightily-in-blowout-loss/",
-          "source": "CBS Sports"
+          "title": "The 6 Most Bingeable Western Series You Can Finish in a Weekend",
+          "url": "https://collider.com/most-bingeable-western-shows/",
+          "source": "Collider"
         },
         {
-          "title": "Pascal Siakam struggles in loss to 76ers",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/pascal-siakam-struggles-in-loss-to-76ers",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "Pascal Siakam News: Struggles mightily in blowout loss",
-          "url": "https://www.rotowire.com/basketball/headlines/pascal-siakam-news-struggles-mightily-in-blowout-loss-541330",
-          "source": "RotoWire"
+          "title": "Why Landman star Sam Elliott's wife once filed a restraining order against their only daughter",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/why-landman-star-sam-elliotts-165353610.html",
+          "source": "Yahoo"
         }
       ]
     },
     {
-      "keyword": "946 wwe",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sat, 28 Nov 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt0oYGus-ps7U6_bR9XzX-1jiXFUt2FTaWKZYPIuHNdk-l7J0gV4ifeiz0Ecc",
+      "keyword": "partidos de liga mx",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Sun, 29 Nov 2026 19:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPCPaKXk8bc1Vdk7sKBNwZMYkf74_SPO-hsW7Sd3ZjQdlfRrjQ-7snP1MAKxg",
       "news": [
         {
-          "title": "Will Naomi Return at WWE Survivor Series to Help The Bloodline Against 946?",
-          "url": "https://athlonsports.com/wrestling/will-naomi-return-wwe-survivor-series-help-bloodline-946",
-          "source": "Athlon Sports"
+          "title": "Así son las posibles combinaciones para las Semifinales",
+          "url": "https://www.tudn.com/futbol/liga-mx/liguilla-liga-mx-asi-son-las-posibles-combinaciones-para-los-partidos-de-semifinales",
+          "source": "TUDN"
         },
         {
-          "title": "Jacob Fatu, Becky Lynch and Most Likely Heel and Face Turns at WWE Survivor Series: WarGames 2026",
-          "url": "https://bleacherreport.com/articles/25535848-jacob-fatu-becky-lynch-and-most-likely-heel-and-face-turns-wwe-survivor-series-wargames-2026",
-          "source": "Bleacher Report"
+          "title": "Semifinales Liga MX Apertura 2026: Equipos clasificados y cruces AL MOMENTO",
+          "url": "https://www.mediotiempo.com/futbol/liga-mx/semifinales-liga-mx-apertura-2026-clasificados-y-cruces-al-momento",
+          "source": "Mediotiempo"
         },
         {
-          "title": "The 946 vow to take everything from The Bloodline: Raw highlights, Nov. 23, 2026",
-          "url": "https://www.wwe.com/videos/the-946-vow-to-take-everything-from-the-bloodline-raw-highlights-nov-23-2026",
-          "source": "WWE"
+          "title": "Las posibles semifinales del Apertura 2026 dependiendo del Chivas vs Pachuca",
+          "url": "https://www.si.com/es-us/las-posibles-semifinales-del-apertura-2026-dependiendo-del-chivas-vs-pachuca",
+          "source": "Sports Illustrated"
         }
       ]
     },
     {
-      "keyword": "kel'el ware",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sat, 28 Nov 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7SctwXAU_JU39cN-nQsnwfYgHHo3Gt7kgiTImJy792y8ppvkgmCD7XuQVezU",
+      "keyword": "robert wagner",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Sun, 29 Nov 2026 19:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlOJo9GAxEWE5Z-4jMTEXufUpWP6r9GdWKGvoniEwZ-_P_-9WMwLf-h9chc5g",
       "news": [
         {
-          "title": "Bucks' Kel'el Ware: Dominates glass in loss",
-          "url": "https://www.cbssports.com/fantasy/basketball/news/bucks-kelel-ware-dominates-glass-in-loss/",
-          "source": "CBS Sports"
+          "title": "Hart to Hart star Robert Wagner, 96, makes emotional confession about late wife Natalie Wood 45 years after her tragic death",
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/hart-hart-star-robert-wagner-011545430.html",
+          "source": "Yahoo"
         },
         {
-          "title": "Dunk by Kel'el Ware",
-          "url": "https://www.nba.com/watch/video/dunk-by-kelel-ware-31",
-          "source": "NBA.com"
+          "title": "Robert Wagner Remembers Natalie Wood on the 45th Anniversary of Her Death",
+          "url": "https://people.com/robert-wagner-remembers-natalie-wood-on-45th-anniversary-of-her-death-12274718",
+          "source": "People.com"
         },
         {
-          "title": "Kel'el Ware gets the basket plus the foul",
-          "url": "https://www.espn.in/video/clip/_/id/50600682/kelel-ware-gets-basket-plus-foul",
-          "source": "ESPN India"
+          "title": "From Natalie Wood to Sridevi: Mysterious deaths of film stars",
+          "url": "https://mediaindia.eu/tv-video/from-natalie-wood-to-sridevi-mysterious-deaths-of-film-stars/",
+          "source": "Media India Group"
+        }
+      ]
+    },
+    {
+      "keyword": "ian happ",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Sun, 29 Nov 2026 18:50:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiHD9baQA-bduOozL4cPjVhbPLiNT7eOysFXS-Y0LJmb9ourfqjqPJgIhUg1o",
+      "news": [
+        {
+          "title": "Sato starts Cubs tenure with visits to Bulls, Blackhawks games ... with MVPCA in tow",
+          "url": "https://www.mlb.com/news/teruaki-sato-visits-bulls-blackhawks-games-with-pete-crow-armstrong",
+          "source": "MLB.com"
+        },
+        {
+          "title": "Sources: Cubs agree to 6-year, $120M deal with Japan's Teruaki Sato",
+          "url": "https://www.espn.com/mlb/story/_/id/50583163/sources-cubs-teruaki-sato-reach-6-year-120m-deal",
+          "source": "ESPN"
+        },
+        {
+          "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
+          "url": "https://www.royalsreview.com/kansas-city-royals-news/108591/kansas-city-royals-news-did-the-royals-pursue-teruaki-sato",
+          "source": "Royals Review"
         }
       ]
     }
