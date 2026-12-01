@@ -1,242 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-11-30T03:28:21+00:00",
+  "fetched_at": "2026-12-01T10:57:38+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "shane bieber",
-      "traffic": 5000,
-      "traffic_label": "5000+",
-      "pub_date": "Sun, 29 Nov 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFB_owAIep4Mdps8eM2t6l6fkNA8eQvqBRnZWvEjz1RlroPySdhv5YVbaVKoI",
-      "news": [
-        {
-          "title": "Padres To Sign Shane Bieber",
-          "url": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
-          "source": "MLB Trade Rumors"
-        },
-        {
-          "title": "Report: Former Blue Jay Shane Bieber agrees to deal with Padres",
-          "url": "https://www.sportsnet.ca/mlb/article/report-former-blue-jay-shane-bieber-agrees-to-deal-with-padres/",
-          "source": "Sportsnet.ca"
-        },
-        {
-          "title": "Shane Bieber reportedly signs with the Padres",
-          "url": "https://www.mlb.com/video/shane-bieber-reportedly-signs-with-the-padres",
-          "source": "MLB.com"
-        }
-      ]
-    },
-    {
-      "keyword": "cruz azul",
-      "traffic": 5000,
-      "traffic_label": "5000+",
-      "pub_date": "Sun, 29 Nov 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNwxAzO3F-jLnX3i-A4BSe_clxyll5UHh_DtvtDZsie1OSjRshN4RxH6t5gSg",
-      "news": [
-        {
-          "title": "Cruz Azul vs. León - Live Score - November 29, 2026",
-          "url": "https://www.foxsports.com/soccer/liga-mx-cruz-azul-vs-leon-nov-29-2026-game-boxscore-1120025",
-          "source": "FOX Sports"
-        },
-        {
-          "title": "Cruz Azul run riot as León’s Liga MX playoff hopes hang by a thread",
-          "url": "https://en.as.com/soccer/cruz-azul-run-riot-as-leons-liga-mx-playoff-hopes-hang-by-a-thread-f202611-n/",
-          "source": "Diario AS"
-        },
-        {
-          "title": "Club León vs. Cruz Azul Lineups, Live Stream, How & Where to Watch Liga MX Liguilla on TV",
-          "url": "https://athlonsports.com/soccer/club-leon-vs-cruz-azul-lineups-live-stream-how-where-to-watch-liga-mx-liguilla-on-tv",
-          "source": "Athlon Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "la mansion vip tabla",
+      "keyword": "wwe raw results",
       "traffic": 2000,
       "traffic_label": "2000+",
-      "pub_date": "Sun, 29 Nov 2026 19:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS15MqV3o_M7hevqc3hRHo63QvMIUzliZQyXr7pR7aj2opR6GyhcuKu4LpFCAw",
+      "pub_date": "Tue, 1 Dec 2026 02:30:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQka8tlR_Joclg3lwx37q7J9VDBvsvrWx9IbVdnXu99-UkTYLFJyf-GrzmoQcc",
       "news": [
         {
-          "title": "La Mansión VIP: así va la tabla de posiciones; Bellakath y La Cukis pasan a la final",
-          "url": "https://www.milenio.com/espectaculos/television/la-mansion-vip-tabla-posiciones-bellakath-cukis-final",
-          "source": "Milenio"
+          "title": "Raw results, Nov. 30, 2026: The 946 destroy Roman Reigns in brutal fashion",
+          "url": "https://www.wwe.com/shows/raw/2026-11-30",
+          "source": "WWE"
         },
         {
-          "title": "¿Cómo van las votaciones de La Mansión VIP hoy 29 de noviembre 2026?",
-          "url": "https://www.razon.com.mx/entretenimiento/2026/11/29/como-van-las-votaciones-de-la-mansion-vip-hoy-29-de-noviembre-2026/",
-          "source": "La Razón de México"
+          "title": "WWE Raw Winners, Live Grades, Reaction and Highlights After Survivor Series WarGames 2026",
+          "url": "https://bleacherreport.com/articles/25539761-wwe-raw-winners-live-grades-reaction-and-highlights-after-survivor-series-wargames-2026",
+          "source": "Bleacher Report"
         },
         {
-          "title": "La Mansión VIP 2026: ¿Quiénes son las participantes que ya tienen su lugar en la gran final?",
-          "url": "https://www.debate.com.mx/tendencias/la-mansion-vip-2026-quienes-son-las-participantes-que-ya-tienen-su-lugar-en-la-gran-final-20261128-0146.html",
-          "source": "Debate"
+          "title": "WWE Raw Results (11/30/2026): Roman Reigns Appears, Iyo Sky vs. Sol Ruca, Penta, 946, Chad Gable, More",
+          "url": "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more/",
+          "source": "Fightful"
         }
       ]
     },
     {
-      "keyword": "klint kubiak",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Sun, 29 Nov 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSd1U7AVsJy9PwuK5i8oKZgp8O80wREgRqUIx3As8f7leRyPeSt-j6P5FVfcDI",
-      "news": [
-        {
-          "title": "Kubiak Drops Brutal News for Raider Nation Before Browns Clash",
-          "url": "https://www.si.com/nfl/raiders/onsi/las-vegas-kubiak-drops-brutal-news-nation-before-browns-clash",
-          "source": "Sports Illustrated"
-        },
-        {
-          "title": "Raiders injury update: Is Quay Walker playing in Week 12?",
-          "url": "https://sports.yahoo.com/nfl/articles/raiders-injury-quay-walker-playing-205816373.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Raiders Made Eight Roster Moves",
-          "url": "https://nfltraderumors.co/raiders-made-eight-roster-moves/",
-          "source": "NFLTradeRumors.co"
-        }
-      ]
-    },
-    {
-      "keyword": "browns new stadium",
+      "keyword": "mlb",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Sun, 29 Nov 2026 19:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7w9sSrpfF3JMpwD_QjGi1MOsWAX1UKBzfDD742KtdcjCtaSUtGF9DnckU7OY",
+      "pub_date": "Tue, 1 Dec 2026 02:30:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdpng21cV0vsl4JTeJIwNENsVMgZpE9Xa6mqpilXVlErayuT_c19xPqcKEqS4",
       "news": [
         {
-          "title": "Sister Cities: Cleveland’s New Football Stadium Leaves Empty Lakefront Site",
-          "url": "https://chicagoyimby.com/2026/11/sister-cities-clevelands-new-football-stadium-leaves-empty-lakefront-site.html",
-          "source": "Chicago YIMBY"
-        },
-        {
-          "title": "New Browns stadium digs deep",
-          "url": "https://neo-trans.blog/2026/11/27/new-browns-stadium-digs-deep/",
-          "source": "NEOtrans"
-        },
-        {
-          "title": "I-Team: Brook Park officials go to court to get land needed for new Browns stadium project",
-          "url": "https://fox8.com/news/i-team/i-team-brook-park-officials-go-to-court-to-get-land-needed-for-new-browns-stadium-project/",
-          "source": "FOX 8 News"
-        }
-      ]
-    },
-    {
-      "keyword": "hugo camberos",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sun, 29 Nov 2026 19:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSty3ATr9DpRBR7bGQ0v_5vWujpCKGsJrUcrNQj0d-hqCuGD7TVkTrsl8zGSLQ",
-      "news": [
-        {
-          "title": "Noticias de Chivas HOY: Hugo Camberos, Cade Cowell, Oussama Idrissi y Benjamín Mora",
-          "url": "https://chivaspasion.bolavip.com/noticias/noticias-de-chivas-hoy-28-de-noviembre-hugo-camberos-cade-cowell-oussama-idrissi-gabriel-milito-y-benjamin-mora-ad1ow9L59LOC",
-          "source": "Rebaño Pasión"
-        },
-        {
-          "title": "Afición de Chivas se lanza contra Milito por borrar a Hugo Camberos",
-          "url": "https://cronicadelpoder.com/2026/11/28/aficion-de-chivas-se-lanza-contra-milito-por-borrar-a-hugo-camberos/",
-          "source": "Crónica del Poder"
-        },
-        {
-          "title": "Aficionados de Chivas piden la entrada de Camberos",
-          "url": "https://www.record.com.mx/video/aficionados-de-chivas-piden-la-entrada-de-camberos-2026112702364462743",
-          "source": "Récord"
-        }
-      ]
-    },
-    {
-      "keyword": "sam elliott",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sun, 29 Nov 2026 19:10:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIZOBXYRf1-pUUAqXiSQogh6S8sXsECv_9O8nVaRWKfcwBl-q4NNC56uUTeRg",
-      "news": [
-        {
-          "title": "The 6 Most Bingeable Western Series You Can Finish in a Weekend",
-          "url": "https://collider.com/most-bingeable-western-shows/",
-          "source": "Collider"
-        },
-        {
-          "title": "Why Landman star Sam Elliott's wife once filed a restraining order against their only daughter",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/why-landman-star-sam-elliotts-165353610.html",
-          "source": "Yahoo"
-        }
-      ]
-    },
-    {
-      "keyword": "partidos de liga mx",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sun, 29 Nov 2026 19:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPCPaKXk8bc1Vdk7sKBNwZMYkf74_SPO-hsW7Sd3ZjQdlfRrjQ-7snP1MAKxg",
-      "news": [
-        {
-          "title": "Así son las posibles combinaciones para las Semifinales",
-          "url": "https://www.tudn.com/futbol/liga-mx/liguilla-liga-mx-asi-son-las-posibles-combinaciones-para-los-partidos-de-semifinales",
-          "source": "TUDN"
-        },
-        {
-          "title": "Semifinales Liga MX Apertura 2026: Equipos clasificados y cruces AL MOMENTO",
-          "url": "https://www.mediotiempo.com/futbol/liga-mx/semifinales-liga-mx-apertura-2026-clasificados-y-cruces-al-momento",
-          "source": "Mediotiempo"
-        },
-        {
-          "title": "Las posibles semifinales del Apertura 2026 dependiendo del Chivas vs Pachuca",
-          "url": "https://www.si.com/es-us/las-posibles-semifinales-del-apertura-2026-dependiendo-del-chivas-vs-pachuca",
-          "source": "Sports Illustrated"
-        }
-      ]
-    },
-    {
-      "keyword": "robert wagner",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sun, 29 Nov 2026 19:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlOJo9GAxEWE5Z-4jMTEXufUpWP6r9GdWKGvoniEwZ-_P_-9WMwLf-h9chc5g",
-      "news": [
-        {
-          "title": "Hart to Hart star Robert Wagner, 96, makes emotional confession about late wife Natalie Wood 45 years after her tragic death",
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/hart-hart-star-robert-wagner-011545430.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Robert Wagner Remembers Natalie Wood on the 45th Anniversary of Her Death",
-          "url": "https://people.com/robert-wagner-remembers-natalie-wood-on-45th-anniversary-of-her-death-12274718",
-          "source": "People.com"
-        },
-        {
-          "title": "From Natalie Wood to Sridevi: Mysterious deaths of film stars",
-          "url": "https://mediaindia.eu/tv-video/from-natalie-wood-to-sridevi-mysterious-deaths-of-film-stars/",
-          "source": "Media India Group"
-        }
-      ]
-    },
-    {
-      "keyword": "ian happ",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sun, 29 Nov 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiHD9baQA-bduOozL4cPjVhbPLiNT7eOysFXS-Y0LJmb9ourfqjqPJgIhUg1o",
-      "news": [
-        {
-          "title": "Sato starts Cubs tenure with visits to Bulls, Blackhawks games ... with MVPCA in tow",
-          "url": "https://www.mlb.com/news/teruaki-sato-visits-bulls-blackhawks-games-with-pete-crow-armstrong",
-          "source": "MLB.com"
-        },
-        {
-          "title": "Sources: Cubs agree to 6-year, $120M deal with Japan's Teruaki Sato",
-          "url": "https://www.espn.com/mlb/story/_/id/50583163/sources-cubs-teruaki-sato-reach-6-year-120m-deal",
+          "title": "Poll: Most MLB fans support salary cap for competitive balance but oppose lockout",
+          "url": "https://www.espn.com/mlb/story/_/id/50643757/most-mlb-fans-oppose-losing-season-salary-cap-dispute",
           "source": "ESPN"
         },
         {
-          "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
-          "url": "https://www.royalsreview.com/kansas-city-royals-news/108591/kansas-city-royals-news-did-the-royals-pursue-teruaki-sato",
-          "source": "Royals Review"
+          "title": "Here's where CBA negotiations stand ahead of Dec. 1 deadline",
+          "url": "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline",
+          "source": "MLB.com"
+        },
+        {
+          "title": "The procrastinator’s guide to the MLB lockout: Your crash course on baseball’s labor dispute",
+          "url": "https://www.nytimes.com/athletic/7824163/2026/11/30/mlb-lockout-explainer-basic-arguments-issues/",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "keyword": "trump-xi summit",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Tue, 1 Dec 2026 02:10:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI4rROm1Fcft99HjXifsF6vDqmHh1nDW1Lru0qZIkn-JoDxP8VBpyeGzjp79M",
+      "news": [
+        {
+          "title": "Opinion | Advice to Democrats: Impeach Trump’s Cabinet",
+          "url": "https://www.nytimes.com/2026/11/21/opinion/trump-xi-putin-summit-china-ai-democrats.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Trump’s Embarrassing, Inconsequential Summit",
+          "url": "https://www.theatlantic.com/ideas/2026/11/trump-xi-putin-summit/689503/",
+          "source": "The Atlantic"
+        },
+        {
+          "title": "Trump, Xi, Putin End Historic Summit With Denunciation of Nuclear War",
+          "url": "https://www.wsj.com/world/trump-xi-and-putin-convene-first-ever-summit-as-world-order-shifts-82e58aab",
+          "source": "WSJ"
+        }
+      ]
+    },
+    {
+      "keyword": "new $2000 charitable tax deduction 2026",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Tue, 1 Dec 2026 02:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXix-WBL-P-A0W9PzApxEnEKmIJKP3xK3nv0Ru7jtuHBh2ILJa2Ecoq97xbFg",
+      "news": [
+        {
+          "title": "More Americans who give to charity before the year ends can trim their 2026 tax bills",
+          "url": "https://theconversation.com/more-americans-who-give-to-charity-before-the-year-ends-can-trim-their-2026-tax-bills-296572",
+          "source": "The Conversation"
+        },
+        {
+          "title": "A new $2,000 tax deduction is available to millions of Americans. Most have no idea it exists",
+          "url": "https://www.fastcompany.com/91648361/a-new-2000-tax-deduction-is-available-to-millions-of-americans-most-have-no-idea-it-exists",
+          "source": "Fast Company"
+        },
+        {
+          "title": "How to give smarter this holiday season",
+          "url": "https://www.washingtonpost.com/business/2026/11/29/how-make-your-charitable-donations-go-further-this-holiday-season/",
+          "source": "The Washington Post"
+        }
+      ]
+    },
+    {
+      "keyword": "youth sports",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Tue, 1 Dec 2026 01:50:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLRVUa0femdY_uuq2lRvQkcGHUqTSV7xMLcNIMs7C0imn89dOZQU70Vpc0tBk",
+      "news": [
+        {
+          "title": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
+          "source": "The Guardian"
+        },
+        {
+          "title": "California to investigate private equity's role in rising costs in youth sports",
+          "url": "https://www.sfgate.com/sports/article/private-equity-youth-sports-22550288.php",
+          "source": "SFGATE"
+        },
+        {
+          "title": "California Probes Private Equity’s Role in Rising Cost of Youth Sports",
+          "url": "https://www.wsj.com/pro/private-equity/california-probes-private-equitys-role-in-rising-cost-of-youth-sports-b0aede4e",
+          "source": "WSJ"
+        }
+      ]
+    },
+    {
+      "keyword": "pentagon details record $1.5 trillion budget request",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Tue, 1 Dec 2026 02:30:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8fUCkJAiX_Pvub1lMD0PqBzEPM_PIxQe5cq77dB9gFDbaUUjDh_dZ4ujtWgM",
+      "news": [
+        {
+          "title": "Pentagon comptroller lacks authority to enforce fraud-prevention policies, watchdog finds",
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/11/30/pentagon-comptroller-lacks-authority-to-enforce-fraud-prevention-policies-watchdog-finds/",
+          "source": "Military Times"
+        },
+        {
+          "title": "The Trumps Have Turned the Pentagon Into Their Piggy Bank",
+          "url": "https://www.thenation.com/article/politics/trump-pentagon-enrichment/",
+          "source": "The Nation"
+        },
+        {
+          "title": "The US Military Can't Find $85M Worth Of Misplaced Fighter Jet Parts",
+          "url": "https://www.slashgear.com/2315119/us-military-lost-85-million-dollars-fighter-jet-parts/",
+          "source": "SlashGear"
+        }
+      ]
+    },
+    {
+      "keyword": "samira de stefano",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Tue, 1 Dec 2026 02:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0RDSByaMPpgr2OYdItRQKSWR4UWX3df6LXN3EWpmLlhQ8RFK_UciNJwj9IqY",
+      "news": [
+        {
+          "title": "December 1, 2026: Michael Vrbensky vs Mika Petkovic Tennis Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/c5e2dfd6-478a-40ea-875f-61ac2b873422/",
+          "source": "Robinhood"
+        },
+        {
+          "title": "November 30, 2026: Jan Hrazdil vs Carlo Alberto Caniato Tennis Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/3fbc099b-f21d-4e12-a38e-7e03a7e89fe2/",
+          "source": "Robinhood"
+        },
+        {
+          "title": "December 1, 2026: Pierluigi Basile vs Nikita Mashtakov Tennis Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/aa167083-368a-476c-8dc3-d9a526a53dcc/",
+          "source": "Robinhood"
+        }
+      ]
+    },
+    {
+      "keyword": "estonia",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Tue, 1 Dec 2026 02:10:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3qkEpIFagN5im_MDBa_6ohtkAvpBk9hfaXh9pd2Kdsacs_m3vWNNKlxUv9Yc",
+      "news": [
+        {
+          "title": "Estonia closes land border with Russia; explosions reported in Kyiv – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Why is Estonia closing all border crossings with Russia?",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "US and NATO need to 'push' Putin, Estonian foreign minister tells ABC News",
+          "url": "https://abcnews.com/International/us-nato-push-putin-estonian-foreign-minister-tells/story?id=138514057",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        }
+      ]
+    },
+    {
+      "keyword": "swimming",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Tue, 1 Dec 2026 02:10:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRw9JKJC9kMg9D0JFwHshtE88-Ew1BToFvRRRQZeeNlVws9TsjA_fk2xnV5JII",
+      "news": [
+        {
+          "title": "2026 Short Course World Championships: Day 1 Prelims Live Recap",
+          "url": "https://swimswam.com/2026-short-course-world-championships-day-1-prelims-live-recap/",
+          "source": "SwimSwam"
+        },
+        {
+          "title": "Swimming stars look forward to short-course showcase at iconic Water Cube",
+          "url": "https://www.worldaquatics.com/news/4616675/swimming-stars-look-forward-to-short-course-showcase-at-iconic-water-cube",
+          "source": "World Aquatics"
+        },
+        {
+          "title": "Licensable picture: Short Course World Aquatics Swimming Championships Beijing 2026, Swimming",
+          "url": "https://www.reutersconnect.com/item/short-course-world-aquatics-swimming-championships-beijing-2026-swimming/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwUTJRU1M",
+          "source": "Reuters Connect"
+        }
+      ]
+    },
+    {
+      "keyword": "bet365",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Tue, 1 Dec 2026 01:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeeHSsuFZW3f44hIFn8wZWupBQFJfY3aFH_EGAOXFc1u1Oeq-ACG1ybOOKW3A",
+      "news": [
+        {
+          "title": "Gaming Corps extends Bet365 partnership into Sweden and the Netherlands",
+          "url": "https://igamingbusiness.com/company-news/gaming-corps-extends-bet365-partnership-into-sweden-and-the-netherlands/",
+          "source": "iGaming Business"
+        },
+        {
+          "title": "Gaming Corps extends bet365 partnership into Sweden and the Netherlands",
+          "url": "https://www.tradingview.com/news/modular_finance:9600a57c3371b:0-gaming-corps-extends-bet365-partnership-into-sweden-and-the-netherlands/",
+          "source": "TradingView"
+        },
+        {
+          "title": "bet365 Gaming Corps Deal Extends into Sweden, Netherlands",
+          "url": "https://igamingfuture.com/bet365-gaming-corps/",
+          "source": "iGamingFuture"
         }
       ]
     }

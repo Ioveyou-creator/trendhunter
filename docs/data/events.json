@@ -1,33 +1,15 @@
 {
   "source": "events",
-  "fetched_at": "2026-11-30T03:39:42+00:00",
+  "fetched_at": "2026-12-01T11:08:02+00:00",
   "ok": true,
   "error": null,
-  "count": 2,
+  "count": 1,
   "items": [
-    {
-      "name": "Cyber Monday",
-      "category": "season",
-      "date": "2026-11-30",
-      "days_left": 0,
-      "prep_by": "2026-11-02",
-      "lead_days": 28,
-      "status": "too_late",
-      "keywords": [
-        "cyber monday deals"
-      ],
-      "match": [
-        "cyber monday"
-      ],
-      "note": "",
-      "source": "",
-      "kind": "nth_weekday"
-    },
     {
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 25,
+      "days_left": 24,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "prepare_now",
@@ -43,5 +25,5 @@
       "kind": "yearly"
     }
   ],
-  "today": "2026-11-30"
+  "today": "2026-12-01"
 }
