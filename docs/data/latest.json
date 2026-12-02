@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-01T11:08:02+00:00",
+  "generated_at": "2026-12-02T17:39:49+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-01T10:57:38+00:00"
+      "fetched_at": "2026-12-02T17:28:27+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 429, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 404",
-      "fetched_at": "2026-12-01T11:08:02+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
+      "fetched_at": "2026-12-02T17:39:49+00:00"
     },
     "events": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2026-12-01T11:08:02+00:00"
+      "fetched_at": "2026-12-02T17:39:49+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 65,
       "reasons": [
-        "이벤트 D-24 (2026-12-25), 지금 준비할 때"
+        "이벤트 D-23 (2026-12-25), 지금 준비할 때"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 24,
+        "days_left": 23,
         "prep_by": "2026-11-25",
         "status": "prepare_now"
       },
@@ -56,7 +56,93 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 15
+        "streak": 1
+      }
+    },
+    {
+      "title": "the body season 2",
+      "query": "the body season 2",
+      "category": "trend",
+      "score": 39,
+      "reasons": [
+        "미국 검색 급상승 1000+",
+        "상품 신호: 한정판"
+      ],
+      "sources": [
+        "google_trends"
+      ],
+      "evidence": [
+        {
+          "source": "google_trends",
+          "text": "the body season 2 (1000+)",
+          "url": ""
+        },
+        {
+          "source": "news",
+          "text": "‘The Body’ Renewed For Season 2 At Netflix",
+          "url": "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/"
+        },
+        {
+          "source": "news",
+          "text": "Petition to cancel ‘blasphemous’ Netflix show signed by 200,000",
+          "url": "https://www.thetimes.com/us/news-today/article/the-body-petition-netflix-christianity-anti-christian-citizengo-npp00kdsf"
+        }
+      ],
+      "id": "5fc66fc2ca",
+      "category_label": "검색 급상승",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=the+body+season+2&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=the+body+season+2",
+        "naver": "https://search.shopping.naver.com/search/all?query=the+body+season+2"
+      },
+      "trend": {
+        "status": "new",
+        "prev_rank": null,
+        "rank_change": 0,
+        "streak": 1
+      }
+    },
+    {
+      "title": "jackson state vs memphis",
+      "query": "jackson state vs memphis",
+      "category": "trend",
+      "score": 37,
+      "reasons": [
+        "미국 검색 급상승 500+",
+        "상품 신호: 출시"
+      ],
+      "sources": [
+        "google_trends"
+      ],
+      "evidence": [
+        {
+          "source": "google_trends",
+          "text": "jackson state vs memphis (500+)",
+          "url": ""
+        },
+        {
+          "source": "news",
+          "text": "Reid and Memphis host Jackson State",
+          "url": "https://www.foxsports.com/articles/cbk/reid-and-memphis-host-jackson-state"
+        },
+        {
+          "source": "news",
+          "text": "Memphis vs. Jackson State prediction, odds, time: 2026 CBB picks for Wednesday, Dec. 2 by proven model",
+          "url": "https://www.cbssports.com/betting/news/memphis-jackson-state-prediction-odds-time-2026-college-basketball-picks-wednesday-december-2/"
+        }
+      ],
+      "id": "086a3452c7",
+      "category_label": "검색 급상승",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jackson+state+vs+memphis&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jackson+state+vs+memphis",
+        "naver": "https://search.shopping.naver.com/search/all?query=jackson+state+vs+memphis"
+      },
+      "trend": {
+        "status": "new",
+        "prev_rank": null,
+        "rank_change": 0,
+        "streak": 1
       }
     }
   ],
@@ -65,7 +151,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 24,
+      "days_left": 23,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "prepare_now",
@@ -83,109 +169,83 @@
   ],
   "other_trends": [
     {
-      "keyword": "wwe raw results",
+      "keyword": "real sociedad - real madrid",
+      "traffic_label": "5000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=real+sociedad+-+real+madrid&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=real+sociedad+-+real+madrid",
+        "naver": "https://search.shopping.naver.com/search/all?query=real+sociedad+-+real+madrid"
+      }
+    },
+    {
+      "keyword": "kenneth jouppi alaska airplane forfeiture",
       "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=wwe+raw+results&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=wwe+raw+results",
-        "naver": "https://search.shopping.naver.com/search/all?query=wwe+raw+results"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=kenneth+jouppi+alaska+airplane+forfeiture&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=kenneth+jouppi+alaska+airplane+forfeiture",
+        "naver": "https://search.shopping.naver.com/search/all?query=kenneth+jouppi+alaska+airplane+forfeiture"
       }
     },
     {
-      "keyword": "mlb",
+      "keyword": "marshals",
+      "traffic_label": "2000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=marshals&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=marshals",
+        "naver": "https://search.shopping.naver.com/search/all?query=marshals"
+      }
+    },
+    {
+      "keyword": "leverkusen vs rb leipzig",
+      "traffic_label": "2000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=leverkusen+vs+rb+leipzig&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=leverkusen+vs+rb+leipzig",
+        "naver": "https://search.shopping.naver.com/search/all?query=leverkusen+vs+rb+leipzig"
+      }
+    },
+    {
+      "keyword": "barca vs atletico",
+      "traffic_label": "2000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=barca+vs+atletico&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=barca+vs+atletico",
+        "naver": "https://search.shopping.naver.com/search/all?query=barca+vs+atletico"
+      }
+    },
+    {
+      "keyword": "snap",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=mlb&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=mlb",
-        "naver": "https://search.shopping.naver.com/search/all?query=mlb"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=snap&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=snap",
+        "naver": "https://search.shopping.naver.com/search/all?query=snap"
       }
     },
     {
-      "keyword": "trump-xi summit",
+      "keyword": "fiscal",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=trump-xi+summit&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=trump-xi+summit",
-        "naver": "https://search.shopping.naver.com/search/all?query=trump-xi+summit"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=fiscal&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=fiscal",
+        "naver": "https://search.shopping.naver.com/search/all?query=fiscal"
       }
     },
     {
-      "keyword": "new $2000 charitable tax deduction 2026",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=new+%242000+charitable+tax+deduction+2026&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=new+%242000+charitable+tax+deduction+2026",
-        "naver": "https://search.shopping.naver.com/search/all?query=new+%242000+charitable+tax+deduction+2026"
-      }
-    },
-    {
-      "keyword": "youth sports",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=youth+sports&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=youth+sports",
-        "naver": "https://search.shopping.naver.com/search/all?query=youth+sports"
-      }
-    },
-    {
-      "keyword": "pentagon details record $1.5 trillion budget request",
+      "keyword": "1. fck vs freiburg",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pentagon+details+record+%241.5+trillion+budget+request&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=pentagon+details+record+%241.5+trillion+budget+request",
-        "naver": "https://search.shopping.naver.com/search/all?query=pentagon+details+record+%241.5+trillion+budget+request"
-      }
-    },
-    {
-      "keyword": "samira de stefano",
-      "traffic_label": "100+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=samira+de+stefano&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=samira+de+stefano",
-        "naver": "https://search.shopping.naver.com/search/all?query=samira+de+stefano"
-      }
-    },
-    {
-      "keyword": "estonia",
-      "traffic_label": "100+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=estonia&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=estonia",
-        "naver": "https://search.shopping.naver.com/search/all?query=estonia"
-      }
-    },
-    {
-      "keyword": "swimming",
-      "traffic_label": "100+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=swimming&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=swimming",
-        "naver": "https://search.shopping.naver.com/search/all?query=swimming"
-      }
-    },
-    {
-      "keyword": "bet365",
-      "traffic_label": "100+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=bet365&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=bet365",
-        "naver": "https://search.shopping.naver.com/search/all?query=bet365"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=1.+fck+vs+freiburg&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=1.+fck+vs+freiburg",
+        "naver": "https://search.shopping.naver.com/search/all?query=1.+fck+vs+freiburg"
       }
     }
   ],
-  "date": "2026-12-01",
-  "dropped": [
-    {
-      "id": "28fb3c4aa4",
-      "title": "Cyber Monday",
-      "query": "cyber monday deals",
-      "score": 20,
-      "rank": 2
-    }
-  ],
+  "date": "2026-12-03",
+  "dropped": [],
   "history": {
-    "date": "2026-12-01",
-    "previous_date": "2026-11-30",
-    "new_count": 0
+    "date": "2026-12-03",
+    "previous_date": "2026-12-01",
+    "new_count": 2
   }
 }
