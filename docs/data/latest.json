@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-03T21:46:27+00:00",
+  "generated_at": "2026-12-04T11:15:00+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-03T21:35:03+00:00"
+      "fetched_at": "2026-12-04T11:04:37+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 429, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 429, r/NintendoSwitch: HTTP 404",
-      "fetched_at": "2026-12-03T21:46:27+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 429, r/NintendoSwitch: HTTP 404",
+      "fetched_at": "2026-12-04T11:15:00+00:00"
     },
     "events": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2026-12-03T21:46:27+00:00"
+      "fetched_at": "2026-12-04T11:15:00+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 65,
       "reasons": [
-        "이벤트 D-22 (2026-12-25), 지금 준비할 때"
+        "이벤트 D-21 (2026-12-25), 지금 준비할 때"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 22,
+        "days_left": 21,
         "prep_by": "2026-11-25",
         "status": "prepare_now"
       },
@@ -65,7 +65,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 22,
+      "days_left": 21,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "prepare_now",
@@ -83,93 +83,93 @@
   ],
   "other_trends": [
     {
-      "keyword": "nancy guthrie",
-      "traffic_label": "2000+",
+      "keyword": "cruise",
+      "traffic_label": "5000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nancy+guthrie&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nancy+guthrie",
-        "naver": "https://search.shopping.naver.com/search/all?query=nancy+guthrie"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=cruise&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=cruise",
+        "naver": "https://search.shopping.naver.com/search/all?query=cruise"
       }
     },
     {
-      "keyword": "tesla shareholder meeting",
-      "traffic_label": "2000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tesla+shareholder+meeting&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tesla+shareholder+meeting",
-        "naver": "https://search.shopping.naver.com/search/all?query=tesla+shareholder+meeting"
-      }
-    },
-    {
-      "keyword": "youtube tv plans",
-      "traffic_label": "2000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=youtube+tv+plans&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=youtube+tv+plans",
-        "naver": "https://search.shopping.naver.com/search/all?query=youtube+tv+plans"
-      }
-    },
-    {
-      "keyword": "lsu sec",
+      "keyword": "aryna sabalenka",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=lsu+sec&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=lsu+sec",
-        "naver": "https://search.shopping.naver.com/search/all?query=lsu+sec"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=aryna+sabalenka&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=aryna+sabalenka",
+        "naver": "https://search.shopping.naver.com/search/all?query=aryna+sabalenka"
       }
     },
     {
-      "keyword": "kourtney kardashian",
+      "keyword": "servicio de control de inmigración y aduanas",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=kourtney+kardashian&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=kourtney+kardashian",
-        "naver": "https://search.shopping.naver.com/search/all?query=kourtney+kardashian"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=servicio+de+control+de+inmigraci%C3%B3n+y+aduanas&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=servicio+de+control+de+inmigraci%C3%B3n+y+aduanas",
+        "naver": "https://search.shopping.naver.com/search/all?query=servicio+de+control+de+inmigraci%C3%B3n+y+aduanas"
       }
     },
     {
-      "keyword": "malik monk",
+      "keyword": "vladimir guerrero jr",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=malik+monk&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=malik+monk",
-        "naver": "https://search.shopping.naver.com/search/all?query=malik+monk"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=vladimir+guerrero+jr&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=vladimir+guerrero+jr",
+        "naver": "https://search.shopping.naver.com/search/all?query=vladimir+guerrero+jr"
       }
     },
     {
-      "keyword": "is kenneth walker playing today",
+      "keyword": "sarov",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=is+kenneth+walker+playing+today&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=is+kenneth+walker+playing+today",
-        "naver": "https://search.shopping.naver.com/search/all?query=is+kenneth+walker+playing+today"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=sarov&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=sarov",
+        "naver": "https://search.shopping.naver.com/search/all?query=sarov"
       }
     },
     {
-      "keyword": "mobland season 3 cast changes",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=mobland+season+3+cast+changes&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=mobland+season+3+cast+changes",
-        "naver": "https://search.shopping.naver.com/search/all?query=mobland+season+3+cast+changes"
-      }
-    },
-    {
-      "keyword": "vladimir putin svalbard arctic strategy",
+      "keyword": "sa vs ban",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=vladimir+putin+svalbard+arctic+strategy&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=vladimir+putin+svalbard+arctic+strategy",
-        "naver": "https://search.shopping.naver.com/search/all?query=vladimir+putin+svalbard+arctic+strategy"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=sa+vs+ban&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=sa+vs+ban",
+        "naver": "https://search.shopping.naver.com/search/all?query=sa+vs+ban"
       }
     },
     {
-      "keyword": "gayle benson",
+      "keyword": "atlanta weather",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=gayle+benson&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=gayle+benson",
-        "naver": "https://search.shopping.naver.com/search/all?query=gayle+benson"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=atlanta+weather&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=atlanta+weather",
+        "naver": "https://search.shopping.naver.com/search/all?query=atlanta+weather"
+      }
+    },
+    {
+      "keyword": "nc lottery",
+      "traffic_label": "200+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nc+lottery&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nc+lottery",
+        "naver": "https://search.shopping.naver.com/search/all?query=nc+lottery"
+      }
+    },
+    {
+      "keyword": "new york yankees",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=new+york+yankees&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=new+york+yankees",
+        "naver": "https://search.shopping.naver.com/search/all?query=new+york+yankees"
+      }
+    },
+    {
+      "keyword": "detroit tigers",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=detroit+tigers&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=detroit+tigers",
+        "naver": "https://search.shopping.naver.com/search/all?query=detroit+tigers"
       }
     }
   ],
