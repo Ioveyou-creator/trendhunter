@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-04T11:04:37+00:00",
+  "fetched_at": "2026-12-05T03:39:40+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "cruise",
+      "keyword": "sylvester stallone movie theater reduction",
       "traffic": 5000,
       "traffic_label": "5000+",
-      "pub_date": "Fri, 4 Dec 2026 02:40:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3RhNiq16WHUS5dWR6unAt_fO4eW1WjQbdPECUgxQI1TuJHQq0M4RQkbU0",
+      "pub_date": "Fri, 4 Dec 2026 19:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY0p7LaOTmgTSH2MZRT6VOq8RnKCX97OmCBm9vUDcA-lUFXmaHLSFhikCfZw8",
       "news": [
         {
-          "title": "Savannah firefighter disappears overboard on cruise during family Thanksgiving trip",
-          "url": "https://www.wjcl.com/article/savannah-firefighter-dies-fall-cruise-ship-fell/74600041",
-          "source": "WJCL"
+          "title": "Probing the ‘Soulful’ in ‘I Play Rocky’",
+          "url": "https://www.wordonfire.org/articles/probing-the-soulful-in-i-play-rocky/",
+          "source": "Word on Fire"
         },
         {
-          "title": "Savannah firefighter dies after falling overboard on Royal Caribbean cruise",
-          "url": "https://www.wtoc.com/2026/12/03/savannah-firefighter-missing-after-falling-overboard-royal-caribbean-cruise/",
-          "source": "WTOC"
+          "title": "'I Play Rocky' Producer Christian Baha Talks Betting On The Underdog",
+          "url": "https://deadline.com/2026/12/i-play-rocky-christian-baha-underdog-sylvester-stallone-1237233268/",
+          "source": "Deadline"
         },
         {
-          "title": "Man on cruise ship goes overboard off Bahamas, search underway",
-          "url": "https://www.cbsnews.com/news/royal-caribbean-allure-of-the-seas-man-overboard-bahamas/",
-          "source": "CBS News"
+          "title": "New Rocky Movie Officially Removed From 100+ Theaters",
+          "url": "https://collider.com/i-play-rocky-sylvester-stallone-biopic-removed-from-177-theaters-box-office/",
+          "source": "Collider"
         }
       ]
     },
     {
-      "keyword": "aryna sabalenka",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Fri, 4 Dec 2026 02:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHK0B8UX4RhmGJcYHkgKG-twAI6ZyC6OwZsuaMSkLqCUj6_ZlOu4G1OsuxxVo",
+      "keyword": "spurs game",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Fri, 4 Dec 2026 19:20:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5AtvBRbfKUks5KVLMbYg6wnE43Ss6GHV_Y1H4QA42v2w2g9uIeaA0LyCDUzw",
       "news": [
         {
-          "title": "Elina Svitolina expands on how Russian invasion of Ukraine affected marriage to Gaël Monfils",
-          "url": "https://www.nytimes.com/athletic/7833538/2026/12/03/elina-svitolina-gael-monfils-divorce-ukraine-russia-war/",
+          "title": "Victor Wembanyama delivering historic two-way impact for Spurs",
+          "url": "https://www.nba.com/news/spurs-victor-wembanyama-historic-two-way-impact",
+          "source": "NBA.com"
+        },
+        {
+          "title": "5 ways Victor Wembanyama has taken his game — and the Spurs — to another level",
+          "url": "https://sports.yahoo.com/nba/article/5-ways-victor-wembanyama-has-taken-his-game--and-the-spurs--to-another-level-165338562.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "The Bounce: Even for Victor Wembanyama, this stretch is unreal",
+          "url": "https://www.nytimes.com/athletic/7827694/2026/12/01/victor-wembanyama-spurs-nba-stats-the-bounce/",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "keyword": "stephon castle",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Fri, 4 Dec 2026 19:20:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSsZcQZrP3YHkH6l-7ZcPPwcui7hvahoqiYT9Zh0El-vy_KH1clUZtFF2SeCY",
+      "news": [
+        {
+          "title": "Stephon Castle And Spurs Play Mavericks On Dec. 4",
+          "url": "https://www.fanduel.com/research/nba/player-news/game-updates/stephon-castle-and-spurs-play-mavericks-on-december-4-2026",
+          "source": "FanDuel"
+        },
+        {
+          "title": "Giannis Antetokounmpo (leg) available Thursday",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/giannis-antetokounmpo-leg-available-thursday",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Spurs' Stephon Castle: Available to play vs. Mavs",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-stephon-castle-available-to-play-vs-mavs/",
+          "source": "CBS Sports"
+        }
+      ]
+    },
+    {
+      "keyword": "wemby",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Fri, 4 Dec 2026 19:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfm_dmsjX_NhCCSWxiyLl7mInHEDHVeFF0P9F0qnqCQUfikhD0scyaf109na4",
+      "news": [
+        {
+          "title": "Jalen Brunson defends Wemby, Spurs for ’emotional’ reaction to Game 7 West finals win over Thunder",
+          "url": "https://www.nytimes.com/athletic/7836538/2026/12/04/jalen-brunson-finals-victor-wembanyama-thunder-emotion/",
           "source": "The New York Times"
         },
         {
-          "title": "‘Disasterclass’: Tennis world stunned by Svitolina’s wild interview",
-          "url": "https://www.nine.com.au/sport/tennis/elina-svitolina-interview-gael-monfils-split-explanation-aryna-sabalekna-comments-ukraine-war-20261204-p61jrk.html",
-          "source": "Nine.com.au"
+          "title": "Jalen Brunson gets honest about Victor Wembanyama 'over-celebrating' against OKC",
+          "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-gets-honest-victor-033939117.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Elina Svitolina’s Stunning Soundbites",
-          "url": "https://www.benrothenberg.com/p/elina-svitolina-interview-gael-monfils-divorce-aryna-sabalenka-mirra-andreeva-ukrainian-dmitry-gordon",
-          "source": "Bounces | Ben Rothenberg"
-        }
-      ]
-    },
-    {
-      "keyword": "servicio de control de inmigración y aduanas",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Fri, 4 Dec 2026 02:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTN8znYtJ67m7Tp5vWg5XoccvohJZLaR7NCryMMmpFFUYpP4ys3JCN_P6pq9Q",
-      "news": [
-        {
-          "title": "ICE intensifica esfuerzos para monitorear publicaciones en redes sociales, según una investigación",
-          "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/ice-intensifica-esfuerzos-para-monitorear-publicaciones-en-redes-sociales-segun-una-investigacion-tmvo13250841",
-          "source": "Telemundo"
-        },
-        {
-          "title": "Plan de ICE para revisar publicaciones en redes sociales genera dudas sobre privacidad y libre expresión",
-          "url": "https://www.univision.com/local/san-francisco-kdtv/plan-de-ice-para-revisar-publicaciones-en-redes-sociales-genera-dudas-sobre-privacidad-y-libre-expresion-video",
-          "source": "Univision"
-        },
-        {
-          "title": "El ICE amplía la vigilancia de redes sociales para alcanzar la cuota de 3.000 arrestos diarios, según una investigación",
-          "url": "https://elpais.com/us/migracion/2026-12-04/el-ice-amplia-la-vigilancia-de-redes-sociales-para-alcanzar-la-cuota-de-3000-arrestos-diarios-segun-una-investigacion.html",
-          "source": "EL PAÍS"
-        }
-      ]
-    },
-    {
-      "keyword": "vladimir guerrero jr",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Fri, 4 Dec 2026 02:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk",
-      "news": [
-        {
-          "title": "Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout News",
-          "url": "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
-          "source": "Forbes"
-        },
-        {
-          "title": "Vladimir Guerrero Jr. among MLB stars headed to Dominican Winter League",
-          "url": "https://www.usatoday.com/story/sports/mlb/bluejays/2026/12/03/vladimir-guerrero-jr-dominican-winter-league-lockout/93065527007/",
+          "title": "Jalen Brunson wasn’t having any of the Wemby, Spurs playoff criticism",
+          "url": "https://ftw.usatoday.com/story/sports/nba/2026/12/03/jalen-brunson-wasnt-having-victor-wembanyama-spurs-playoff-criticism/93072758007/",
           "source": "USA Today"
-        },
-        {
-          "title": "Blue Jays' Vlad Guerrero Jr. to suit up for another team during MLB lockout",
-          "url": "https://www.blogto.com/sports_play/2026/12/guerrero-jr-another-team-toronto-blue-jays-lockout/",
-          "source": "blogTO"
         }
       ]
     },
     {
-      "keyword": "sarov",
+      "keyword": "dylan harper",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Fri, 4 Dec 2026 19:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7MWpQUXf9eaOKu-o5BWJf5sD2vIMFeGXVAb381c2KWmqReNvkiAEQazQ0PBc",
+      "news": [
+        {
+          "title": "Game Recap: Spurs 120, Raptors 109 (Dec. 2)",
+          "url": "https://www.nba.com/watch/video/game-recap-spurs-120-raptors-109-dec-2",
+          "source": "NBA.com"
+        },
+        {
+          "title": "Dylan Harper isn’t surprised he’s great in the paint, just disappointed he’s not the best - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7833505/2026/12/03/dylan-harper-spurs-paint-scoring-win-raptors/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Victor Wembanyama posts stellar 34/11/5/2/2 line",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/victor-wembanyama-posts-stellar-34-11-5-2-2-line",
+          "source": "NBC Sports"
+        }
+      ]
+    },
+    {
+      "keyword": "jennifer aniston",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Fri, 4 Dec 2026 02:00:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREbiROqrnlORpmnEXbQTTk5PXj0WV1gKBNbw6WZLPKmKJ0MJ02ITODrIpBinA",
+      "pub_date": "Fri, 4 Dec 2026 19:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTQbbtAy6WdFuuKpJwcONrFgMfRZliCOtu1ZlfnfTi7K96X51GajytDUUj_iI",
       "news": [
         {
-          "title": "Sarov: Serious incident with casualties reported at Russian nuclear centre",
-          "url": "https://www.bbc.com/news/articles/c8zx9325q13eo",
-          "source": "BBC"
+          "title": "Jim Curtis Reacts to Being Called a ‘Hypnotist’ in Headlines and Reveals What He Prefers",
+          "url": "https://people.com/jim-curtis-reacts-being-called-hypnotist-headlines-12337486",
+          "source": "People.com"
         },
         {
-          "title": "Five staff at Russian nuclear arms research facility killed in unspecified incident",
-          "url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
-          "source": "Reuters"
+          "title": "Jennifer Aniston's boyfriend Jim Curtis reveals what he is addicted to",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-anistons-boyfriend-jim-curtis-212248958.html",
+          "source": "Yahoo"
         },
         {
-          "title": "Five killed in fire at Russian nuclear research centre",
-          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-          "source": "The Guardian"
+          "title": "Jim Curtis Shares a Sweet and Unexpectedly Punny Message for His Girlfriend Jennifer Aniston",
+          "url": "https://www.instyle.com/jim-curtis-shares-sweet-message-jennifer-aniston-instagram-stories-12280502",
+          "source": "InStyle"
         }
       ]
     },
     {
-      "keyword": "sa vs ban",
+      "keyword": "yaroslav amosov",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Fri, 4 Dec 2026 19:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1jOQTnzuAnRJZYLrZg0t0NBsHicxUlCE_dyT3l-1ubAZvveiIzdICrBS4Hug",
+      "news": [
+        {
+          "title": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
+          "url": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
+          "source": "ESPN"
+        },
+        {
+          "title": "If Ian Machado Garry's UFC Saudi Arabia assignment is a punishment, he seems to be really enjoying it",
+          "url": "https://sports.yahoo.com/mma/article/if-ian-machado-garrys-ufc-saudi-arabia-assignment-is-a-punishment-he-seems-to-be-really-enjoying-it-204232568.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Yaroslav Amosov Does Not Lack Motivation",
+          "url": "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia",
+          "source": "UFC.com"
+        }
+      ]
+    },
+    {
+      "keyword": "de'aaron fox",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Fri, 4 Dec 2026 19:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRazXPRg8zIbocrunyj36FsUeng2NaUtMzWmG0o4z49NeREdgQZXb_erkvfSow",
+      "news": [
+        {
+          "title": "The Key to Ending a Shooting Slump? 'No Drastic Changes'",
+          "url": "https://www.si.com/nba/spurs/onsi/why-san-antonio-spurs-deaaron-fox-preached-no-drastic-changes-during-recent-shooting-slump",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Is De'Aaron Fox turning a corner or was the Toronto game just a teaser for Spurs fans?",
+          "url": "https://airalamo.com/is-de-aaron-fox-turning-a-corner-or-was-the-toronto-game-just-a-teaser-for-spurs-fans",
+          "source": "Air Alamo"
+        },
+        {
+          "title": "\"You want to replicate the same shot over and over,\" …",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/you-want-to-replicate-the-same-shot-over-and-over/93070195007/",
+          "source": "HoopsHype"
+        }
+      ]
+    },
+    {
+      "keyword": "santi aldama",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Fri, 4 Dec 2026 02:50:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcwnjT5gaqzP8-Vpmka7ZCyH_pYm0-2Oxdpz-i1Tf0aGOf1HWgsjGANmjNE58",
+      "pub_date": "Fri, 4 Dec 2026 19:10:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZEw9MEXgn2JMlYhbpm0sSqxtL_w_DVoNM-LhHcoSxhX4M72sESQpqt9LzIXg",
       "news": [
         {
-          "title": "SA vs BAN 2026/27, SA vs BAN 2nd ODI Match Preview - Super South Africa look to continue hot streak",
-          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-odi-1525665/match-preview",
-          "source": "Cricinfo"
+          "title": "Mavericks Notes: Aldama, Banton, Martin, Arena Term Sheet",
+          "url": "https://www.hoopsrumors.com/2026/12/mavericks-notes-aldama-banton-martin-arena-term-sheet.html",
+          "source": "Hoops Rumors"
         },
         {
-          "title": "Yasir urges Bangladesh to stick together amid losing run",
-          "url": "https://www.cricbuzz.com/cricket-news/141154/bangladesh-tour-of-south-africa-2026-2nd-odi-yasir-ali-urges-bangladesh-to-stick-together-amid-losing-run-cricbuzzcom",
-          "source": "Cricbuzz"
+          "title": "Santi Aldama’s short leash is making it hard to find his footing in Dallas",
+          "url": "https://thesmokingcuban.com/santi-aldama-short-leash-making-it-hard-to-find-his-footing-in-dallas",
+          "source": "The Smoking Cuban"
         },
         {
-          "title": "No room for complacency as Tristan Stubbs calls for sharper Proteas execution in Gqeberha",
-          "url": "https://sundayindependent.co.za/sport/cricket/proteas/2026-12-03-no-room-for-complacency-as-tristan-stubbs-calls-for-sharper-proteas-execution-in-gqeberha/",
-          "source": "sundayindependent.co.za"
+          "title": "Mavericks' Dusty May Reveals What Earns Santi Aldama More Minutes",
+          "url": "https://www.newsbreak.com/dallas-sports-journal-325793972/5041398805504-mavericks-dusty-may-reveals-what-earns-santi-aldama-more-minutes",
+          "source": "NewsBreak: Local News & Alerts"
         }
       ]
     },
     {
-      "keyword": "atlanta weather",
+      "keyword": "gods don't give gifts",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Fri, 4 Dec 2026 02:30:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR80sT7fkZMZQQG_ETD6scpy_FHJTl2iZmimLZgIDXP_JiI4PbJPhdxGzLWsQo",
+      "pub_date": "Fri, 4 Dec 2026 19:10:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpudoqf2XYnoEEG7S-VTEhObLnbrvcMBFDUVor0-y0TQbEx6lMrqdPGdB9NXM",
       "news": [
         {
-          "title": "Weekend weather: Storms, flooding risk return to North Georgia Friday",
-          "url": "https://www.fox5atlanta.com/news/weekend-weather-storms-flooding-risk-return-north-georgia-friday",
-          "source": "FOX 5 Atlanta"
+          "title": "First-ever fully AI movie hits theaters as Hollywood grapples with the technology's growing use",
+          "url": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/",
+          "source": "CBS News"
         },
         {
-          "title": "Risk for strong to severe storms today, flooding threat this weekend",
-          "url": "https://www.wsbtv.com/news/local/risk-strong-severe-storms-today-flooding-threat-this-weekend/S3YHUGV52JGNPOJFCXYNGAF7DQ/",
-          "source": "WSB-TV"
+          "title": "Gossip Goblin Is About to Drop the First Fully AI Movie In Theaters. Is America Ready?",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
+          "source": "The Hollywood Reporter"
         },
         {
-          "title": "First Alert Forecast: Dry today, scattered rain returns Friday",
-          "url": "https://www.atlantanewsfirst.com/2026/12/03/first-alert-forecast-dry-today-with-rain-returning-friday/",
-          "source": "Atlanta News First"
-        }
-      ]
-    },
-    {
-      "keyword": "nc lottery",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Fri, 4 Dec 2026 02:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThcGE-aI9QfYsw0h8VsUZQoQB2MXqcL0ZvFieGIqmgq_ueditwd2cmx9hv8U4",
-      "news": [
-        {
-          "title": "Rutherford County man had to triple check his $1 million win",
-          "url": "https://nclottery.com/NewsBlogDetails/2026/12/3/Rutherford-County-man-had-to-triple-check-his-1-million-win",
-          "source": "NC Education Lottery"
-        },
-        {
-          "title": "Winston-Salem woman wins $2 million after buying lottery ticket at convenience store",
-          "url": "https://myfox8.com/lottery/winston-salem-woman-wins-2-million-after-buying-lottery-ticket-at-convenience-store/",
-          "source": "FOX8 WGHP"
-        },
-        {
-          "title": "No taxes? How a Triad woman won $2 million in the lottery",
-          "url": "https://www.wxii12.com/article/winston-salem-woman-wins-2-million-lottery-no-taxes/74601577",
-          "source": "WXII"
-        }
-      ]
-    },
-    {
-      "keyword": "new york yankees",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Fri, 4 Dec 2026 02:40:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyW116Ue3vRi4A1KyNInM4Q3doeVQk4mn-ujJDrQC9UdE8zvDxPqMDlUqVwtM",
-      "news": [
-        {
-          "title": "Former Mariners OF Victor Robles finds his new team in free agency",
-          "url": "https://sports.mynorthwest.com/mlb/seattle-mariners/former-seattle-mariners-victor-robles-new-york-yankees-free-agency",
-          "source": "Seattle Sports"
-        },
-        {
-          "title": "Yankees, Greg Jones Agree To Minor League Deal",
-          "url": "https://www.mlbtraderumors.com/2026/12/yankees-greg-jones-agree-to-minor-league-deal.html",
-          "source": "MLB Trade Rumors"
-        },
-        {
-          "title": "Yankees news: New York adds outfielder on minor league deal",
-          "url": "https://www.pinstripealley.com/yankees-news/216086/yankees-news-free-agent-signing-greg-jones-minor-league-deal-speed-power-first-round-pick-kosei-hiroike-michael-kay-caballero",
-          "source": "Pinstripe Alley"
-        }
-      ]
-    },
-    {
-      "keyword": "detroit tigers",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Fri, 4 Dec 2026 02:00:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd7Bc2GEEpka_JDn7zE3ojHIw9vkHc4_lnJAAhLAcBYqi3nIKMnk1SfQwNNuo",
-      "news": [
-        {
-          "title": "Tigers president Scott Harris: More signings possible after lockout",
-          "url": "https://www.detroitnews.com/story/sports/mlb/tigers/2026/12/02/scott-harris-says-tigers-could-make-more-signings-after-mlbs-lockout/93050865007/",
-          "source": "The Detroit News"
-        },
-        {
-          "title": "How could Detroit Tigers handle either a short or long lockout?",
-          "url": "https://www.freep.com/story/sports/columnists/jeff-seidel/2026/12/03/mlb-lockout-detroit-tigers-scott-harris/93057374007/",
-          "source": "Detroit Free Press"
-        },
-        {
-          "title": "MLB’s offseason is on hold. How much work do the Tigers have left?",
-          "url": "https://www.mlive.com/tigers/2026/12/mlbs-offseason-is-on-hold-how-much-work-do-the-tigers-have-left.html",
-          "source": "MLive.com"
+          "title": "AI-generated feature film opens in Los Angeles theater",
+          "url": "https://www.yahoo.com/news/videos/ai-generated-feature-film-opens-014634614.html",
+          "source": "Yahoo"
         }
       ]
     }

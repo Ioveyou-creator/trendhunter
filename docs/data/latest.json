@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-04T11:15:00+00:00",
+  "generated_at": "2026-12-05T03:51:02+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-04T11:04:37+00:00"
+      "fetched_at": "2026-12-05T03:39:40+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 429, r/NintendoSwitch: HTTP 404",
-      "fetched_at": "2026-12-04T11:15:00+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 429, r/funkopop: HTTP 404, r/lego: HTTP 404, r/Sneakers: HTTP 429, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 404",
+      "fetched_at": "2026-12-05T03:51:02+00:00"
     },
     "events": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2026-12-04T11:15:00+00:00"
+      "fetched_at": "2026-12-05T03:51:02+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 65,
       "reasons": [
-        "이벤트 D-21 (2026-12-25), 지금 준비할 때"
+        "이벤트 D-20 (2026-12-25), 지금 준비할 때"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 21,
+        "days_left": 20,
         "prep_by": "2026-11-25",
         "status": "prepare_now"
       },
@@ -56,7 +56,7 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 2
+        "streak": 3
       }
     }
   ],
@@ -65,7 +65,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 21,
+      "days_left": 20,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "prepare_now",
@@ -83,116 +83,101 @@
   ],
   "other_trends": [
     {
-      "keyword": "cruise",
+      "keyword": "sylvester stallone movie theater reduction",
       "traffic_label": "5000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=cruise&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=cruise",
-        "naver": "https://search.shopping.naver.com/search/all?query=cruise"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=sylvester+stallone+movie+theater+reduction&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=sylvester+stallone+movie+theater+reduction",
+        "naver": "https://search.shopping.naver.com/search/all?query=sylvester+stallone+movie+theater+reduction"
       }
     },
     {
-      "keyword": "aryna sabalenka",
+      "keyword": "spurs game",
+      "traffic_label": "2000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=spurs+game&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=spurs+game",
+        "naver": "https://search.shopping.naver.com/search/all?query=spurs+game"
+      }
+    },
+    {
+      "keyword": "stephon castle",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=aryna+sabalenka&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=aryna+sabalenka",
-        "naver": "https://search.shopping.naver.com/search/all?query=aryna+sabalenka"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=stephon+castle&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=stephon+castle",
+        "naver": "https://search.shopping.naver.com/search/all?query=stephon+castle"
       }
     },
     {
-      "keyword": "servicio de control de inmigración y aduanas",
+      "keyword": "wemby",
+      "traffic_label": "1000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=wemby&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=wemby",
+        "naver": "https://search.shopping.naver.com/search/all?query=wemby"
+      }
+    },
+    {
+      "keyword": "dylan harper",
+      "traffic_label": "1000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=dylan+harper&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=dylan+harper",
+        "naver": "https://search.shopping.naver.com/search/all?query=dylan+harper"
+      }
+    },
+    {
+      "keyword": "jennifer aniston",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=servicio+de+control+de+inmigraci%C3%B3n+y+aduanas&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=servicio+de+control+de+inmigraci%C3%B3n+y+aduanas",
-        "naver": "https://search.shopping.naver.com/search/all?query=servicio+de+control+de+inmigraci%C3%B3n+y+aduanas"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jennifer+aniston&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jennifer+aniston",
+        "naver": "https://search.shopping.naver.com/search/all?query=jennifer+aniston"
       }
     },
     {
-      "keyword": "vladimir guerrero jr",
+      "keyword": "yaroslav amosov",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=vladimir+guerrero+jr&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=vladimir+guerrero+jr",
-        "naver": "https://search.shopping.naver.com/search/all?query=vladimir+guerrero+jr"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=yaroslav+amosov&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=yaroslav+amosov",
+        "naver": "https://search.shopping.naver.com/search/all?query=yaroslav+amosov"
       }
     },
     {
-      "keyword": "sarov",
+      "keyword": "de'aaron fox",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=sarov&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=sarov",
-        "naver": "https://search.shopping.naver.com/search/all?query=sarov"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=de%27aaron+fox&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=de%27aaron+fox",
+        "naver": "https://search.shopping.naver.com/search/all?query=de%27aaron+fox"
       }
     },
     {
-      "keyword": "sa vs ban",
+      "keyword": "santi aldama",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=sa+vs+ban&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=sa+vs+ban",
-        "naver": "https://search.shopping.naver.com/search/all?query=sa+vs+ban"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=santi+aldama&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=santi+aldama",
+        "naver": "https://search.shopping.naver.com/search/all?query=santi+aldama"
       }
     },
     {
-      "keyword": "atlanta weather",
+      "keyword": "gods don't give gifts",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=atlanta+weather&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=atlanta+weather",
-        "naver": "https://search.shopping.naver.com/search/all?query=atlanta+weather"
-      }
-    },
-    {
-      "keyword": "nc lottery",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nc+lottery&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nc+lottery",
-        "naver": "https://search.shopping.naver.com/search/all?query=nc+lottery"
-      }
-    },
-    {
-      "keyword": "new york yankees",
-      "traffic_label": "100+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=new+york+yankees&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=new+york+yankees",
-        "naver": "https://search.shopping.naver.com/search/all?query=new+york+yankees"
-      }
-    },
-    {
-      "keyword": "detroit tigers",
-      "traffic_label": "100+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=detroit+tigers&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=detroit+tigers",
-        "naver": "https://search.shopping.naver.com/search/all?query=detroit+tigers"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=gods+don%27t+give+gifts&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=gods+don%27t+give+gifts",
+        "naver": "https://search.shopping.naver.com/search/all?query=gods+don%27t+give+gifts"
       }
     }
   ],
-  "date": "2026-12-04",
-  "dropped": [
-    {
-      "id": "5fc66fc2ca",
-      "title": "the body season 2",
-      "query": "the body season 2",
-      "score": 39,
-      "rank": 2
-    },
-    {
-      "id": "086a3452c7",
-      "title": "jackson state vs memphis",
-      "query": "jackson state vs memphis",
-      "score": 37,
-      "rank": 3
-    }
-  ],
+  "date": "2026-12-05",
+  "dropped": [],
   "history": {
-    "date": "2026-12-04",
-    "previous_date": "2026-12-03",
+    "date": "2026-12-05",
+    "previous_date": "2026-12-04",
     "new_count": 0
   }
 }
