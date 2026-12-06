@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-05T03:51:02+00:00",
+  "generated_at": "2026-12-06T03:27:48+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-05T03:39:40+00:00"
+      "fetched_at": "2026-12-06T03:16:56+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 429, r/funkopop: HTTP 404, r/lego: HTTP 404, r/Sneakers: HTTP 429, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 404",
-      "fetched_at": "2026-12-05T03:51:02+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
+      "fetched_at": "2026-12-06T03:27:48+00:00"
     },
     "events": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2026-12-05T03:51:02+00:00"
+      "fetched_at": "2026-12-06T03:27:48+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 65,
       "reasons": [
-        "이벤트 D-20 (2026-12-25), 지금 준비할 때"
+        "이벤트 D-19 (2026-12-25), 지금 준비할 때"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 20,
+        "days_left": 19,
         "prep_by": "2026-11-25",
         "status": "prepare_now"
       },
@@ -56,7 +56,7 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 3
+        "streak": 4
       }
     }
   ],
@@ -65,7 +65,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 20,
+      "days_left": 19,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "prepare_now",
@@ -83,101 +83,101 @@
   ],
   "other_trends": [
     {
-      "keyword": "sylvester stallone movie theater reduction",
+      "keyword": "cruz azul",
       "traffic_label": "5000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=sylvester+stallone+movie+theater+reduction&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=sylvester+stallone+movie+theater+reduction",
-        "naver": "https://search.shopping.naver.com/search/all?query=sylvester+stallone+movie+theater+reduction"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=cruz+azul&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=cruz+azul",
+        "naver": "https://search.shopping.naver.com/search/all?query=cruz+azul"
       }
     },
     {
-      "keyword": "spurs game",
+      "keyword": "brady quinn",
       "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=spurs+game&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=spurs+game",
-        "naver": "https://search.shopping.naver.com/search/all?query=spurs+game"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=brady+quinn&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=brady+quinn",
+        "naver": "https://search.shopping.naver.com/search/all?query=brady+quinn"
       }
     },
     {
-      "keyword": "stephon castle",
+      "keyword": "usc bowl game participation stance",
+      "traffic_label": "2000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=usc+bowl+game+participation+stance&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=usc+bowl+game+participation+stance",
+        "naver": "https://search.shopping.naver.com/search/all?query=usc+bowl+game+participation+stance"
+      }
+    },
+    {
+      "keyword": "jayson tatum",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=stephon+castle&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=stephon+castle",
-        "naver": "https://search.shopping.naver.com/search/all?query=stephon+castle"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jayson+tatum&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jayson+tatum",
+        "naver": "https://search.shopping.naver.com/search/all?query=jayson+tatum"
       }
     },
     {
-      "keyword": "wemby",
+      "keyword": "urban meyer",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=wemby&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=wemby",
-        "naver": "https://search.shopping.naver.com/search/all?query=wemby"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=urban+meyer&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=urban+meyer",
+        "naver": "https://search.shopping.naver.com/search/all?query=urban+meyer"
       }
     },
     {
-      "keyword": "dylan harper",
-      "traffic_label": "1000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=dylan+harper&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=dylan+harper",
-        "naver": "https://search.shopping.naver.com/search/all?query=dylan+harper"
-      }
-    },
-    {
-      "keyword": "jennifer aniston",
+      "keyword": "toluca vs palmeiras",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jennifer+aniston&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jennifer+aniston",
-        "naver": "https://search.shopping.naver.com/search/all?query=jennifer+aniston"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=toluca+vs+palmeiras&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=toluca+vs+palmeiras",
+        "naver": "https://search.shopping.naver.com/search/all?query=toluca+vs+palmeiras"
       }
     },
     {
-      "keyword": "yaroslav amosov",
+      "keyword": "mark ingram ii",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=yaroslav+amosov&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=yaroslav+amosov",
-        "naver": "https://search.shopping.naver.com/search/all?query=yaroslav+amosov"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=mark+ingram+ii&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=mark+ingram+ii",
+        "naver": "https://search.shopping.naver.com/search/all?query=mark+ingram+ii"
       }
     },
     {
-      "keyword": "de'aaron fox",
+      "keyword": "elizabeth smart",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=de%27aaron+fox&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=de%27aaron+fox",
-        "naver": "https://search.shopping.naver.com/search/all?query=de%27aaron+fox"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=elizabeth+smart&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=elizabeth+smart",
+        "naver": "https://search.shopping.naver.com/search/all?query=elizabeth+smart"
       }
     },
     {
-      "keyword": "santi aldama",
+      "keyword": "hurricanes hockey",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=santi+aldama&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=santi+aldama",
-        "naver": "https://search.shopping.naver.com/search/all?query=santi+aldama"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=hurricanes+hockey&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=hurricanes+hockey",
+        "naver": "https://search.shopping.naver.com/search/all?query=hurricanes+hockey"
       }
     },
     {
-      "keyword": "gods don't give gifts",
+      "keyword": "lubbock weather",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=gods+don%27t+give+gifts&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=gods+don%27t+give+gifts",
-        "naver": "https://search.shopping.naver.com/search/all?query=gods+don%27t+give+gifts"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=lubbock+weather&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=lubbock+weather",
+        "naver": "https://search.shopping.naver.com/search/all?query=lubbock+weather"
       }
     }
   ],
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "dropped": [],
   "history": {
-    "date": "2026-12-05",
-    "previous_date": "2026-12-04",
+    "date": "2026-12-06",
+    "previous_date": "2026-12-05",
     "new_count": 0
   }
 }
