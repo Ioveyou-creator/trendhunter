@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-06T03:16:56+00:00",
+  "fetched_at": "2026-12-07T03:32:10+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "cruz azul",
+      "keyword": "chris boswell",
       "traffic": 5000,
       "traffic_label": "5000+",
-      "pub_date": "Sat, 5 Dec 2026 18:30:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyeleMZ6yUeFkW6VKhA38yi9OTAY7fSCWBdQJ1MtH8I8NVecwDXL81FKCOJKU",
+      "pub_date": "Sun, 6 Dec 2026 18:40:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8Snkk3fv6Mu6sYL-N-ycBPYtN0-aeGt_vJoqRPbRR6pb5GMLxgZWvD4SOrY8",
       "news": [
         {
-          "title": "Predicted lineups for Cruz Azul vs Toluca today in 2026 Liga MX Apertura on December 5",
-          "url": "https://bolavip.com/en/soccer/lineups-for-cruz-azul-vs-toluca-today-in-2026-liga-mx-apertura-on-december-5",
-          "source": "Bolavip US"
+          "title": "Boswell breaks Steelers all-time scoring record",
+          "url": "https://www.steelers.com/news/boswell-breaks-steelers-all-time-scoring-record",
+          "source": "Steelers.com"
         },
         {
-          "title": "Licensable picture: Liga MX - Semi Final - First Leg - Toluca v Cruz Azul",
-          "url": "https://www.reutersconnect.com/item/liga-mx-semi-final-first-leg-toluca-v-cruz-azul/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjIwUEExUFozUQ",
-          "source": "Reuters Connect"
+          "title": "Chris Boswell Breaks Steelers Franchise Record",
+          "url": "https://sports.yahoo.com/nfl/articles/chris-boswell-breaks-steelers-franchise-024429264.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Antonio Mohamed: The Semifinals King of Liga MX – Can He Keep His Unbelievable Streak Alive?",
-          "url": "https://www.soyfutbol.com/en/news/antonio-mohamed-the-semifinals-king-of-liga-mx--can-he-keep-his-unbelievable-streak-alive-20261205-0008.html",
-          "source": "Soy Futbol"
+          "title": "Chris Boswell makes all five kicks in Week 12",
+          "url": "https://www.fantasypros.com/nfl/news/623586/chris-boswell-makes-all-five-kicks-week-12.php",
+          "source": "FantasyPros"
         }
       ]
     },
     {
-      "keyword": "brady quinn",
+      "keyword": "gilded age season 4 episode 6",
       "traffic": 2000,
       "traffic_label": "2000+",
-      "pub_date": "Sat, 5 Dec 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNBI068bqgHJGaZipCl_ei43lIzhtDXvl0omUOj-OcxEKlCgkN25KeHgD-5gI",
+      "pub_date": "Sun, 6 Dec 2026 19:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGHhqMCRJ7wKqwKFgauzjGWXgfVWJfMEuaIHzIG7DGUdOYg36_1IKtmOTvgic",
       "news": [
         {
-          "title": "‘25% of the CFP field should be Big 12 teams’: Brett Yormark stumps for Utah, BYU, Texas Tech ahead of championship game",
-          "url": "https://www.deseret.com/sports/2026/12/04/brett-yormark-cfp-press-conference-big-12-championship-game/",
-          "source": "Deseret News"
+          "title": "‘The Gilded Age’ Season 4, Episode 6 Images, Plot Shared By HBO",
+          "url": "https://www.imdb.com/news/ni66138720/?ref_=int_nwr_1",
+          "source": "IMDb"
         },
         {
-          "title": "Should 3 Big 12 Teams Make The College Football Playoff Field?",
-          "url": "https://www.foxsports.com/stories/college-football/brady-quinn-texas-tech-should-not-penalized-big-12-title-game-loss",
-          "source": "FOX Sports"
+          "title": "‘The Gilded Age’ Episode-6 Recap: A Woman on the Rise",
+          "url": "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-6-hbo.html",
+          "source": "Vulture"
         },
         {
-          "title": "The Big 12 shouldn’t have to beg",
-          "url": "https://kstatecollegian.com/2026/12/03/the-big-12-shouldnt-have-to-beg/",
-          "source": "Kansas State Collegian"
+          "title": "‘The Gilded Age’ Hits Series High of 5.2 Million Viewers in Three Days",
+          "url": "https://variety.com/2026/tv/news/the-gilded-age-episode-5-ratings-1236964703/",
+          "source": "Variety"
         }
       ]
     },
     {
-      "keyword": "usc bowl game participation stance",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Sat, 5 Dec 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8k_h9DDvtyNAd1REWWQ-UYJ36JJwgSHGjgK8dJIqDx_No-EFDGRJ8IBA93Pk",
-      "news": [
-        {
-          "title": "USC Confirms Stance on Bowl Game After Ohio State Opt-Out Amid Slim CFP Bracket Hopes",
-          "url": "https://bleacherreport.com/articles/25541794-usc-confirms-stance-bowl-game-after-ohio-state-opt-out-amid-slim-cfp-bracket-hopes",
-          "source": "Bleacher Report"
-        },
-        {
-          "title": "USC coach Lincoln Riley still stumping for College Football Playoff spot",
-          "url": "https://www.cbssports.com/college-football/news/usc-coach-lincoln-riley-still-stumping-for-college-football-playoff-spot/",
-          "source": "CBS Sports"
-        },
-        {
-          "title": "One Playoff Path USC Trojans Should Monitor During Conference Championship Games",
-          "url": "https://www.si.com/college/usc/football/one-playoff-path-usc-trojans-monitor-conference-championship-games",
-          "source": "Sports Illustrated"
-        }
-      ]
-    },
-    {
-      "keyword": "jayson tatum",
+      "keyword": "lee ho-jae",
       "traffic": 1000,
       "traffic_label": "1000+",
-      "pub_date": "Sat, 5 Dec 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqgT3OImAQuXmU5HNBMvaNqDQWPyCU4IjhjO573Aa4Zn_jafUUYzV6LdQWn7Q",
+      "pub_date": "Sun, 6 Dec 2026 18:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1TOT_oXbKr9zpRBPK8v3uIhvxDOEqvIEGevUnUwqlyx9MzEFYZcjGPVQ_8eE",
       "news": [
         {
-          "title": "Nine months after return, Jayson Tatum provides a progress report: ‘I just feel a little bit better every single day’",
-          "url": "https://www.bostonglobe.com/2026/12/04/sports/jayson-tatum-celtics/",
-          "source": "The Boston Globe"
+          "title": "Veteran actor Lee Ho-jae dies at 85",
+          "url": "https://www.koreatimes.co.kr/lifestyle/arts-theater/20261206/veteran-actor-lee-ho-jae-dies-at-85",
+          "source": "The Korea Times"
         },
         {
-          "title": "Celtics Notes: Tatum, Conley, NBA Cup, T. Murphy",
-          "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
+          "title": "He Was on Stage Until the Day Before His Death... Tributes Pour In for the Late Lee Ho-jae From Moon Hee-kyung, Nam Myeong-ryeol and the National Theater Company of Korea",
+          "url": "https://www.sportschosun.com/en/celebrity/2026-12-06/202612060100036630002631",
+          "source": "스포츠조선"
+        },
+        {
+          "title": "Kim Tae-ri Visits Funeral for South Korean Theater Great Lee Ho-jae",
+          "url": "https://www.mk.co.kr/en/hot-issues/12227405",
+          "source": "매일경제"
+        }
+      ]
+    },
+    {
+      "keyword": "clowney",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Sun, 6 Dec 2026 19:10:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsqQDGx531EtxJ-sQehZzNfbaZI1FpiZdNIIaoPe0TFuBBkbwcjqnY0sSFRE0",
+      "news": [
+        {
+          "title": "Paul George Shares Honest Thoughts on Celtics Coach Joe Mazzulla",
+          "url": "https://nesn.com/boston-celtics/news/paul-george-honest-thoughts-celtics-coach-joe-mazzulla/064fd1206357bb4d13c2d45e",
+          "source": "NESN"
+        },
+        {
+          "title": "Atlantic Notes: George, Pritchard, Clowney, Graves",
+          "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-george-pritchard-clowney-graves.html",
           "source": "Hoops Rumors"
         },
         {
-          "title": "Jayson Tatum says feeling like his pre-injury self ‘takes a little time’ - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7836728/2026/12/04/nba-boston-celtics-jayson-tatum-injury-recovery/",
-          "source": "The New York Times"
+          "title": "Celtics trade addition shares telling revelation after win over Hornets",
+          "url": "https://www.masslive.com/celtics/2026/12/celtics-trade-addition-shares-telling-revelation-after-win-over-hornets.html",
+          "source": "MassLive"
         }
       ]
     },
     {
-      "keyword": "urban meyer",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Sat, 5 Dec 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkHIjuj2OkV6S5qQdiEXe4gIO89wwyIp-qQWpBo2Okj5JlYQnOrbhipo-5ehM",
+      "keyword": "sonni pacheco",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Sun, 6 Dec 2026 19:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4jl4kCcg6E_AEPbuXC9KjxhQ6meM2k2zTMOiy3NMtQKlCLa8rquKCgurpm98",
       "news": [
         {
-          "title": "Bryce Underwood's Michigan future in doubt after latest ESPN report",
-          "url": "https://sports.yahoo.com/college-football/articles/bryce-underwoods-michigan-future-doubt-052422237.html",
+          "title": "Who Is Sonni Pacheco? Meet Jeremy Renner’s Ex-Wife Who Joined ‘Selling Sunset’ Season 10",
+          "url": "https://www.imdb.com/news/ni66141298/?ref_=int_nwr_1",
+          "source": "IMDb"
+        },
+        {
+          "title": "Every Time ‘Selling Sunset’ Mentioned Jeremy Renner After His Ex-Wife Sonni Pacheco Joined the Show",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/every-time-selling-sunset-mentioned-230044101.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Meet the 4 Agents in ‘Selling Sunset’ Season 10, Including a ‘Selling the City’ Alum and Jeremy Renner’s Ex",
+          "url": "https://www.cosmopolitan.com/entertainment/tv/a74614608/selling-sunset-new-cast-members-season-10/",
+          "source": "Cosmopolitan"
+        }
+      ]
+    },
+    {
+      "keyword": "vanderbilt basketball",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Sun, 6 Dec 2026 18:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlfDQ_kuEMDgZoOu19M8E6gUQWoUtbGu9bPTJQSxwUK7je9ACUow_djmdbEjg",
+      "news": [
+        {
+          "title": "Vanderbilt Commodores vs. California Golden Bears: Game Highlights",
+          "url": "https://www.espn.com/video/clip/_/id/50710718/game-highlights",
+          "source": "ESPN"
+        },
+        {
+          "title": "Vanderbilt Men's Basketball | California Clash",
+          "url": "https://vucommodores.com/news/2026/12/05/california-clash",
+          "source": "Vanderbilt Commodores"
+        },
+        {
+          "title": "Game 10: Vanderbilt Commodores at California Golden Bears",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-10-vanderbilt-commodores-california-005110818.html",
+          "source": "Yahoo Sports"
+        }
+      ]
+    },
+    {
+      "keyword": "ben roethlisberger",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Sun, 6 Dec 2026 18:50:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdCH-c-WXCsYK8N6cP7k5BIrAiZ-S738pXXQwQcHPAnQDlbcxFqroEoBhVpXc",
+      "news": [
+        {
+          "title": "Steelers Once Considered Patrick Mahomes",
+          "url": "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-once-considered-patrick-mahomes",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "‘We chose not to do it’: Patrick Mahomes was almost Ben Roethlisberger’s replacement",
+          "url": "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/we-chose-not-do-it-patrick-mahomes-was-almost-ben-roethlisbergers-replacement/6R57K5WNQREEBJJKMJLILIW55U/",
+          "source": "WPXI"
+        },
+        {
+          "title": "'Everybody Loved Him': Todd Haley Explains How Close Steelers Came To Drafting Patrick Mahomes",
+          "url": "https://steelersdepot.com/2026/12/everybody-loved-him-todd-haley-explains-how-close-steelers-came-to-drafting-patrick-mahomes/",
+          "source": "Steelers Depot"
+        }
+      ]
+    },
+    {
+      "keyword": "argentine primera división",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Sun, 6 Dec 2026 19:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOblM6Ri96l7oxhT1f4FlTROGGTWGLDBblciAfMA-ffqkXlXrUVzZZxieECFk",
+      "news": [
+        {
+          "title": "👀Why was the Clausura semi-final schedule delayed?",
+          "url": "https://sports.yahoo.com/soccer/articles/why-clausura-semi-final-schedule-021100522.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Urban Meyer suggests Michigan QB Bryce Underwood transfer to 'restart'",
-          "url": "https://www.on3.com/news/urban-meyer-suggests-michigan-qb-bryce-underwood-transfer-to-restart/",
-          "source": "On3"
+          "title": "Watch Rosario Central vs Boca Juniors live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-rosario-central-v-boca-juniors/blt1d4beb2d5c113791",
+          "source": "Goal.com"
         },
         {
-          "title": "Bryce Underwood grade vs Ohio State: Near failure for Michigan QB",
-          "url": "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/11/28/michigan-wolverines-football-bryce-underwood-ohio-state-grade/92992606007/",
-          "source": "Detroit Free Press"
+          "title": "Pitchside: El camino de River Plate hacia las semifinales del Clausura",
+          "url": "https://onefootball.com/en/video/pitchside-el-camino-de-river-plate-hacia-las-semifinales-del-clausura-43875002",
+          "source": "OneFootball"
         }
       ]
     },
     {
-      "keyword": "toluca vs palmeiras",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sat, 5 Dec 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkMZmlvba1DHJenTjFUa4Gno3ejzlygw0Yzw5FrU5kwSKUAkEhY2eni8GLUkk",
+      "keyword": "spacex ipo lockup expiration date",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Sun, 6 Dec 2026 19:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT60h7lBgubZTvUhkl5RjPunrmddNhO9PzOLyZoKjvYOZ3yRhgO_6FiGo9dK44",
       "news": [
         {
-          "title": "Brazilian Giants Bank R17m With Eye On Potential Sundowns Clash",
-          "url": "https://www.soccerladuma.co.za/international/rest-of-world/brazilian-giants-palmeiras-bank-r17m-with-eye-on-potential-mamelodi-sundowns-clash",
-          "source": "Soccer Laduma"
+          "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spacexs-180-day-ipo-lockup-235802771.html",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Toluca Sets Its Clock for Palmeiras Showdown in the Intercontinental Cup—Ready for the Challenge?",
-          "url": "https://www.soyfutbol.com/en/leagues/toluca-sets-its-clock-for-palmeiras-showdown-in-the-intercontinental-cupready-for-the-challenge-20261205-0043.html",
-          "source": "Soy Futbol"
+          "title": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
+          "url": "https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/",
+          "source": "The Motley Fool"
         },
         {
-          "title": "Helinho, Paulinho Headline Toluca's Weapons vs Palmeiras",
-          "url": "https://sports.yahoo.com/soccer/articles/helinho-paulinho-headline-tolucas-weapons-200400546.html",
+          "title": "US Stock Market Update | SpaceX (SPCX.US) Falls Over 5% as Merger with Tesla Enters Evaluation Stage Without Agreement Reached",
+          "url": "https://www.moomoo.com/news/post/1006722471/us-stock-market-update-spacex-spcxus-falls-over-5-as",
+          "source": "Moomoo"
+        }
+      ]
+    },
+    {
+      "keyword": "texans coach",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Sun, 6 Dec 2026 18:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwhx-lHQxPQuRe07mhaGP3RMmD-e1T_bFEBnym6reBZyeJH8aNtF7ZoO1-ESY",
+      "news": [
+        {
+          "title": "Eagles Lose Coach to Texas A&M Before Cardinals Game",
+          "url": "https://sports.yahoo.com/nfl/articles/eagles-lose-coach-texas-m-222306100.html",
           "source": "Yahoo Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "mark ingram ii",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sat, 5 Dec 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIWTk4HfxaLF3v81g2ILtW3GIfVS3OAc_cggXozJA4HYUgk5qCP5VpnRMwCBs",
-      "news": [
-        {
-          "title": "NCAA Basketball: West Coast Conference Tournament Championship-Gonzaga vs Santa Clara",
-          "url": "https://awfulannouncing.com/college-basketball/wcc-renews-media-rights-agreements-espn-cbs.html/attachment/ncaa-basketball-west-coast-conference-tournament-championship-gonzaga-vs-santa-clara/",
-          "source": "Awful Announcing"
         },
         {
-          "title": "Joel Klatt",
-          "url": "https://awfulannouncing.com/college-football/joel-klatt-goes-to-bat-24-team-college-football-playoff.html/attachment/aaklatt-3",
-          "source": "Awful Announcing"
+          "title": "Jerrod Johnson returning to Aggieland as QB Coach",
+          "url": "https://www.goodbullhunting.com/texas-am-aggie-football/41595/jerrod-johnson-returning-to-aggieland-as-qb-coach",
+          "source": "Good Bull Hunting"
         },
         {
-          "title": "Paul Finebaum",
-          "url": "https://awfulannouncing.com/college-football/paul-finebaum-cfp-hunter-yurachek.html/attachment/screen-shot-2026-12-03-at-12-22-09-pm",
-          "source": "Awful Announcing"
-        }
-      ]
-    },
-    {
-      "keyword": "elizabeth smart",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sat, 5 Dec 2026 18:30:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjUpqMSPA2mKA5T7v2g2ohUz7VEQSuL0Cchiv0SMnyn1AjMNHHNUKSryNLvHM",
-      "news": [
-        {
-          "title": "Elizabeth Smart | Kidnapping, Documentary, Bodybuilding, Husband, & Facts",
-          "url": "https://www.britannica.com/biography/Elizabeth-Smart-American-activist",
-          "source": "Britannica"
-        },
-        {
-          "title": "Elizabeth Smart Details First Crossing Paths With Abductor One Year Before Kidnapping",
-          "url": "https://www.eonline.com/news/1438597/elizabeth-smart-saw-abductor-brian-david-mitchell-a-year-before-kidnapping",
-          "source": "E! News"
-        },
-        {
-          "title": "Elizabeth Smart tells her story of survival after joining Utah nonprofit for advocacy, policy change",
-          "url": "https://www.abc4.com/news/local-news/elizabeth-smart-speaks-joins-utah-advocacy-nonprofit/",
-          "source": "ABC4 Utah"
-        }
-      ]
-    },
-    {
-      "keyword": "hurricanes hockey",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sat, 5 Dec 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
-      "news": [
-        {
-          "title": "Maple Leafs at Hurricanes projected lineups",
-          "url": "https://www.nhl.com/news/toronto-maple-leafs-carolina-hurricanes-game-preview-december-5-2026",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Hurricanes host Maple Leafs for 'Saturday Night Hockey on WRAL'",
-          "url": "https://www.wral.com/news/local/hurricanes-maple-leafs-december-5-2026/",
-          "source": "WRAL"
-        },
-        {
-          "title": "Saturday Night in Raleighwood: Hurricanes host Toronto",
-          "url": "https://www.canescountry.com/carolina-hurricanes-game-day-previews/54810/saturday-night-in-raleighwood-hurricanes-host-toronto",
-          "source": "Canes Country"
-        }
-      ]
-    },
-    {
-      "keyword": "lubbock weather",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sat, 5 Dec 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOoXrTxebhhbkAw-EOor0b6p75jI_LKQFxSFX_iJgxNZqFXdlf-jDnF70F2c",
-      "news": [
-        {
-          "title": "Person seriously injured after falling from pickup bed",
-          "url": "https://www.everythinglubbock.com/news/local-news/person-seriously-injured-after-falling-from-pickup-bed/",
-          "source": "EverythingLubbock.com"
-        },
-        {
-          "title": "1 person seriously injured after falling from truck bed",
-          "url": "https://www.kcbd.com/2026/12/05/1-person-seriously-injured-after-falling-truck-bed/",
-          "source": "KCBD"
-        },
-        {
-          "title": "Three injured in East Lubbock after alleged shooting",
-          "url": "https://www.everythinglubbock.com/news/local-news/three-injured-in-east-lubbock-after-alleged-shooting/",
-          "source": "EverythingLubbock.com"
+          "title": "Eagles assistant coach reportedly leaving Philly",
+          "url": "https://www.bleedinggreennation.com/news/192506/eagles-assistant-coach-reportedly-leaving-philly",
+          "source": "Bleeding Green Nation"
         }
       ]
     }
