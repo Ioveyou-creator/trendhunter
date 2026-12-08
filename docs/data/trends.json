@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-07T03:32:10+00:00",
+  "fetched_at": "2026-12-08T07:44:44+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "chris boswell",
+      "keyword": "daycare center",
       "traffic": 5000,
       "traffic_label": "5000+",
-      "pub_date": "Sun, 6 Dec 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8Snkk3fv6Mu6sYL-N-ycBPYtN0-aeGt_vJoqRPbRR6pb5GMLxgZWvD4SOrY8",
+      "pub_date": "Mon, 7 Dec 2026 23:10:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSvJP-EmHztcYKQGHOTZrcsY79Ejrf4fAXexLMdf4ghmn6yTwE7BiHJKA2NCc",
       "news": [
         {
-          "title": "Boswell breaks Steelers all-time scoring record",
-          "url": "https://www.steelers.com/news/boswell-breaks-steelers-all-time-scoring-record",
-          "source": "Steelers.com"
+          "title": "Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care",
+          "url": "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
+          "source": "The New York Times"
         },
         {
-          "title": "Chris Boswell Breaks Steelers Franchise Record",
-          "url": "https://sports.yahoo.com/nfl/articles/chris-boswell-breaks-steelers-franchise-024429264.html",
-          "source": "Yahoo Sports"
+          "title": "New York’s ‘Blindsided’ CEOs Fume Over Hochul’s Tax-Hike Plan",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/new-york-s-blindsided-ceos-fume-over-hochul-s-tax-hike-plan",
+          "source": "Bloomberg.com"
         },
         {
-          "title": "Chris Boswell makes all five kicks in Week 12",
-          "url": "https://www.fantasypros.com/nfl/news/623586/chris-boswell-makes-all-five-kicks-week-12.php",
-          "source": "FantasyPros"
+          "title": "New York governor wants to raise taxes on big businesses and the wealthy to pay for free childcare",
+          "url": "https://apnews.com/article/hochul-mamdani-taxes-child-care-f02eddb22d1b83266b367c2e84db4801",
+          "source": "AP News"
         }
       ]
     },
     {
-      "keyword": "gilded age season 4 episode 6",
+      "keyword": "game awards",
       "traffic": 2000,
       "traffic_label": "2000+",
-      "pub_date": "Sun, 6 Dec 2026 19:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGHhqMCRJ7wKqwKFgauzjGWXgfVWJfMEuaIHzIG7DGUdOYg36_1IKtmOTvgic",
+      "pub_date": "Mon, 7 Dec 2026 23:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQp3CnJ_K24hf43-nLq9mYDYSNHIi5eLuUwA2BhqUwSsuoXnKveMwehw98VG0s",
       "news": [
         {
-          "title": "‘The Gilded Age’ Season 4, Episode 6 Images, Plot Shared By HBO",
-          "url": "https://www.imdb.com/news/ni66138720/?ref_=int_nwr_1",
+          "title": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
+          "url": "https://www.imdb.com/news/ni66143080/?ref_=ttnw_art_perm",
           "source": "IMDb"
         },
         {
-          "title": "‘The Gilded Age’ Episode-6 Recap: A Woman on the Rise",
-          "url": "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-6-hbo.html",
-          "source": "Vulture"
+          "title": "All six Game of the Year 2026 nominees – and the three you need to play",
+          "url": "https://www.the-independent.com/extras/indybest/gadgets-tech/video-games-consoles/game-awards-2026-nominees-b3098198.html",
+          "source": "The Independent"
         },
         {
-          "title": "‘The Gilded Age’ Hits Series High of 5.2 Million Viewers in Three Days",
-          "url": "https://variety.com/2026/tv/news/the-gilded-age-episode-5-ratings-1236964703/",
+          "title": "Watch The Game Awards 2026 Live On Disney+",
+          "url": "https://www.disneyplus.com/explore/articles/game-awards-2026",
+          "source": "Disney Plus"
+        }
+      ]
+    },
+    {
+      "keyword": "shane winnings promise keepers",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Mon, 7 Dec 2026 23:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9bRAyjl8DfwHlXJJplwRPPQIdSDZpFCtcf8jAYggASxlcZFctAXgULDuFaV8",
+      "news": [
+        {
+          "title": "CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use",
+          "url": "https://religionnews.com/2026/12/07/ceo-of-evangelical-mens-ministry-promise-keepers-steps-down-over-infidelity-porn-consumption/",
+          "source": "Religion News Service"
+        },
+        {
+          "title": "Promise Keepers CEO steps down, confesses marriage failings",
+          "url": "https://wng.org/sift/mens-ministry-leader-tpusa-speaker-steps-down-after-confession-1796652587",
+          "source": "WORLD News Group"
+        },
+        {
+          "title": "Significantly More Serious’—Promise Keepers Breaks Silence Revealing Additional Misconduct by Former CEO Shane Winnings; Announces New Interim CEO",
+          "url": "https://churchleaders.com/news/2226541-promise-keepers-shane-winnings-more-serious-additional-misconduct-interim-ceo.html/2",
+          "source": "ChurchLeaders"
+        }
+      ]
+    },
+    {
+      "keyword": "back 4 blood 2",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Mon, 7 Dec 2026 22:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6R-A1LFkL0lNzT7JEqBXvYAlPedROja8R4UmZoIhkeQPYmUg3ME3WVccvDzA",
+      "news": [
+        {
+          "title": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
+          "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
+          "source": "Gematsu"
+        },
+        {
+          "title": "Back 4 Blood 2 Listing Emerges on SteamDB",
+          "url": "https://cwibc.co.id/en/back-4-blood-2-steamdb-listing",
+          "source": "cwibc.co.id"
+        },
+        {
+          "title": "Back 4 Blood 2 Closed Beta Test Reportedly Discovered on SteamDB",
+          "url": "https://gamingbolt.com/back-4-blood-2-closed-beta-test-reportedly-discovered-on-steamdb",
+          "source": "GamingBolt"
+        }
+      ]
+    },
+    {
+      "keyword": "lily collins",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Mon, 7 Dec 2026 22:30:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRloAe11LlO99QJGHx9ZjJy7AMgTA-TLF_SJPJ7vYRho-sf10wGFEpjmKOOtvA",
+      "news": [
+        {
+          "title": "Gia Coppola to Direct Lily Collins as Audrey Hepburn in ‘Breakfast at Tiffany’s’ Making-of Movie ‘Golightly’",
+          "url": "https://variety.com/2026/film/news/gia-coppola-lily-collins-breakfast-at-tiffanys-golightly-1236965243/",
           "source": "Variety"
+        },
+        {
+          "title": "Gia Coppola To Direct Lily Collins In ‘Golightly’ Film About Making Of ‘Breakfast At Tiffany’s’",
+          "url": "https://deadline.com/2026/12/gia-coppola-directing-audrey-hepburn-movie-golightly-1237240627/",
+          "source": "Deadline"
+        },
+        {
+          "title": "Gia Coppola to Direct Lily Collins Film About 'Breakfast at Tiffany's'",
+          "url": "https://www.indiewire.com/news/breaking-news/gia-coppola-lily-collins-film-making-breakfast-at-tiffanys-1235233070/",
+          "source": "IndieWire"
         }
       ]
     },
     {
-      "keyword": "lee ho-jae",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Sun, 6 Dec 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1TOT_oXbKr9zpRBPK8v3uIhvxDOEqvIEGevUnUwqlyx9MzEFYZcjGPVQ_8eE",
+      "keyword": "tracker season 4",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Mon, 7 Dec 2026 23:30:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNFwXwVOUVoAAwsvudH9ZmtGewc1NTAEbDaZhVqrA263zBY5jKC-yfbv4nbrs",
       "news": [
         {
-          "title": "Veteran actor Lee Ho-jae dies at 85",
-          "url": "https://www.koreatimes.co.kr/lifestyle/arts-theater/20261206/veteran-actor-lee-ho-jae-dies-at-85",
-          "source": "The Korea Times"
-        },
-        {
-          "title": "He Was on Stage Until the Day Before His Death... Tributes Pour In for the Late Lee Ho-jae From Moon Hee-kyung, Nam Myeong-ryeol and the National Theater Company of Korea",
-          "url": "https://www.sportschosun.com/en/celebrity/2026-12-06/202612060100036630002631",
-          "source": "스포츠조선"
-        },
-        {
-          "title": "Kim Tae-ri Visits Funeral for South Korean Theater Great Lee Ho-jae",
-          "url": "https://www.mk.co.kr/en/hot-issues/12227405",
-          "source": "매일경제"
-        }
-      ]
-    },
-    {
-      "keyword": "clowney",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sun, 6 Dec 2026 19:10:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsqQDGx531EtxJ-sQehZzNfbaZI1FpiZdNIIaoPe0TFuBBkbwcjqnY0sSFRE0",
-      "news": [
-        {
-          "title": "Paul George Shares Honest Thoughts on Celtics Coach Joe Mazzulla",
-          "url": "https://nesn.com/boston-celtics/news/paul-george-honest-thoughts-celtics-coach-joe-mazzulla/064fd1206357bb4d13c2d45e",
-          "source": "NESN"
-        },
-        {
-          "title": "Atlantic Notes: George, Pritchard, Clowney, Graves",
-          "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-george-pritchard-clowney-graves.html",
-          "source": "Hoops Rumors"
-        },
-        {
-          "title": "Celtics trade addition shares telling revelation after win over Hornets",
-          "url": "https://www.masslive.com/celtics/2026/12/celtics-trade-addition-shares-telling-revelation-after-win-over-hornets.html",
-          "source": "MassLive"
-        }
-      ]
-    },
-    {
-      "keyword": "sonni pacheco",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sun, 6 Dec 2026 19:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4jl4kCcg6E_AEPbuXC9KjxhQ6meM2k2zTMOiy3NMtQKlCLa8rquKCgurpm98",
-      "news": [
-        {
-          "title": "Who Is Sonni Pacheco? Meet Jeremy Renner’s Ex-Wife Who Joined ‘Selling Sunset’ Season 10",
-          "url": "https://www.imdb.com/news/ni66141298/?ref_=int_nwr_1",
-          "source": "IMDb"
-        },
-        {
-          "title": "Every Time ‘Selling Sunset’ Mentioned Jeremy Renner After His Ex-Wife Sonni Pacheco Joined the Show",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/every-time-selling-sunset-mentioned-230044101.html",
+          "title": "’Tracker’ Fans, You Need to Sit Down for This News About Future Episodes",
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/tracker-fans-sit-down-news-120100211.html",
           "source": "Yahoo"
         },
         {
-          "title": "Meet the 4 Agents in ‘Selling Sunset’ Season 10, Including a ‘Selling the City’ Alum and Jeremy Renner’s Ex",
-          "url": "https://www.cosmopolitan.com/entertainment/tv/a74614608/selling-sunset-new-cast-members-season-10/",
-          "source": "Cosmopolitan"
+          "title": "Tracker Season 4 Episode 9 Photos: “The Retreat” A Retreat Turns Dangerous as Colter Reunites With Roger",
+          "url": "https://www.imdb.com/news/ni66143094/",
+          "source": "IMDb"
+        },
+        {
+          "title": "‘Tracker’ Boss Reveals How Midseason Finale Sets Up ‘Very Dark’ 2-Parter in 2027",
+          "url": "https://www.tvinsider.com/1307342/tracker-season-4-episode-9-recap-colter-jenna-reenie-sister/",
+          "source": "TV Insider"
         }
       ]
     },
     {
-      "keyword": "vanderbilt basketball",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sun, 6 Dec 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlfDQ_kuEMDgZoOu19M8E6gUQWoUtbGu9bPTJQSxwUK7je9ACUow_djmdbEjg",
+      "keyword": "north west",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Mon, 7 Dec 2026 23:10:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUjs07n80jd-gKsuy0SLt7EoDQkmVaq4U3legwZ0FNgrkuMT6Yt0zuwqCx3gY",
       "news": [
         {
-          "title": "Vanderbilt Commodores vs. California Golden Bears: Game Highlights",
-          "url": "https://www.espn.com/video/clip/_/id/50710718/game-highlights",
-          "source": "ESPN"
+          "title": "North West Says She Went to Fashion School When She Was Just 5 Years Old",
+          "url": "https://people.com/north-west-says-she-went-fashion-school-12337240",
+          "source": "People.com"
         },
         {
-          "title": "Vanderbilt Men's Basketball | California Clash",
-          "url": "https://vucommodores.com/news/2026/12/05/california-clash",
-          "source": "Vanderbilt Commodores"
+          "title": "NORTH WEST TALKS GROWING UP AROUND MUSIC, HER FAMOUS PARENTS AND ATTENDING FASHION SCHOOL AT 5",
+          "url": "https://bckonline.com/2026/12/07/north-west-talks-growing-up-around-music-her-famous-parents-and-attending-fashion-school-at-5/",
+          "source": "BCK Online"
         },
         {
-          "title": "Game 10: Vanderbilt Commodores at California Golden Bears",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-10-vanderbilt-commodores-california-005110818.html",
-          "source": "Yahoo Sports"
+          "title": "North West Says Seeing Dad Kanye West Perform ‘Taught Me So Much,’ Admits She Was ‘Scared’ to Pursue Music",
+          "url": "https://www.yahoo.com/entertainment/music/articles/north-west-says-seeing-dad-194137428.html",
+          "source": "Yahoo"
         }
       ]
     },
     {
-      "keyword": "ben roethlisberger",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sun, 6 Dec 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdCH-c-WXCsYK8N6cP7k5BIrAiZ-S738pXXQwQcHPAnQDlbcxFqroEoBhVpXc",
+      "keyword": "misty aalto",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Mon, 7 Dec 2026 23:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-7kj536rClLatds8ssX3AdBqCoZOo7TJ6e6tl_02k487mr9ErzBkbyuzSkvY",
       "news": [
         {
-          "title": "Steelers Once Considered Patrick Mahomes",
-          "url": "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-once-considered-patrick-mahomes",
-          "source": "Sports Illustrated"
+          "title": "Body found on Oregon Coast belongs to missing woman Misty Aalto",
+          "url": "https://www.kgw.com/article/news/local/central-coast/body-found-gods-thumb-oregon-coast/283-00f5bab3-85ee-4579-8892-e04bb99db4a2",
+          "source": "KGW"
         },
         {
-          "title": "‘We chose not to do it’: Patrick Mahomes was almost Ben Roethlisberger’s replacement",
-          "url": "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/we-chose-not-do-it-patrick-mahomes-was-almost-ben-roethlisbergers-replacement/6R57K5WNQREEBJJKMJLILIW55U/",
-          "source": "WPXI"
+          "title": "Body of missing Tillamook County woman found on Sandlake Beach",
+          "url": "https://www.kptv.com/2026/12/08/body-missing-tillamook-county-woman-found-sandlake-beach/",
+          "source": "KPTV"
         },
         {
-          "title": "'Everybody Loved Him': Todd Haley Explains How Close Steelers Came To Drafting Patrick Mahomes",
-          "url": "https://steelersdepot.com/2026/12/everybody-loved-him-todd-haley-explains-how-close-steelers-came-to-drafting-patrick-mahomes/",
-          "source": "Steelers Depot"
+          "title": "Body recovered as police search for missing people near Lincoln City",
+          "url": "https://www.oregonlive.com/crime/2026/12/body-recovered-as-police-search-for-missing-people-near-lincoln-city.html",
+          "source": "OregonLive.com"
         }
       ]
     },
     {
-      "keyword": "argentine primera división",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sun, 6 Dec 2026 19:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOblM6Ri96l7oxhT1f4FlTROGGTWGLDBblciAfMA-ffqkXlXrUVzZZxieECFk",
+      "keyword": "michelle yeoh",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Mon, 7 Dec 2026 23:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeBuRLlUxngL5y_9aL6xId7kaecU2Ac6l2FW2m7kVafN8d-kz_tIsppWXWIhY",
       "news": [
         {
-          "title": "👀Why was the Clausura semi-final schedule delayed?",
-          "url": "https://sports.yahoo.com/soccer/articles/why-clausura-semi-final-schedule-021100522.html",
-          "source": "Yahoo Sports"
+          "title": "Where Winds Meet × Michelle Yeoh - Official The Way of \"Xia\" Teaser",
+          "url": "https://www.ign.com/videos/where-winds-meet-michelle-yeoh-official-the-way-of-xia-teaser",
+          "source": "IGN"
         },
         {
-          "title": "Watch Rosario Central vs Boca Juniors live today: Who is broadcasting the match on TV and via live stream?",
-          "url": "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-rosario-central-v-boca-juniors/blt1d4beb2d5c113791",
-          "source": "Goal.com"
+          "title": "Beneath the Misty Canals: Where Winds Meet’s Biggest Expansion Jiangnan Arrives December 25",
+          "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
+          "source": "XBOX Wire"
         },
         {
-          "title": "Pitchside: El camino de River Plate hacia las semifinales del Clausura",
-          "url": "https://onefootball.com/en/video/pitchside-el-camino-de-river-plate-hacia-las-semifinales-del-clausura-43875002",
-          "source": "OneFootball"
+          "title": "'What Year Is It?': Colossal PS5 RPG Where Winds Meet Reveals Collaboration with 2018's Detroit: Become Human",
+          "url": "https://www.pushsquare.com/news/2026/12/what-year-is-it-colossal-ps5-rpg-where-winds-meet-reveals-collaboration-with-2018s-detroit-become-human",
+          "source": "Push Square"
         }
       ]
     },
     {
-      "keyword": "spacex ipo lockup expiration date",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sun, 6 Dec 2026 19:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT60h7lBgubZTvUhkl5RjPunrmddNhO9PzOLyZoKjvYOZ3yRhgO_6FiGo9dK44",
+      "keyword": "gta 6 playstation 5 neural rendering",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Mon, 7 Dec 2026 22:40:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDjmtoFl62nPbjuKYYKDPPxOci2Vp7B_9xVHACAwGNXA8Hq3p6OAfiEtxiTP0",
       "news": [
         {
-          "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/spacexs-180-day-ipo-lockup-235802771.html",
-          "source": "Yahoo Finance"
+          "title": "Grand Theft Auto VI launches with DLSS 5 neural rendering on PlayStation 5 and GeForce RTX 5090",
+          "url": "https://en.gamegpu.com/news/igry/grand-theft-auto-vi-zapustili-s-nejrorenderingom-dlss-5-na-svyazke-playstation-5-i-geforce-rtx-5090",
+          "source": "GameGPU"
         },
         {
-          "title": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
-          "url": "https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/",
-          "source": "The Motley Fool"
+          "title": "First GTA VI DLSS 5 showcase on PC emerges, and of course it’s at the beach",
+          "url": "https://videocardz.com/newz/first-gta-vi-dlss-5-showcase-on-pc-emerges-and-of-course-its-at-the-beach",
+          "source": "VideoCardz.com"
         },
         {
-          "title": "US Stock Market Update | SpaceX (SPCX.US) Falls Over 5% as Merger with Tesla Enters Evaluation Stage Without Agreement Reached",
-          "url": "https://www.moomoo.com/news/post/1006722471/us-stock-market-update-spacex-spcxus-falls-over-5-as",
-          "source": "Moomoo"
-        }
-      ]
-    },
-    {
-      "keyword": "texans coach",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sun, 6 Dec 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwhx-lHQxPQuRe07mhaGP3RMmD-e1T_bFEBnym6reBZyeJH8aNtF7ZoO1-ESY",
-      "news": [
-        {
-          "title": "Eagles Lose Coach to Texas A&M Before Cardinals Game",
-          "url": "https://sports.yahoo.com/nfl/articles/eagles-lose-coach-texas-m-222306100.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Jerrod Johnson returning to Aggieland as QB Coach",
-          "url": "https://www.goodbullhunting.com/texas-am-aggie-football/41595/jerrod-johnson-returning-to-aggieland-as-qb-coach",
-          "source": "Good Bull Hunting"
-        },
-        {
-          "title": "Eagles assistant coach reportedly leaving Philly",
-          "url": "https://www.bleedinggreennation.com/news/192506/eagles-assistant-coach-reportedly-leaving-philly",
-          "source": "Bleeding Green Nation"
+          "title": "GTA VI Demo Shows DLSS 5 Neural Rendering on PS5",
+          "url": "https://demokratis.co.id/en/gta-vi-dlss5-ps5-demonstration",
+          "source": "Demokratis.co.id"
         }
       ]
     }
