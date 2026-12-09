@@ -1,8 +1,8 @@
 {
   "source": "reddit",
-  "fetched_at": "2026-12-08T07:56:08+00:00",
+  "fetched_at": "2026-12-09T06:58:40+00:00",
   "ok": false,
-  "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 429, r/funkopop: HTTP 404, r/lego: HTTP 404, r/Sneakers: HTTP 429, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 404",
+  "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 429, r/funkopop: HTTP 404, r/lego: HTTP 404, r/Sneakers: HTTP 429, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
   "count": 0,
   "items": [],
   "failed": [
@@ -19,6 +19,6 @@
     "r/AsianBeauty: HTTP 404",
     "r/SkincareAddiction: HTTP 404",
     "r/gaming: HTTP 404",
-    "r/NintendoSwitch: HTTP 404"
+    "r/NintendoSwitch: HTTP 429"
   ]
 }

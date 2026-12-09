@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-08T07:44:44+00:00",
+  "fetched_at": "2026-12-09T06:47:48+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "daycare center",
-      "traffic": 5000,
-      "traffic_label": "5000+",
-      "pub_date": "Mon, 7 Dec 2026 23:10:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSvJP-EmHztcYKQGHOTZrcsY79Ejrf4fAXexLMdf4ghmn6yTwE7BiHJKA2NCc",
+      "keyword": "mega millions",
+      "traffic": 10000,
+      "traffic_label": "10000+",
+      "pub_date": "Tue, 8 Dec 2026 21:30:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ66RlGnRKEPyN-fqFK1_j6hp4lnH-diUH73exkFEAV0GWK1HcIG_8geVfa4A",
       "news": [
         {
-          "title": "Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care",
-          "url": "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
+          "title": "Mega Millions Ticket Sold In Illinois Wins $781 Million Jackpot—Here’s What They Could Take Home",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/09/mega-millions-ticket-sold-in-illinois-wins-781-million-jackpot-heres-what-they-could-take-home/",
+          "source": "Forbes"
+        },
+        {
+          "title": "Mega Millions winning numbers for Tuesday, Dec. 8, 2026",
+          "url": "https://www.freep.com/story/news/lottery/2026/12/08/mega-millions-winning-numbers-tuesday-december-8-2026-results/92958149007/",
+          "source": "Detroit Free Press"
+        },
+        {
+          "title": "Mega Millions ticket holder in Illinois wins $781 million jackpot",
+          "url": "https://nypost.com/2026/12/09/us-news/mega-millions-781-million-jackpot-won-in-illinois-results-drawing/",
+          "source": "New York Post"
+        }
+      ]
+    },
+    {
+      "keyword": "sports scores today",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Tue, 8 Dec 2026 21:50:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrR94xr-_mdbFkOPWK99dGHePneJaAWbSgF2anVHqz4E6mbnQIgpOgH2hCH2U",
+      "news": [
+        {
+          "title": "College Football Playoff 2026 - First round first look",
+          "url": "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look",
+          "source": "ESPN"
+        },
+        {
+          "title": "CFP highlights: Georgia, Utah, Notre Dame and Wake Forest top the playoff bracket",
+          "url": "https://apnews.com/live/top-25-poll-college-football-playoff-bracket-12-6-2026",
+          "source": "AP News"
+        },
+        {
+          "title": "Ranking the College Football Playoff’s 25 most likely national championship games",
+          "url": "https://www.nytimes.com/athletic/7846980/2026/12/08/cfp-national-championship-game-rankings/",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "keyword": "ram",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Tue, 8 Dec 2026 21:20:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhR_AGMkGB6mo3jnXniaK0LyjacfyK6qAVvwB7jLNACukrHszqZA_T2dOJr4I",
+      "news": [
+        {
+          "title": "Asaduddin Owaisi's \"Real Face\" Jab After Akhilesh Yadav's Ram Temple Visit",
+          "url": "https://www.ndtv.com/india-news/asaduddin-owaisis-real-face-jab-after-akhilesh-yadavs-ram-temple-visit-12436646",
+          "source": "NDTV"
+        },
+        {
+          "title": "Temple runs by Akhilesh and Rahul due to political compulsions, not faith: BJP",
+          "url": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-rahul-temple-run-due-to-political-compulsion-not-faith-bjp/article71790726.ece",
+          "source": "The Hindu"
+        },
+        {
+          "title": "Akhilesh, Dimple offer prayers at Ram temple amid protests",
+          "url": "https://www.rediff.com/news/report/akhilesh-dimple-face-protests-black-flags-during-first-ram-temple-visit/20261208.htm",
+          "source": "Rediff.com"
+        }
+      ]
+    },
+    {
+      "keyword": "dafne keen",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Tue, 8 Dec 2026 22:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzwk9EbT9d7G_QftPG0pOMfrp0v7y2gNYQljRW0H08WmL1WpaSvrXyoxelgoA",
+      "news": [
+        {
+          "title": "Dafne Keen Presents Award at 2026 British Independent Film Awards",
+          "url": "https://demokratis.co.id/en/dafne-keen-bifa-awards-2026",
+          "source": "Demokratis.co.id"
+        },
+        {
+          "title": "Deadpool stunner Dafne Keen goes braless in a plunging silk gown as fans brand her ‘the lady in red’",
+          "url": "https://www.the-sun.com/entertainment/17416214/dafne-keen-braless-silk-gown/",
+          "source": "The Sun"
+        },
+        {
+          "title": "Dafne Keen Presents Award at 2026 BIFA Ceremony",
+          "url": "https://www.limapagi.id/en/dafne-keen-bifa-awards",
+          "source": "Limapagi"
+        }
+      ]
+    },
+    {
+      "keyword": "lexie hull",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Tue, 8 Dec 2026 21:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOC7Puvu-PbbAUp8vsc1lfoN7Ot1AYEeRmtwQ6r9n4aNrLq80OF7vJUsp0uHI",
+      "news": [
+        {
+          "title": "Lexie Hull Shares Future Off-Court Plans Amid WNBA Offseason",
+          "url": "https://sports.yahoo.com/wnba/articles/lexie-hull-shares-future-off-223608479.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Former Indiana Fever Veteran Aerial Powers Sends Message to Lexie Hull After Forbes News",
+          "url": "https://www.aol.com/articles/former-indiana-fever-veteran-aerial-170600000.html",
+          "source": "AOL.com"
+        },
+        {
+          "title": "FORTA All Day Lash Mascara: Behind the Scenes of the Launch",
+          "url": "https://www.newbeauty.com/view/forta-all-day-lash-mascara",
+          "source": "NewBeauty"
+        }
+      ]
+    },
+    {
+      "keyword": "emma stone",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Tue, 8 Dec 2026 21:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqvKC_SszLsUhBbz8SZMwqELXTa6EYPPnOlOKFWyl3aUjV5fmEBkPdc0_NjX0",
+      "news": [
+        {
+          "title": "Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants",
+          "url": "https://www.nytimes.com/2026/12/06/arts/julianne-moore-paul-giamatti-and-jesse-eisenberg-the-debut.html",
           "source": "The New York Times"
         },
         {
-          "title": "New York’s ‘Blindsided’ CEOs Fume Over Hochul’s Tax-Hike Plan",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/new-york-s-blindsided-ceos-fume-over-hochul-s-tax-hike-plan",
-          "source": "Bloomberg.com"
-        },
-        {
-          "title": "New York governor wants to raise taxes on big businesses and the wealthy to pay for free childcare",
-          "url": "https://apnews.com/article/hochul-mamdani-taxes-child-care-f02eddb22d1b83266b367c2e84db4801",
-          "source": "AP News"
-        }
-      ]
-    },
-    {
-      "keyword": "game awards",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Mon, 7 Dec 2026 23:20:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQp3CnJ_K24hf43-nLq9mYDYSNHIi5eLuUwA2BhqUwSsuoXnKveMwehw98VG0s",
-      "news": [
-        {
-          "title": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
-          "url": "https://www.imdb.com/news/ni66143080/?ref_=ttnw_art_perm",
-          "source": "IMDb"
-        },
-        {
-          "title": "All six Game of the Year 2026 nominees – and the three you need to play",
-          "url": "https://www.the-independent.com/extras/indybest/gadgets-tech/video-games-consoles/game-awards-2026-nominees-b3098198.html",
-          "source": "The Independent"
-        },
-        {
-          "title": "Watch The Game Awards 2026 Live On Disney+",
-          "url": "https://www.disneyplus.com/explore/articles/game-awards-2026",
-          "source": "Disney Plus"
-        }
-      ]
-    },
-    {
-      "keyword": "shane winnings promise keepers",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Mon, 7 Dec 2026 23:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9bRAyjl8DfwHlXJJplwRPPQIdSDZpFCtcf8jAYggASxlcZFctAXgULDuFaV8",
-      "news": [
-        {
-          "title": "CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use",
-          "url": "https://religionnews.com/2026/12/07/ceo-of-evangelical-mens-ministry-promise-keepers-steps-down-over-infidelity-porn-consumption/",
-          "source": "Religion News Service"
-        },
-        {
-          "title": "Promise Keepers CEO steps down, confesses marriage failings",
-          "url": "https://wng.org/sift/mens-ministry-leader-tpusa-speaker-steps-down-after-confession-1796652587",
-          "source": "WORLD News Group"
-        },
-        {
-          "title": "Significantly More Serious’—Promise Keepers Breaks Silence Revealing Additional Misconduct by Former CEO Shane Winnings; Announces New Interim CEO",
-          "url": "https://churchleaders.com/news/2226541-promise-keepers-shane-winnings-more-serious-additional-misconduct-interim-ceo.html/2",
-          "source": "ChurchLeaders"
-        }
-      ]
-    },
-    {
-      "keyword": "back 4 blood 2",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Mon, 7 Dec 2026 22:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6R-A1LFkL0lNzT7JEqBXvYAlPedROja8R4UmZoIhkeQPYmUg3ME3WVccvDzA",
-      "news": [
-        {
-          "title": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
-          "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
-          "source": "Gematsu"
-        },
-        {
-          "title": "Back 4 Blood 2 Listing Emerges on SteamDB",
-          "url": "https://cwibc.co.id/en/back-4-blood-2-steamdb-listing",
-          "source": "cwibc.co.id"
-        },
-        {
-          "title": "Back 4 Blood 2 Closed Beta Test Reportedly Discovered on SteamDB",
-          "url": "https://gamingbolt.com/back-4-blood-2-closed-beta-test-reportedly-discovered-on-steamdb",
-          "source": "GamingBolt"
-        }
-      ]
-    },
-    {
-      "keyword": "lily collins",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Mon, 7 Dec 2026 22:30:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRloAe11LlO99QJGHx9ZjJy7AMgTA-TLF_SJPJ7vYRho-sf10wGFEpjmKOOtvA",
-      "news": [
-        {
-          "title": "Gia Coppola to Direct Lily Collins as Audrey Hepburn in ‘Breakfast at Tiffany’s’ Making-of Movie ‘Golightly’",
-          "url": "https://variety.com/2026/film/news/gia-coppola-lily-collins-breakfast-at-tiffanys-golightly-1236965243/",
-          "source": "Variety"
-        },
-        {
-          "title": "Gia Coppola To Direct Lily Collins In ‘Golightly’ Film About Making Of ‘Breakfast At Tiffany’s’",
-          "url": "https://deadline.com/2026/12/gia-coppola-directing-audrey-hepburn-movie-golightly-1237240627/",
+          "title": "'The Debut' Premiere Red Carpet Photos: Julianne Moore, Emma Stone, Jesse Eisenberg, Halle Bailey & More",
+          "url": "https://deadline.com/gallery/the-debut-premiere-red-carpet-photos-a24/",
           "source": "Deadline"
         },
         {
-          "title": "Gia Coppola to Direct Lily Collins Film About 'Breakfast at Tiffany's'",
-          "url": "https://www.indiewire.com/news/breaking-news/gia-coppola-lily-collins-film-making-breakfast-at-tiffanys-1235233070/",
-          "source": "IndieWire"
+          "title": "\"The Debut\": A love letter to acting mentors and musical theater",
+          "url": "https://www.cbsnews.com/news/the-debut-a-love-letter-to-acting-mentors-and-musical-theater/",
+          "source": "CBS News"
         }
       ]
     },
     {
-      "keyword": "tracker season 4",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Mon, 7 Dec 2026 23:30:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNFwXwVOUVoAAwsvudH9ZmtGewc1NTAEbDaZhVqrA263zBY5jKC-yfbv4nbrs",
+      "keyword": "macklin celebrini",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Tue, 8 Dec 2026 21:40:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEmiITZ0P5ZpUI3nJhRT9_9RP6ARUrWfAZfSvhQqb8lQFJaVeCt9v6ExyYr7s",
       "news": [
         {
-          "title": "’Tracker’ Fans, You Need to Sit Down for This News About Future Episodes",
-          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/tracker-fans-sit-down-news-120100211.html",
-          "source": "Yahoo"
+          "title": "Celebrini extends goal streak to five as Sharks author 'big bounce-back game'",
+          "url": "https://www.espn.com/nhl/story/_/id/50690149/celebrini-extends-goal-streak-five-games-sharks-win",
+          "source": "ESPN"
         },
         {
-          "title": "Tracker Season 4 Episode 9 Photos: “The Retreat” A Retreat Turns Dangerous as Colter Reunites With Roger",
-          "url": "https://www.imdb.com/news/ni66143094/",
+          "title": "Sharks' Macklin Celebrini: Plucks two apples in close loss",
+          "url": "https://www.cbssports.com/fantasy/hockey/news/sharks-macklin-celebrini-plucks-two-apples-in-close-loss/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "San Jose Sharks’ $94 Million Superstar Climbs Franchise History vs. Islanders",
+          "url": "https://heavy.com/sports/nhl/san-jose-sharks/macklin-celebrini-climbs-franchise-history/",
+          "source": "Heavy.com"
+        }
+      ]
+    },
+    {
+      "keyword": "anthony joshua",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Tue, 8 Dec 2026 21:40:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvQllUGu-GoAv4m0tNNwN7lLbzxCofxL8eM5eA-fd4iP80qxHULeiipDjk4R4",
+      "news": [
+        {
+          "title": "Tyson Fury vs. Anthony Joshua: Start time, ring-walks, prize money, more",
+          "url": "https://www.espn.com/boxing/story/_/id/50714847/tyson-fury-anthony-joshua-start-ring-walks-prize-money",
+          "source": "ESPN"
+        },
+        {
+          "title": "Fury vs Joshua Official Fight Card",
+          "url": "https://www.ufc.com/news/fury-vs-joshua-official-fight-card",
+          "source": "UFC.com"
+        },
+        {
+          "title": "Tyson Fury dismisses Anthony Joshua threat with crushing knockout prediction",
+          "url": "https://www.theguardian.com/sport/2026/dec/08/tyson-fury-anthony-joshua-heavyweight-boxing",
+          "source": "The Guardian"
+        }
+      ]
+    },
+    {
+      "keyword": "kraken game",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Tue, 8 Dec 2026 21:40:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "news": [
+        {
+          "title": "Kraken at Sharks projected lineups",
+          "url": "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-preview-december-8-2026",
+          "source": "NHL.com"
+        },
+        {
+          "title": "Seattle Kraken vs. San Jose Sharks",
+          "url": "http://www.espn.com/watch/player/_/eventCalendarId/401892890",
+          "source": "ESPN"
+        },
+        {
+          "title": "Seattle Kraken vs San Jose Sharks Prediction, Picks & Odds | 08 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-san-jose-sharks-prediction-odds-2026-12-08/",
+          "source": "Sportsgambler"
+        }
+      ]
+    },
+    {
+      "keyword": "the last of us",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Tue, 8 Dec 2026 22:20:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTscs7WPUpvDffRlGQYOkq_Q7UmlaTkMqHGodnuN9iNG6ZRsK51H9WsxpV9v8U",
+      "news": [
+        {
+          "title": "Horror Highlights: The Survivor Tapes, The Host 4K Uhd/Blu-ray, Obsession Golden Globe Nomination Reactions",
+          "url": "https://www.imdb.com/news/ni66144528/",
           "source": "IMDb"
         },
         {
-          "title": "‘Tracker’ Boss Reveals How Midseason Finale Sets Up ‘Very Dark’ 2-Parter in 2027",
-          "url": "https://www.tvinsider.com/1307342/tracker-season-4-episode-9-recap-colter-jenna-reenie-sister/",
-          "source": "TV Insider"
-        }
-      ]
-    },
-    {
-      "keyword": "north west",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Mon, 7 Dec 2026 23:10:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUjs07n80jd-gKsuy0SLt7EoDQkmVaq4U3legwZ0FNgrkuMT6Yt0zuwqCx3gY",
-      "news": [
-        {
-          "title": "North West Says She Went to Fashion School When She Was Just 5 Years Old",
-          "url": "https://people.com/north-west-says-she-went-fashion-school-12337240",
-          "source": "People.com"
+          "title": "Days Gone and The Last of Us Stars Voice the Audio Zombie Anthology 'The Survivor Tapes': Out Now",
+          "url": "https://horrorfuel.com/2026/12/08/days-gone-and-the-last-of-us-stars-voice-the-audio-zombie-anthology-the-survivor-tapes-out-now/",
+          "source": "Horror Fuel"
         },
         {
-          "title": "NORTH WEST TALKS GROWING UP AROUND MUSIC, HER FAMOUS PARENTS AND ATTENDING FASHION SCHOOL AT 5",
-          "url": "https://bckonline.com/2026/12/07/north-west-talks-growing-up-around-music-her-famous-parents-and-attending-fashion-school-at-5/",
-          "source": "BCK Online"
-        },
-        {
-          "title": "North West Says Seeing Dad Kanye West Perform ‘Taught Me So Much,’ Admits She Was ‘Scared’ to Pursue Music",
-          "url": "https://www.yahoo.com/entertainment/music/articles/north-west-says-seeing-dad-194137428.html",
-          "source": "Yahoo"
-        }
-      ]
-    },
-    {
-      "keyword": "misty aalto",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Mon, 7 Dec 2026 23:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-7kj536rClLatds8ssX3AdBqCoZOo7TJ6e6tl_02k487mr9ErzBkbyuzSkvY",
-      "news": [
-        {
-          "title": "Body found on Oregon Coast belongs to missing woman Misty Aalto",
-          "url": "https://www.kgw.com/article/news/local/central-coast/body-found-gods-thumb-oregon-coast/283-00f5bab3-85ee-4579-8892-e04bb99db4a2",
-          "source": "KGW"
-        },
-        {
-          "title": "Body of missing Tillamook County woman found on Sandlake Beach",
-          "url": "https://www.kptv.com/2026/12/08/body-missing-tillamook-county-woman-found-sandlake-beach/",
-          "source": "KPTV"
-        },
-        {
-          "title": "Body recovered as police search for missing people near Lincoln City",
-          "url": "https://www.oregonlive.com/crime/2026/12/body-recovered-as-police-search-for-missing-people-near-lincoln-city.html",
-          "source": "OregonLive.com"
-        }
-      ]
-    },
-    {
-      "keyword": "michelle yeoh",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Mon, 7 Dec 2026 23:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeBuRLlUxngL5y_9aL6xId7kaecU2Ac6l2FW2m7kVafN8d-kz_tIsppWXWIhY",
-      "news": [
-        {
-          "title": "Where Winds Meet × Michelle Yeoh - Official The Way of \"Xia\" Teaser",
-          "url": "https://www.ign.com/videos/where-winds-meet-michelle-yeoh-official-the-way-of-xia-teaser",
-          "source": "IGN"
-        },
-        {
-          "title": "Beneath the Misty Canals: Where Winds Meet’s Biggest Expansion Jiangnan Arrives December 25",
-          "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
-          "source": "XBOX Wire"
-        },
-        {
-          "title": "'What Year Is It?': Colossal PS5 RPG Where Winds Meet Reveals Collaboration with 2018's Detroit: Become Human",
-          "url": "https://www.pushsquare.com/news/2026/12/what-year-is-it-colossal-ps5-rpg-where-winds-meet-reveals-collaboration-with-2018s-detroit-become-human",
-          "source": "Push Square"
-        }
-      ]
-    },
-    {
-      "keyword": "gta 6 playstation 5 neural rendering",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Mon, 7 Dec 2026 22:40:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDjmtoFl62nPbjuKYYKDPPxOci2Vp7B_9xVHACAwGNXA8Hq3p6OAfiEtxiTP0",
-      "news": [
-        {
-          "title": "Grand Theft Auto VI launches with DLSS 5 neural rendering on PlayStation 5 and GeForce RTX 5090",
-          "url": "https://en.gamegpu.com/news/igry/grand-theft-auto-vi-zapustili-s-nejrorenderingom-dlss-5-na-svyazke-playstation-5-i-geforce-rtx-5090",
-          "source": "GameGPU"
-        },
-        {
-          "title": "First GTA VI DLSS 5 showcase on PC emerges, and of course it’s at the beach",
-          "url": "https://videocardz.com/newz/first-gta-vi-dlss-5-showcase-on-pc-emerges-and-of-course-its-at-the-beach",
-          "source": "VideoCardz.com"
-        },
-        {
-          "title": "GTA VI Demo Shows DLSS 5 Neural Rendering on PS5",
-          "url": "https://demokratis.co.id/en/gta-vi-dlss5-ps5-demonstration",
-          "source": "Demokratis.co.id"
+          "title": "Horror Highlights: THE SURVIVOR TAPES, THE HOST 4K UHD/Blu-ray, OBSESSION Golden Globe Nomination Reactions",
+          "url": "https://dailydead.com/horror-highlights-the-survivor-tapes-the-host-4k-uhd-blu-ray-obsession-golden-globe-nomination-reactions/",
+          "source": "Daily Dead"
         }
       ]
     }
