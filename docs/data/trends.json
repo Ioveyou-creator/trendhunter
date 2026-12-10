@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-09T06:47:48+00:00",
+  "fetched_at": "2026-12-10T10:27:22+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "mega millions",
-      "traffic": 10000,
-      "traffic_label": "10000+",
-      "pub_date": "Tue, 8 Dec 2026 21:30:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ66RlGnRKEPyN-fqFK1_j6hp4lnH-diUH73exkFEAV0GWK1HcIG_8geVfa4A",
+      "keyword": "perijove covid symptoms",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Thu, 10 Dec 2026 01:50:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk",
       "news": [
         {
-          "title": "Mega Millions Ticket Sold In Illinois Wins $781 Million Jackpot—Here’s What They Could Take Home",
-          "url": "https://www.forbes.com/sites/siladityaray/2026/12/09/mega-millions-ticket-sold-in-illinois-wins-781-million-jackpot-heres-what-they-could-take-home/",
+          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
+          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
+          "source": "NewYork-Presbyterian"
+        },
+        {
+          "title": "New COVID variant, surging flu cases fuel 'tripledemic' concerns in Louisiana",
+          "url": "https://www.wwltv.com/article/news/health/new-covid-variant-surging-flu-cases-fuel-tripledemic-concerns-in-louisiana/289-1df4cdb6-8c0b-4285-95b8-a4fbd7cf6c53",
+          "source": "wwltv.com"
+        },
+        {
+          "title": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
+          "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
+          "source": "Your Local Epidemiologist"
+        }
+      ]
+    },
+    {
+      "keyword": "tornado warning",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Thu, 10 Dec 2026 01:30:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbmN2zLCofJFLhdNz28-1JdkAT_zhf4q8kGf0yHDTdQs8N9MvmY8_-LkgM45E",
+      "news": [
+        {
+          "title": "Dingell demands answers from NOAA over lack of tornado warning for Canton",
+          "url": "https://www.cbsnews.com/detroit/news/dingell-demanding-answers-lack-of-tornado-warning-canton/",
+          "source": "CBS News"
+        },
+        {
+          "title": "Rare December tornado touches down in Michigan",
+          "url": "https://www.woodtv.com/news/michigan/rare-december-tornado-touches-down-in-michigan/",
+          "source": "WOODTV.com"
+        },
+        {
+          "title": "A tornado? In December? One touched down in Canton on Sunday",
+          "url": "https://www.freep.com/story/weather/2026/12/07/tornado-in-canton-sunday-confirmed/93135268007/",
+          "source": "Detroit Free Press"
+        }
+      ]
+    },
+    {
+      "keyword": "linda beall",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Thu, 10 Dec 2026 01:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1-32-T1hmDCBVK1Y5mWvSq1yaCB1pKcMS1KpuJ7R2ldczLbW18_sPyAtrinc",
+      "news": [
+        {
+          "title": "Search efforts to find Linda Beall continue, United Cajun Navy waiting to help",
+          "url": "https://www.thv11.com/article/news/local/hot-springs/search-efforts-linda-beall-united-cajun-navy-help/91-9b8f62bb-4348-4584-8fa4-16db64ee8ee0",
+          "source": "THV11"
+        },
+        {
+          "title": "Garland County Sheriff Mike McCormack asks public to be mindful of online speculation’s impact in search for missing Linda Beall",
+          "url": "https://www.kark.com/news/state-news/garland-county-sheriff-mike-mccormack-asks-public-to-be-mindful-of-online-speculations-impact-in-search-for-missing-linda-beall/",
+          "source": "KARK"
+        },
+        {
+          "title": "Search continues for missing 70-year-old last seen after getting home from fundraiser",
+          "url": "https://abcnews.com/US/search-continues-missing-70-year-after-home-fundraiser/story?id=138791025",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        }
+      ]
+    },
+    {
+      "keyword": "jeff bezos",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Thu, 10 Dec 2026 01:20:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzKOSpTUibxAIr4cIQOM_lC38R9VkMGymNfmrPCyM7q_31PY9qd4FycFa1Ens",
+      "news": [
+        {
+          "title": "Mamdani warns billionaires like Bezos and Musk are ‘terrified’ as he pushes $8B ‘tax the rich’ hike",
+          "url": "https://www.foxbusiness.com/politics/mamdani-warns-billionaires-like-bezos-musk-terrified-he-pushes-8b-tax-rich-hike",
+          "source": "Fox Business"
+        },
+        {
+          "title": "Opinion | Hochul’s tax plan is bad. Mamdani’s is worse.",
+          "url": "https://www.washingtonpost.com/opinions/2026/12/09/hochuls-post-election-tax-reversal-doesnt-go-far-enough-mamdani/",
+          "source": "The Washington Post"
+        },
+        {
+          "title": "Mamdani tax plan: NYC mayor proposes hike on the rich",
+          "url": "https://abc7ny.com/post/mayor-zohran-mamdani-proposes-tax-increase-wealthy-new-yorkers/20130996/",
+          "source": "ABC7 New York"
+        }
+      ]
+    },
+    {
+      "keyword": "tampa weather",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Thu, 10 Dec 2026 02:00:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL5z9ABxSbugLNOHJWyw-WLFHVCLGd0Ad6ahtjnukDqfpwvVHJiuipvJ9iuDo",
+      "news": [
+        {
+          "title": "Florida swings from record heat to potential freeze, frost in same week",
+          "url": "https://www.jacksonville.com/story/weather/2026/12/09/florida-record-heat-cold-front-frost-freeze-forecast/93147836007/",
+          "source": "The Florida Times-Union"
+        },
+        {
+          "title": "Orlando weather: Strong cold front brings storms Thursday before temperatures plunge into the 40s",
+          "url": "https://www.fox35orlando.com/news/orlando-weather-strong-cold-front-brings-storms-thursday-before-temperatures-plunge-40s",
+          "source": "FOX 35 Orlando"
+        },
+        {
+          "title": "Rain, wind, and a big cooldown coming to the Suncoast",
+          "url": "https://www.mysuncoast.com/2026/12/09/rain-wind-big-cooldown-coming-suncoast/",
+          "source": "ABC7 WWSB"
+        }
+      ]
+    },
+    {
+      "keyword": "espncricinfo",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Thu, 10 Dec 2026 01:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAO87f1D-bNBMKCGeEY1gBIXSGpFXznavCQ7MyH50FoWpUAFC2SDhZX6Xsdmo",
+      "news": [
+        {
+          "title": "Henry suffers disc injury but hopeful of bowling again in Perth Test",
+          "url": "https://www.cricinfo.com/story/aus-vs-nz-2026-27-1st-test-matt-henry-suffers-a-disc-injury-but-hopeful-of-bowling-again-1566355",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "Danger signs for New Zealand as paceman Henry left sore",
+          "url": "https://www.abc.net.au/news/2026-12-10/danger-signs-for-new-zealand-as-paceman-henry-left-sore/107482448",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "New Zealand pace spearhead's injury prognosis revealed",
+          "url": "https://au.news.yahoo.com/danger-signs-zealand-spearhead-left-163000531.html",
+          "source": "Yahoo News Australia"
+        }
+      ]
+    },
+    {
+      "keyword": "dc weather",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Thu, 10 Dec 2026 01:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrZ_-nBLbL0NJTYiYTQgc9ON_2bwObtd0MZIb-FSLCI4POkhoIjnATTLzORRo",
+      "news": [
+        {
+          "title": "DC weather: Dry, cool Wednesday before showers return late Thursday",
+          "url": "https://www.fox5dc.com/weather/dc-weather-dry-cool-wednesday-before-showers-return-late-thursday",
+          "source": "FOX 5 DC"
+        },
+        {
+          "title": "Cloudy Thursday in DC; rain arrives tonight, gusty winds Friday",
+          "url": "https://wjla.com/weather/7weather-blog/cloudy-thursday-in-dc-rain-arrives-tonight-gusty-winds-friday-washington-dc-weather-thursday-forecast-dc-rain-forecast-friday-wind-gusts-weekend-weather-early-week-rain",
+          "source": "WJLA"
+        },
+        {
+          "title": "Storm Team4 Forecast: Cloudy, cool Sunday with possible rain",
+          "url": "https://www.nbcwashington.com/weather/weather-stories/storm-team4-forecast-cloudy-cool-sunday-with-possible-rain/4192225/",
+          "source": "NBC4 Washington"
+        }
+      ]
+    },
+    {
+      "keyword": "barack obama",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Thu, 10 Dec 2026 01:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdsDsn8KCLop4W5JeAa3dBMfHZI8Ee5DqBxGkrxjLksgnFjrv4VH77kaWEBOo",
+      "news": [
+        {
+          "title": "All the books, movies and songs Barack Obama loved this year",
+          "url": "https://www.washingtonpost.com/books/2026/12/09/all-books-movies-songs-barack-obama-loved-this-year/",
+          "source": "The Washington Post"
+        },
+        {
+          "title": "Barack Obama reveals his favorite books, movies, and music of 2026 lists",
+          "url": "https://www.bostonglobe.com/2026/12/09/arts/barack-obama-favorite-books-movies-music-2026/",
+          "source": "The Boston Globe"
+        },
+        {
+          "title": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
+          "url": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/",
+          "source": "Pitchfork"
+        }
+      ]
+    },
+    {
+      "keyword": "tim sweeney",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Thu, 10 Dec 2026 01:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhX2Bvb6tIHNK9UISHmJY6_0TQsGB8LAgM2XzsKRbo1dvf5H9FPDc4Ea6bDzM",
+      "news": [
+        {
+          "title": "Epic Games is going all in on AI, whether ‘Fortnite’ players like it or not",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/fortnite-epic-games-ai-backlash-ceo-tim-sweeney-rcna611377",
+          "source": "NBC News"
+        },
+        {
+          "title": "Fortnite’s Tim Sweeney Doubles Down On AI Amid Player Backlash",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/07/fortnites-tim-sweeney-doubles-down-on-ai-amid-player-backlash/",
           "source": "Forbes"
         },
         {
-          "title": "Mega Millions winning numbers for Tuesday, Dec. 8, 2026",
-          "url": "https://www.freep.com/story/news/lottery/2026/12/08/mega-millions-winning-numbers-tuesday-december-8-2026-results/92958149007/",
-          "source": "Detroit Free Press"
-        },
-        {
-          "title": "Mega Millions ticket holder in Illinois wins $781 million jackpot",
-          "url": "https://nypost.com/2026/12/09/us-news/mega-millions-781-million-jackpot-won-in-illinois-results-drawing/",
-          "source": "New York Post"
+          "title": "Is AI art ruining Fortnite’s \"soul,\" or are players seeing AI everywhere? Epic's top bosses just weighed in",
+          "url": "https://www.windowscentral.com/gaming/fortnite-is-facing-major-backlash-over-suspected-ai-art-and-epic-games-isnt-backing-down-do-you-think-artists-dream-at-night-about-creating-signs-like-these",
+          "source": "Windows Central"
         }
       ]
     },
     {
-      "keyword": "sports scores today",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Tue, 8 Dec 2026 21:50:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrR94xr-_mdbFkOPWK99dGHePneJaAWbSgF2anVHqz4E6mbnQIgpOgH2hCH2U",
-      "news": [
-        {
-          "title": "College Football Playoff 2026 - First round first look",
-          "url": "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look",
-          "source": "ESPN"
-        },
-        {
-          "title": "CFP highlights: Georgia, Utah, Notre Dame and Wake Forest top the playoff bracket",
-          "url": "https://apnews.com/live/top-25-poll-college-football-playoff-bracket-12-6-2026",
-          "source": "AP News"
-        },
-        {
-          "title": "Ranking the College Football Playoff’s 25 most likely national championship games",
-          "url": "https://www.nytimes.com/athletic/7846980/2026/12/08/cfp-national-championship-game-rankings/",
-          "source": "The New York Times"
-        }
-      ]
-    },
-    {
-      "keyword": "ram",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Tue, 8 Dec 2026 21:20:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhR_AGMkGB6mo3jnXniaK0LyjacfyK6qAVvwB7jLNACukrHszqZA_T2dOJr4I",
-      "news": [
-        {
-          "title": "Asaduddin Owaisi's \"Real Face\" Jab After Akhilesh Yadav's Ram Temple Visit",
-          "url": "https://www.ndtv.com/india-news/asaduddin-owaisis-real-face-jab-after-akhilesh-yadavs-ram-temple-visit-12436646",
-          "source": "NDTV"
-        },
-        {
-          "title": "Temple runs by Akhilesh and Rahul due to political compulsions, not faith: BJP",
-          "url": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-rahul-temple-run-due-to-political-compulsion-not-faith-bjp/article71790726.ece",
-          "source": "The Hindu"
-        },
-        {
-          "title": "Akhilesh, Dimple offer prayers at Ram temple amid protests",
-          "url": "https://www.rediff.com/news/report/akhilesh-dimple-face-protests-black-flags-during-first-ram-temple-visit/20261208.htm",
-          "source": "Rediff.com"
-        }
-      ]
-    },
-    {
-      "keyword": "dafne keen",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Tue, 8 Dec 2026 22:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzwk9EbT9d7G_QftPG0pOMfrp0v7y2gNYQljRW0H08WmL1WpaSvrXyoxelgoA",
-      "news": [
-        {
-          "title": "Dafne Keen Presents Award at 2026 British Independent Film Awards",
-          "url": "https://demokratis.co.id/en/dafne-keen-bifa-awards-2026",
-          "source": "Demokratis.co.id"
-        },
-        {
-          "title": "Deadpool stunner Dafne Keen goes braless in a plunging silk gown as fans brand her ‘the lady in red’",
-          "url": "https://www.the-sun.com/entertainment/17416214/dafne-keen-braless-silk-gown/",
-          "source": "The Sun"
-        },
-        {
-          "title": "Dafne Keen Presents Award at 2026 BIFA Ceremony",
-          "url": "https://www.limapagi.id/en/dafne-keen-bifa-awards",
-          "source": "Limapagi"
-        }
-      ]
-    },
-    {
-      "keyword": "lexie hull",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Tue, 8 Dec 2026 21:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOC7Puvu-PbbAUp8vsc1lfoN7Ot1AYEeRmtwQ6r9n4aNrLq80OF7vJUsp0uHI",
-      "news": [
-        {
-          "title": "Lexie Hull Shares Future Off-Court Plans Amid WNBA Offseason",
-          "url": "https://sports.yahoo.com/wnba/articles/lexie-hull-shares-future-off-223608479.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Former Indiana Fever Veteran Aerial Powers Sends Message to Lexie Hull After Forbes News",
-          "url": "https://www.aol.com/articles/former-indiana-fever-veteran-aerial-170600000.html",
-          "source": "AOL.com"
-        },
-        {
-          "title": "FORTA All Day Lash Mascara: Behind the Scenes of the Launch",
-          "url": "https://www.newbeauty.com/view/forta-all-day-lash-mascara",
-          "source": "NewBeauty"
-        }
-      ]
-    },
-    {
-      "keyword": "emma stone",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Tue, 8 Dec 2026 21:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqvKC_SszLsUhBbz8SZMwqELXTa6EYPPnOlOKFWyl3aUjV5fmEBkPdc0_NjX0",
-      "news": [
-        {
-          "title": "Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants",
-          "url": "https://www.nytimes.com/2026/12/06/arts/julianne-moore-paul-giamatti-and-jesse-eisenberg-the-debut.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "'The Debut' Premiere Red Carpet Photos: Julianne Moore, Emma Stone, Jesse Eisenberg, Halle Bailey & More",
-          "url": "https://deadline.com/gallery/the-debut-premiere-red-carpet-photos-a24/",
-          "source": "Deadline"
-        },
-        {
-          "title": "\"The Debut\": A love letter to acting mentors and musical theater",
-          "url": "https://www.cbsnews.com/news/the-debut-a-love-letter-to-acting-mentors-and-musical-theater/",
-          "source": "CBS News"
-        }
-      ]
-    },
-    {
-      "keyword": "macklin celebrini",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Tue, 8 Dec 2026 21:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEmiITZ0P5ZpUI3nJhRT9_9RP6ARUrWfAZfSvhQqb8lQFJaVeCt9v6ExyYr7s",
-      "news": [
-        {
-          "title": "Celebrini extends goal streak to five as Sharks author 'big bounce-back game'",
-          "url": "https://www.espn.com/nhl/story/_/id/50690149/celebrini-extends-goal-streak-five-games-sharks-win",
-          "source": "ESPN"
-        },
-        {
-          "title": "Sharks' Macklin Celebrini: Plucks two apples in close loss",
-          "url": "https://www.cbssports.com/fantasy/hockey/news/sharks-macklin-celebrini-plucks-two-apples-in-close-loss/",
-          "source": "CBS Sports"
-        },
-        {
-          "title": "San Jose Sharks’ $94 Million Superstar Climbs Franchise History vs. Islanders",
-          "url": "https://heavy.com/sports/nhl/san-jose-sharks/macklin-celebrini-climbs-franchise-history/",
-          "source": "Heavy.com"
-        }
-      ]
-    },
-    {
-      "keyword": "anthony joshua",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Tue, 8 Dec 2026 21:40:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvQllUGu-GoAv4m0tNNwN7lLbzxCofxL8eM5eA-fd4iP80qxHULeiipDjk4R4",
-      "news": [
-        {
-          "title": "Tyson Fury vs. Anthony Joshua: Start time, ring-walks, prize money, more",
-          "url": "https://www.espn.com/boxing/story/_/id/50714847/tyson-fury-anthony-joshua-start-ring-walks-prize-money",
-          "source": "ESPN"
-        },
-        {
-          "title": "Fury vs Joshua Official Fight Card",
-          "url": "https://www.ufc.com/news/fury-vs-joshua-official-fight-card",
-          "source": "UFC.com"
-        },
-        {
-          "title": "Tyson Fury dismisses Anthony Joshua threat with crushing knockout prediction",
-          "url": "https://www.theguardian.com/sport/2026/dec/08/tyson-fury-anthony-joshua-heavyweight-boxing",
-          "source": "The Guardian"
-        }
-      ]
-    },
-    {
-      "keyword": "kraken game",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Tue, 8 Dec 2026 21:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
-      "news": [
-        {
-          "title": "Kraken at Sharks projected lineups",
-          "url": "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-preview-december-8-2026",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Seattle Kraken vs. San Jose Sharks",
-          "url": "http://www.espn.com/watch/player/_/eventCalendarId/401892890",
-          "source": "ESPN"
-        },
-        {
-          "title": "Seattle Kraken vs San Jose Sharks Prediction, Picks & Odds | 08 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-san-jose-sharks-prediction-odds-2026-12-08/",
-          "source": "Sportsgambler"
-        }
-      ]
-    },
-    {
-      "keyword": "the last of us",
+      "keyword": "zach lavine",
       "traffic": 100,
       "traffic_label": "100+",
-      "pub_date": "Tue, 8 Dec 2026 22:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTscs7WPUpvDffRlGQYOkq_Q7UmlaTkMqHGodnuN9iNG6ZRsK51H9WsxpV9v8U",
+      "pub_date": "Thu, 10 Dec 2026 01:20:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuIYLmOfosTZmBd0yWzHVMtJzvl5ePjRG6P-4nu_ZmVFAhf2QxLOuK7WhQdhw",
       "news": [
         {
-          "title": "Horror Highlights: The Survivor Tapes, The Host 4K Uhd/Blu-ray, Obsession Golden Globe Nomination Reactions",
-          "url": "https://www.imdb.com/news/ni66144528/",
-          "source": "IMDb"
+          "title": "New NBA Trade Rumors on LaVine, Sabonis, Brook Lopez and More Kings, Clippers Stars",
+          "url": "https://bleacherreport.com/articles/25542966-new-nba-trade-rumors-lavine-sabonis-brook-lopez-and-more-kings-clippers-stars",
+          "source": "Bleacher Report"
         },
         {
-          "title": "Days Gone and The Last of Us Stars Voice the Audio Zombie Anthology 'The Survivor Tapes': Out Now",
-          "url": "https://horrorfuel.com/2026/12/08/days-gone-and-the-last-of-us-stars-voice-the-audio-zombie-anthology-the-survivor-tapes-out-now/",
-          "source": "Horror Fuel"
+          "title": "Brian Wright built a Spurs roster with no hole for Zach LaVine, Domantas Sabonis, or Malik Monk",
+          "url": "https://airalamo.com/brian-wright-built-a-spurs-roster-with-no-hole-for-zach-lavine-domantas-sabonis-or-malik-monk",
+          "source": "Air Alamo"
         },
         {
-          "title": "Horror Highlights: THE SURVIVOR TAPES, THE HOST 4K UHD/Blu-ray, OBSESSION Golden Globe Nomination Reactions",
-          "url": "https://dailydead.com/horror-highlights-the-survivor-tapes-the-host-4k-uhd-blu-ray-obsession-golden-globe-nomination-reactions/",
-          "source": "Daily Dead"
+          "title": "Insider Links Domantas Sabonis Trade To Golden State Warriors",
+          "url": "https://sports.yahoo.com/nba/articles/insider-links-domantas-sabonis-trade-025243084.html",
+          "source": "Yahoo Sports"
         }
       ]
     }

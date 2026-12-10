@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-09T06:58:40+00:00",
+  "generated_at": "2026-12-10T10:38:45+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-09T06:47:48+00:00"
+      "fetched_at": "2026-12-10T10:27:22+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 429, r/funkopop: HTTP 404, r/lego: HTTP 404, r/Sneakers: HTTP 429, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
-      "fetched_at": "2026-12-09T06:58:40+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
+      "fetched_at": "2026-12-10T10:38:45+00:00"
     },
     "events": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2026-12-09T06:58:40+00:00"
+      "fetched_at": "2026-12-10T10:38:45+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 65,
       "reasons": [
-        "이벤트 D-16 (2026-12-25), 지금 준비할 때"
+        "이벤트 D-15 (2026-12-25), 지금 준비할 때"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 16,
+        "days_left": 15,
         "prep_by": "2026-11-25",
         "status": "prepare_now"
       },
@@ -56,7 +56,50 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 7
+        "streak": 8
+      }
+    },
+    {
+      "title": "perijove covid symptoms",
+      "query": "perijove covid symptoms",
+      "category": "trend",
+      "score": 42,
+      "reasons": [
+        "미국 검색 급상승 2000+",
+        "상품 신호: 출시"
+      ],
+      "sources": [
+        "google_trends"
+      ],
+      "evidence": [
+        {
+          "source": "google_trends",
+          "text": "perijove covid symptoms (2000+)",
+          "url": ""
+        },
+        {
+          "source": "news",
+          "text": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
+          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21"
+        },
+        {
+          "source": "news",
+          "text": "New COVID variant, surging flu cases fuel 'tripledemic' concerns in Louisiana",
+          "url": "https://www.wwltv.com/article/news/health/new-covid-variant-surging-flu-cases-fuel-tripledemic-concerns-in-louisiana/289-1df4cdb6-8c0b-4285-95b8-a4fbd7cf6c53"
+        }
+      ],
+      "id": "760096a256",
+      "category_label": "검색 급상승",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=perijove+covid+symptoms&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=perijove+covid+symptoms",
+        "naver": "https://search.shopping.naver.com/search/all?query=perijove+covid+symptoms"
+      },
+      "trend": {
+        "status": "new",
+        "prev_rank": null,
+        "rank_change": 0,
+        "streak": 1
       }
     }
   ],
@@ -65,7 +108,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 16,
+      "days_left": 15,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "prepare_now",
@@ -83,109 +126,92 @@
   ],
   "other_trends": [
     {
-      "keyword": "mega millions",
-      "traffic_label": "10000+",
+      "keyword": "tornado warning",
+      "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=mega+millions&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=mega+millions",
-        "naver": "https://search.shopping.naver.com/search/all?query=mega+millions"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tornado+warning&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tornado+warning",
+        "naver": "https://search.shopping.naver.com/search/all?query=tornado+warning"
       }
     },
     {
-      "keyword": "sports scores today",
-      "traffic_label": "1000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=sports+scores+today&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=sports+scores+today",
-        "naver": "https://search.shopping.naver.com/search/all?query=sports+scores+today"
-      }
-    },
-    {
-      "keyword": "ram",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ram&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ram",
-        "naver": "https://search.shopping.naver.com/search/all?query=ram"
-      }
-    },
-    {
-      "keyword": "dafne keen",
+      "keyword": "linda beall",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=dafne+keen&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=dafne+keen",
-        "naver": "https://search.shopping.naver.com/search/all?query=dafne+keen"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=linda+beall&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=linda+beall",
+        "naver": "https://search.shopping.naver.com/search/all?query=linda+beall"
       }
     },
     {
-      "keyword": "lexie hull",
+      "keyword": "jeff bezos",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=lexie+hull&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=lexie+hull",
-        "naver": "https://search.shopping.naver.com/search/all?query=lexie+hull"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jeff+bezos&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jeff+bezos",
+        "naver": "https://search.shopping.naver.com/search/all?query=jeff+bezos"
       }
     },
     {
-      "keyword": "emma stone",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=emma+stone&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=emma+stone",
-        "naver": "https://search.shopping.naver.com/search/all?query=emma+stone"
-      }
-    },
-    {
-      "keyword": "macklin celebrini",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=macklin+celebrini&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=macklin+celebrini",
-        "naver": "https://search.shopping.naver.com/search/all?query=macklin+celebrini"
-      }
-    },
-    {
-      "keyword": "anthony joshua",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=anthony+joshua&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=anthony+joshua",
-        "naver": "https://search.shopping.naver.com/search/all?query=anthony+joshua"
-      }
-    },
-    {
-      "keyword": "kraken game",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=kraken+game&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=kraken+game",
-        "naver": "https://search.shopping.naver.com/search/all?query=kraken+game"
-      }
-    },
-    {
-      "keyword": "the last of us",
+      "keyword": "tampa weather",
       "traffic_label": "100+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=the+last+of+us&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=the+last+of+us",
-        "naver": "https://search.shopping.naver.com/search/all?query=the+last+of+us"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tampa+weather&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tampa+weather",
+        "naver": "https://search.shopping.naver.com/search/all?query=tampa+weather"
+      }
+    },
+    {
+      "keyword": "espncricinfo",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=espncricinfo&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=espncricinfo",
+        "naver": "https://search.shopping.naver.com/search/all?query=espncricinfo"
+      }
+    },
+    {
+      "keyword": "dc weather",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=dc+weather&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=dc+weather",
+        "naver": "https://search.shopping.naver.com/search/all?query=dc+weather"
+      }
+    },
+    {
+      "keyword": "barack obama",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=barack+obama&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=barack+obama",
+        "naver": "https://search.shopping.naver.com/search/all?query=barack+obama"
+      }
+    },
+    {
+      "keyword": "tim sweeney",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tim+sweeney&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tim+sweeney",
+        "naver": "https://search.shopping.naver.com/search/all?query=tim+sweeney"
+      }
+    },
+    {
+      "keyword": "zach lavine",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=zach+lavine&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=zach+lavine",
+        "naver": "https://search.shopping.naver.com/search/all?query=zach+lavine"
       }
     }
   ],
-  "date": "2026-12-09",
-  "dropped": [
-    {
-      "id": "925d411008",
-      "title": "gta 6 playstation 5 neural rendering",
-      "query": "gta 6 playstation 5 neural rendering",
-      "score": 61,
-      "rank": 2
-    }
-  ],
+  "date": "2026-12-10",
+  "dropped": [],
   "history": {
-    "date": "2026-12-09",
-    "previous_date": "2026-12-08",
-    "new_count": 0
+    "date": "2026-12-10",
+    "previous_date": "2026-12-09",
+    "new_count": 1
   }
 }

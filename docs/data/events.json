@@ -1,6 +1,6 @@
 {
   "source": "events",
-  "fetched_at": "2026-12-09T06:58:40+00:00",
+  "fetched_at": "2026-12-10T10:38:45+00:00",
   "ok": true,
   "error": null,
   "count": 1,
@@ -9,7 +9,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 16,
+      "days_left": 15,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "prepare_now",
@@ -25,5 +25,5 @@
       "kind": "yearly"
     }
   ],
-  "today": "2026-12-09"
+  "today": "2026-12-10"
 }
