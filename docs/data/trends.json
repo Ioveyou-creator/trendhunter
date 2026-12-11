@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-10T10:27:22+00:00",
+  "fetched_at": "2026-12-11T11:35:33+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "perijove covid symptoms",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Thu, 10 Dec 2026 01:50:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk",
+      "keyword": "winter storm",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Fri, 11 Dec 2026 03:20:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-0JQ272m6dvV5RCok7W4LfDuvDck5KGTKS4jlsxSYQ3sM1EcCPVwcrmYu7Vs",
       "news": [
         {
-          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
-          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
-          "source": "NewYork-Presbyterian"
+          "title": "Next storm to soak South, East this weekend into Monday",
+          "url": "https://weather.com/2026/12/11/forecast/regional/south-east-weekend-soaker-severe-weather-forecast",
+          "source": "The Weather Channel"
         },
         {
-          "title": "New COVID variant, surging flu cases fuel 'tripledemic' concerns in Louisiana",
-          "url": "https://www.wwltv.com/article/news/health/new-covid-variant-surging-flu-cases-fuel-tripledemic-concerns-in-louisiana/289-1df4cdb6-8c0b-4285-95b8-a4fbd7cf6c53",
-          "source": "wwltv.com"
+          "title": "Major mid-December storm brewing: heavy rain, flooding in East; rain and accumulating snow for Midwest",
+          "url": "https://www.accuweather.com/en/winter-weather/major-mid-december-storm-brewing-heavy-rain-flooding-in-east-rain-and-accumulating-snow-for-midwest/1971956",
+          "source": "AccuWeather"
         },
         {
-          "title": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
-          "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
-          "source": "Your Local Epidemiologist"
+          "title": "Heavy rain could flood Gulf Coast cities, prolong Florida's St. Johns River flooding",
+          "url": "https://www.yahoo.com/news/weather-news/articles/heavy-rain-could-flood-gulf-180512502.html",
+          "source": "Yahoo"
         }
       ]
     },
     {
-      "keyword": "tornado warning",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Thu, 10 Dec 2026 01:30:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbmN2zLCofJFLhdNz28-1JdkAT_zhf4q8kGf0yHDTdQs8N9MvmY8_-LkgM45E",
-      "news": [
-        {
-          "title": "Dingell demands answers from NOAA over lack of tornado warning for Canton",
-          "url": "https://www.cbsnews.com/detroit/news/dingell-demanding-answers-lack-of-tornado-warning-canton/",
-          "source": "CBS News"
-        },
-        {
-          "title": "Rare December tornado touches down in Michigan",
-          "url": "https://www.woodtv.com/news/michigan/rare-december-tornado-touches-down-in-michigan/",
-          "source": "WOODTV.com"
-        },
-        {
-          "title": "A tornado? In December? One touched down in Canton on Sunday",
-          "url": "https://www.freep.com/story/weather/2026/12/07/tornado-in-canton-sunday-confirmed/93135268007/",
-          "source": "Detroit Free Press"
-        }
-      ]
-    },
-    {
-      "keyword": "linda beall",
+      "keyword": "al qadsiah vs al fateh",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Thu, 10 Dec 2026 01:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1-32-T1hmDCBVK1Y5mWvSq1yaCB1pKcMS1KpuJ7R2ldczLbW18_sPyAtrinc",
+      "pub_date": "Fri, 11 Dec 2026 03:20:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL0D1hezo6Eoi-YjemUAns0J1YEWuaeHxJATI2D8CknDoyp-Q_vOZxjqKaPqo",
       "news": [
         {
-          "title": "Search efforts to find Linda Beall continue, United Cajun Navy waiting to help",
-          "url": "https://www.thv11.com/article/news/local/hot-springs/search-efforts-linda-beall-united-cajun-navy-help/91-9b8f62bb-4348-4584-8fa4-16db64ee8ee0",
-          "source": "THV11"
+          "title": "Construction complete for Aramco Stadium",
+          "url": "https://www.thestadiumbusiness.com/2026/12/10/construction-complete-for-aramco-stadium/",
+          "source": "The Stadium Business"
         },
         {
-          "title": "Garland County Sheriff Mike McCormack asks public to be mindful of online speculation’s impact in search for missing Linda Beall",
-          "url": "https://www.kark.com/news/state-news/garland-county-sheriff-mike-mccormack-asks-public-to-be-mindful-of-online-speculations-impact-in-search-for-missing-linda-beall/",
-          "source": "KARK"
+          "title": "Saudi Arabia: Construction of Aramco Stadium has been completed",
+          "url": "https://stadiumdb.com/news/2026/12/saudi_arabia_construction_of_aramco_stadium_has_been_completed",
+          "source": "StadiumDB.com"
         },
         {
-          "title": "Search continues for missing 70-year-old last seen after getting home from fundraiser",
-          "url": "https://abcnews.com/US/search-continues-missing-70-year-after-home-fundraiser/story?id=138791025",
-          "source": "ABC News - Breaking News, Latest News and Videos"
+          "title": "‘Taking it to the next level’: Al-Qadsiah set for historic Aramco Stadium debut",
+          "url": "https://www.arabnews.com/sport/taking-it-to-the-next-level-al-qadsiah-set-for-historic-aramco-stadium-debut-3015923",
+          "source": "Arab News"
         }
       ]
     },
     {
-      "keyword": "jeff bezos",
+      "keyword": "round 8 nfr results",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Thu, 10 Dec 2026 01:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzKOSpTUibxAIr4cIQOM_lC38R9VkMGymNfmrPCyM7q_31PY9qd4FycFa1Ens",
+      "pub_date": "Fri, 11 Dec 2026 03:20:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRML26Gd73-RcLV3cZDuLqVk0QbVgDMPQqjlMx9ZwU8P-veNjQPHkjueu9dEmw",
       "news": [
         {
-          "title": "Mamdani warns billionaires like Bezos and Musk are ‘terrified’ as he pushes $8B ‘tax the rich’ hike",
-          "url": "https://www.foxbusiness.com/politics/mamdani-warns-billionaires-like-bezos-musk-terrified-he-pushes-8b-tax-rich-hike",
-          "source": "Fox Business"
+          "title": "Jarvis Rises Up: Kassie Mowry Wins NFR Round 7, Stretches World Lead to $40,265",
+          "url": "https://barrelracing.com/news/kassie-mowry-nfr-round-7-2026/",
+          "source": "BarrelRacing.com"
         },
         {
-          "title": "Opinion | Hochul’s tax plan is bad. Mamdani’s is worse.",
-          "url": "https://www.washingtonpost.com/opinions/2026/12/09/hochuls-post-election-tax-reversal-doesnt-go-far-enough-mamdani/",
-          "source": "The Washington Post"
+          "title": "Barrel racer wins her 5th go-round, eyes 3rd straight title — NFR DAY 8 PHOTOS",
+          "url": "https://www.reviewjournal.com/sports/rodeo/national-finals-rodeo/barrel-racer-wins-her-5th-go-round-eyes-3rd-straight-title-nfr-day-8-photos-3925552/?utm_campaign=widget&utm_medium=latest&utm_source=sports&utm_term=Barrel%20racer%20wins%20her%205th%20go-round%2C%20eyes%203rd%20straight%20title%20%E2%80%94%20NFR%20DAY%208%20PHOTOS",
+          "source": "Las Vegas Review-Journal"
         },
         {
-          "title": "Mamdani tax plan: NYC mayor proposes hike on the rich",
-          "url": "https://abc7ny.com/post/mayor-zohran-mamdani-proposes-tax-increase-wealthy-new-yorkers/20130996/",
-          "source": "ABC7 New York"
+          "title": "Bradlee Miller Looks to Extend Lead Aboard Pretty Woman in Round 7",
+          "url": "https://sports.yahoo.com/general/articles/bradlee-miller-looks-extend-lead-234401447.html",
+          "source": "Yahoo Sports"
         }
       ]
     },
     {
-      "keyword": "tampa weather",
+      "keyword": "steam free games december 11",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Fri, 11 Dec 2026 03:10:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT3zXbguL2CHt3-vJ36sb7_41qboXrgmySViTIxpBktNw2sqaFnfarVWBfBvA",
+      "news": [
+        {
+          "title": "Steam makes a 9/10 Wild West shooter completely free to keep forever",
+          "url": "https://www.polygon.com/call-of-juarez-gunslinger-free-steam-december-2026/",
+          "source": "Polygon.com"
+        },
+        {
+          "title": "Deal | Red Dead Redemption meets Call of Duty in latest free game on Steam",
+          "url": "https://www.notebookcheck.net/Red-Dead-Redemption-meets-Call-of-Duty-in-latest-free-game-on-Steam.1473764.0.html",
+          "source": "Notebookcheck"
+        },
+        {
+          "title": "For a limited time: Cult classic Western shooter being given away on Steam",
+          "url": "https://www.pcgameshardware.de/Call-of-Juarez-Gunslinger-Spiel-19662/News/For-a-limited-time-Cult-classic-Western-shooter-given-away-on-Steam-1562268/",
+          "source": "PC Games Hardware"
+        }
+      ]
+    },
+    {
+      "keyword": "bills afc east clinch scenarios",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Fri, 11 Dec 2026 03:00:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYhMCMl2r_Me7n2bd-BZo2vvQmQQk_mBKBaVmH332lIExrzYzGt7KuGGEOyz8",
+      "news": [
+        {
+          "title": "Week 14 AFC Playoff Picture 2026 & who Bills fans should root for",
+          "url": "https://www.buffalobills.com/news/week-14-afc-playoff-picture-2026-who-bills-fans-should-root-for",
+          "source": "Buffalo Bills"
+        },
+        {
+          "title": "Can Bills clinch AFC East if Patriots lose to Vikings today?",
+          "url": "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/10/bills-playoff-picture-patriots-vikings-thursday-night-football/93137974007/",
+          "source": "Democrat and Chronicle"
+        },
+        {
+          "title": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
+          "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
+          "source": "CBS Sports"
+        }
+      ]
+    },
+    {
+      "keyword": "weather tampa",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Fri, 11 Dec 2026 02:40:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi-JjKWkkKDWCvA-OQxlPhanJJFFOTr8RtxHOBjuzXoQ0NFfR2CSPoS6018KM",
+      "news": [
+        {
+          "title": "Cooler and breezy in Tampa tonight",
+          "url": "https://www.wfla.com/weather/forecast/cold-front-brings-morning-rain-cooler-afternoon/",
+          "source": "WFLA"
+        },
+        {
+          "title": "Forecast: Coldest since March",
+          "url": "https://www.tampabay28.com/weather/forecast-coldest-since-march",
+          "source": "Tampa Bay 28"
+        },
+        {
+          "title": "FOX Storm Team Alert: Florida braces for potentially severe storms to arrive Sunday into Monday",
+          "url": "https://www.fox35orlando.com/news/fox-storm-team-alert-florida-braces-potentially-severe-storms-arrive-sunday-monday",
+          "source": "FOX 35 Orlando"
+        }
+      ]
+    },
+    {
+      "keyword": "travel",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Fri, 11 Dec 2026 02:40:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNcWGuBm79cZRQYcSGDx98pCsA5HSuAe3Si7AsjwFZoma6JrZMClnW6EqUy0Y",
+      "news": [
+        {
+          "title": "Nearly 121.5 Million Americans Expected to Travel for Year-End Holidays",
+          "url": "https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/",
+          "source": "AAA Newsroom"
+        },
+        {
+          "title": "AAA predicts small decrease in holiday travelers",
+          "url": "https://www.ksl.com/article/51650942/aaa-predicts-small-decrease-in-holiday-travelers",
+          "source": "KSL"
+        },
+        {
+          "title": "AAA shares its holiday travel forecast",
+          "url": "https://www.kcrg.com/2026/12/09/aaa-shares-its-holiday-travel-forecast/",
+          "source": "KCRG"
+        }
+      ]
+    },
+    {
+      "keyword": "weather orlando",
       "traffic": 100,
       "traffic_label": "100+",
-      "pub_date": "Thu, 10 Dec 2026 02:00:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL5z9ABxSbugLNOHJWyw-WLFHVCLGd0Ad6ahtjnukDqfpwvVHJiuipvJ9iuDo",
+      "pub_date": "Fri, 11 Dec 2026 03:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0OXz3x4Z31VezGEUXHtnKYCATSj3HP27AhAcbnSH1STvdWxbEKE1tigd1nWU",
       "news": [
         {
-          "title": "Florida swings from record heat to potential freeze, frost in same week",
-          "url": "https://www.jacksonville.com/story/weather/2026/12/09/florida-record-heat-cold-front-frost-freeze-forecast/93147836007/",
-          "source": "The Florida Times-Union"
-        },
-        {
-          "title": "Orlando weather: Strong cold front brings storms Thursday before temperatures plunge into the 40s",
-          "url": "https://www.fox35orlando.com/news/orlando-weather-strong-cold-front-brings-storms-thursday-before-temperatures-plunge-40s",
+          "title": "FOX Storm Team Alert: Florida braces for potentially severe storms to arrive Sunday into Monday",
+          "url": "https://www.fox35orlando.com/news/fox-storm-team-alert-florida-braces-potentially-severe-storms-arrive-sunday-monday",
           "source": "FOX 35 Orlando"
         },
         {
-          "title": "Rain, wind, and a big cooldown coming to the Suncoast",
-          "url": "https://www.mysuncoast.com/2026/12/09/rain-wind-big-cooldown-coming-suncoast/",
-          "source": "ABC7 WWSB"
+          "title": "Cold front is on the way! Here’s when temperatures take a tumble",
+          "url": "https://www.clickorlando.com/weather/2026/12/09/cold-front-is-on-the-way-heres-when-temperatures-take-a-tumble/",
+          "source": "WKMG"
+        },
+        {
+          "title": "Tampa weather: Cold front drops temperatures into 40s before severe storms return",
+          "url": "https://www.fox13news.com/news/tampa-weather-cold-front-drops-temperatures-40s-before-severe-storms-return",
+          "source": "FOX 13 Tampa Bay"
         }
       ]
     },
     {
-      "keyword": "espncricinfo",
+      "keyword": "bloomberg",
       "traffic": 100,
       "traffic_label": "100+",
-      "pub_date": "Thu, 10 Dec 2026 01:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAO87f1D-bNBMKCGeEY1gBIXSGpFXznavCQ7MyH50FoWpUAFC2SDhZX6Xsdmo",
+      "pub_date": "Fri, 11 Dec 2026 03:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEyo6LTvdnweQXErQ8IxagKM8AA-FD40RSlVGPH2y9tTNEx_CTS9VDve64iv0",
       "news": [
         {
-          "title": "Henry suffers disc injury but hopeful of bowling again in Perth Test",
-          "url": "https://www.cricinfo.com/story/aus-vs-nz-2026-27-1st-test-matt-henry-suffers-a-disc-injury-but-hopeful-of-bowling-again-1566355",
-          "source": "Cricinfo"
+          "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+          "source": "CNBC"
         },
         {
-          "title": "Danger signs for New Zealand as paceman Henry left sore",
-          "url": "https://www.abc.net.au/news/2026-12-10/danger-signs-for-new-zealand-as-paceman-henry-left-sore/107482448",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+          "title": "Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/brent-oil-dives-below-85-as-surplus-outlook-compounds-tech-rout",
+          "source": "Bloomberg.com"
         },
         {
-          "title": "New Zealand pace spearhead's injury prognosis revealed",
-          "url": "https://au.news.yahoo.com/danger-signs-zealand-spearhead-left-163000531.html",
-          "source": "Yahoo News Australia"
+          "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+          "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
+          "source": "Reuters"
         }
       ]
     },
     {
-      "keyword": "dc weather",
+      "keyword": "fitness",
       "traffic": 100,
       "traffic_label": "100+",
-      "pub_date": "Thu, 10 Dec 2026 01:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrZ_-nBLbL0NJTYiYTQgc9ON_2bwObtd0MZIb-FSLCI4POkhoIjnATTLzORRo",
+      "pub_date": "Fri, 11 Dec 2026 02:40:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS47Nu9W3uFBDpkXfMm9HQ9DH_yzdVJ_C6e6EgaxOI8Ff8fYm397t6px2mB4r0",
       "news": [
         {
-          "title": "DC weather: Dry, cool Wednesday before showers return late Thursday",
-          "url": "https://www.fox5dc.com/weather/dc-weather-dry-cool-wednesday-before-showers-return-late-thursday",
-          "source": "FOX 5 DC"
+          "title": "Robert F. Kennedy Jr. meets with West Oahu students to promote fitness",
+          "url": "https://www.hawaiinewsnow.com/2026/12/11/robert-f-kennedy-jr-meets-with-west-oahu-students-promote-fitness/",
+          "source": "Hawaii News Now"
         },
         {
-          "title": "Cloudy Thursday in DC; rain arrives tonight, gusty winds Friday",
-          "url": "https://wjla.com/weather/7weather-blog/cloudy-thursday-in-dc-rain-arrives-tonight-gusty-winds-friday-washington-dc-weather-thursday-forecast-dc-rain-forecast-friday-wind-gusts-weekend-weather-early-week-rain",
-          "source": "WJLA"
+          "title": "Robert F. Kennedy Jr. visits students during Get Kids Active event in Wai’anae",
+          "url": "https://www.staradvertiser.com/2026/12/10/photo-gallery/robert-f-kennedy-jr-visits-students-during-get-kids-active-event-in-waianae/",
+          "source": "Honolulu Star-Advertiser"
         },
         {
-          "title": "Storm Team4 Forecast: Cloudy, cool Sunday with possible rain",
-          "url": "https://www.nbcwashington.com/weather/weather-stories/storm-team4-forecast-cloudy-cool-sunday-with-possible-rain/4192225/",
-          "source": "NBC4 Washington"
-        }
-      ]
-    },
-    {
-      "keyword": "barack obama",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Thu, 10 Dec 2026 01:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdsDsn8KCLop4W5JeAa3dBMfHZI8Ee5DqBxGkrxjLksgnFjrv4VH77kaWEBOo",
-      "news": [
-        {
-          "title": "All the books, movies and songs Barack Obama loved this year",
-          "url": "https://www.washingtonpost.com/books/2026/12/09/all-books-movies-songs-barack-obama-loved-this-year/",
-          "source": "The Washington Post"
-        },
-        {
-          "title": "Barack Obama reveals his favorite books, movies, and music of 2026 lists",
-          "url": "https://www.bostonglobe.com/2026/12/09/arts/barack-obama-favorite-books-movies-music-2026/",
-          "source": "The Boston Globe"
-        },
-        {
-          "title": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
-          "url": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/",
-          "source": "Pitchfork"
-        }
-      ]
-    },
-    {
-      "keyword": "tim sweeney",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Thu, 10 Dec 2026 01:20:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhX2Bvb6tIHNK9UISHmJY6_0TQsGB8LAgM2XzsKRbo1dvf5H9FPDc4Ea6bDzM",
-      "news": [
-        {
-          "title": "Epic Games is going all in on AI, whether ‘Fortnite’ players like it or not",
-          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/fortnite-epic-games-ai-backlash-ceo-tim-sweeney-rcna611377",
-          "source": "NBC News"
-        },
-        {
-          "title": "Fortnite’s Tim Sweeney Doubles Down On AI Amid Player Backlash",
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/07/fortnites-tim-sweeney-doubles-down-on-ai-amid-player-backlash/",
-          "source": "Forbes"
-        },
-        {
-          "title": "Is AI art ruining Fortnite’s \"soul,\" or are players seeing AI everywhere? Epic's top bosses just weighed in",
-          "url": "https://www.windowscentral.com/gaming/fortnite-is-facing-major-backlash-over-suspected-ai-art-and-epic-games-isnt-backing-down-do-you-think-artists-dream-at-night-about-creating-signs-like-these",
-          "source": "Windows Central"
-        }
-      ]
-    },
-    {
-      "keyword": "zach lavine",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Thu, 10 Dec 2026 01:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuIYLmOfosTZmBd0yWzHVMtJzvl5ePjRG6P-4nu_ZmVFAhf2QxLOuK7WhQdhw",
-      "news": [
-        {
-          "title": "New NBA Trade Rumors on LaVine, Sabonis, Brook Lopez and More Kings, Clippers Stars",
-          "url": "https://bleacherreport.com/articles/25542966-new-nba-trade-rumors-lavine-sabonis-brook-lopez-and-more-kings-clippers-stars",
-          "source": "Bleacher Report"
-        },
-        {
-          "title": "Brian Wright built a Spurs roster with no hole for Zach LaVine, Domantas Sabonis, or Malik Monk",
-          "url": "https://airalamo.com/brian-wright-built-a-spurs-roster-with-no-hole-for-zach-lavine-domantas-sabonis-or-malik-monk",
-          "source": "Air Alamo"
-        },
-        {
-          "title": "Insider Links Domantas Sabonis Trade To Golden State Warriors",
-          "url": "https://sports.yahoo.com/nba/articles/insider-links-domantas-sabonis-trade-025243084.html",
-          "source": "Yahoo Sports"
+          "title": "Kennedy Promotes Youth Fitness at Nanakuli School in Hawaii",
+          "url": "https://bsinews.id/en/kennedy-youth-fitness-nanakuli-school",
+          "source": "bsinews.id"
         }
       ]
     }
