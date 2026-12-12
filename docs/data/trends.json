@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-11T11:35:33+00:00",
+  "fetched_at": "2026-12-12T11:51:55+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "winter storm",
+      "keyword": "tnf this week",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Sat, 12 Dec 2026 02:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaCB1fCy8vHgq5HVFJi8NLY3Gz6y2qmtB7843X6MPcxNBEyFFHtSE_tmnwtik",
+      "news": [
+        {
+          "title": "Vikings-Patriots on 'Thursday Night Football': What We Learned from Minnesota's 10-9 win",
+          "url": "https://www.nfl.com/news/vikings-patriots-on-thursday-night-football-what-we-learned-from-minnesota-s-10-9-win",
+          "source": "NFL.com"
+        },
+        {
+          "title": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
+          "url": "https://www.espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots",
+          "source": "ESPN"
+        },
+        {
+          "title": "Tip by Byron Murphy, Jr. Leads to Vikings Game-Sealing Pick at Patriots",
+          "url": "https://www.vikings.com/news/byron-murphy-jr-leads-to-game-sealing-pick-patriots-week-14",
+          "source": "Vikings.com"
+        }
+      ]
+    },
+    {
+      "keyword": "miami weather",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Fri, 11 Dec 2026 03:20:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-0JQ272m6dvV5RCok7W4LfDuvDck5KGTKS4jlsxSYQ3sM1EcCPVwcrmYu7Vs",
+      "pub_date": "Sat, 12 Dec 2026 03:20:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5AixyMA6CdTgs02GKx-EkPDTPH8WnLDQh4-qUlBhB6UfuwSUm3W990-JowbQ",
       "news": [
         {
-          "title": "Next storm to soak South, East this weekend into Monday",
-          "url": "https://weather.com/2026/12/11/forecast/regional/south-east-weekend-soaker-severe-weather-forecast",
-          "source": "The Weather Channel"
+          "title": "Severe weather, chance for tornadoes and flooding in Central Florida on Sunday into Monday",
+          "url": "https://www.wesh.com/article/severe-weather-tornadoes-flooding-central-florida-sunday-monday/74677330",
+          "source": "WESH"
         },
         {
-          "title": "Major mid-December storm brewing: heavy rain, flooding in East; rain and accumulating snow for Midwest",
-          "url": "https://www.accuweather.com/en/winter-weather/major-mid-december-storm-brewing-heavy-rain-flooding-in-east-rain-and-accumulating-snow-for-midwest/1971956",
-          "source": "AccuWeather"
+          "title": "FOX Storm Team Alert: Florida braces for potentially severe storms to arrive Sunday into Monday",
+          "url": "https://www.fox35orlando.com/news/fox-storm-team-alert-florida-braces-potentially-severe-storms-arrive-sunday-monday",
+          "source": "FOX 35 Orlando"
         },
         {
-          "title": "Heavy rain could flood Gulf Coast cities, prolong Florida's St. Johns River flooding",
-          "url": "https://www.yahoo.com/news/weather-news/articles/heavy-rain-could-flood-gulf-180512502.html",
+          "title": "Heavy rain and severe threat return late this weekend",
+          "url": "https://mynews13.com/fl/orlando/news/2026/12/11/heavy-rain-and-severe-threat-return-late-this-weekend",
+          "source": "Spectrum News 13"
+        }
+      ]
+    },
+    {
+      "keyword": "ny lottery",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Sat, 12 Dec 2026 03:10:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhOR4UyEkcI7NaJjpvZTf3rdgvxQthlq3E4-Z24GA1zXratCQgGThA54XoAaM",
+      "news": [
+        {
+          "title": "NY Lotto, Win 4, Take 5 winning numbers for Wednesday, Dec. 9",
+          "url": "https://www.yahoo.com/news/articles/ny-lotto-win-4-5-041022870.html",
           "source": "Yahoo"
+        },
+        {
+          "title": "New York Lottery Publishes December 5 Draw Results",
+          "url": "https://suaragarut.id/en/new-york-lottery-draw-results",
+          "source": "SuaraGarut.ID"
+        },
+        {
+          "title": "New York Lottery Releases Saturday Draw Results",
+          "url": "https://cwibc.co.id/en/new-york-draw-results-saturday",
+          "source": "cwibc.co.id"
         }
       ]
     },
     {
-      "keyword": "al qadsiah vs al fateh",
+      "keyword": "texas lottery",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Fri, 11 Dec 2026 03:20:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL0D1hezo6Eoi-YjemUAns0J1YEWuaeHxJATI2D8CknDoyp-Q_vOZxjqKaPqo",
+      "pub_date": "Sat, 12 Dec 2026 02:30:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZRUPqgQVuIrbDMLtnvuBvYifxt-erulpzYxSXYjfFiNwpChh_4IxI_tkF7_4",
       "news": [
         {
-          "title": "Construction complete for Aramco Stadium",
-          "url": "https://www.thestadiumbusiness.com/2026/12/10/construction-complete-for-aramco-stadium/",
-          "source": "The Stadium Business"
+          "title": "Texas Lottery results: Mega Millions, Pick 3 winning numbers for Dec. 11, 2026",
+          "url": "https://www.yahoo.com/news/articles/texas-lottery-results-mega-millions-041503508.html",
+          "source": "Yahoo"
         },
         {
-          "title": "Saudi Arabia: Construction of Aramco Stadium has been completed",
-          "url": "https://stadiumdb.com/news/2026/12/saudi_arabia_construction_of_aramco_stadium_has_been_completed",
-          "source": "StadiumDB.com"
+          "title": "Texas Lottery results: Powerball, Lotto Texas winning numbers for Dec. 9, 2026",
+          "url": "https://www.elpasotimes.com/story/news/local/2026/12/09/texas-lottery-results-wednesday-december-9-2026/93170454007/",
+          "source": "El Paso Times"
         },
         {
-          "title": "‘Taking it to the next level’: Al-Qadsiah set for historic Aramco Stadium debut",
-          "url": "https://www.arabnews.com/sport/taking-it-to-the-next-level-al-qadsiah-set-for-historic-aramco-stadium-debut-3015923",
-          "source": "Arab News"
+          "title": "Texas Lottery: 5-2-1 Pick 3 evening draw with Fireball 0",
+          "url": "https://twaslnews1.twaslnews.com/9182470/",
+          "source": "شبكة تواصل الإخبارية"
         }
       ]
     },
     {
-      "keyword": "round 8 nfr results",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Fri, 11 Dec 2026 03:20:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRML26Gd73-RcLV3cZDuLqVk0QbVgDMPQqjlMx9ZwU8P-veNjQPHkjueu9dEmw",
-      "news": [
-        {
-          "title": "Jarvis Rises Up: Kassie Mowry Wins NFR Round 7, Stretches World Lead to $40,265",
-          "url": "https://barrelracing.com/news/kassie-mowry-nfr-round-7-2026/",
-          "source": "BarrelRacing.com"
-        },
-        {
-          "title": "Barrel racer wins her 5th go-round, eyes 3rd straight title — NFR DAY 8 PHOTOS",
-          "url": "https://www.reviewjournal.com/sports/rodeo/national-finals-rodeo/barrel-racer-wins-her-5th-go-round-eyes-3rd-straight-title-nfr-day-8-photos-3925552/?utm_campaign=widget&utm_medium=latest&utm_source=sports&utm_term=Barrel%20racer%20wins%20her%205th%20go-round%2C%20eyes%203rd%20straight%20title%20%E2%80%94%20NFR%20DAY%208%20PHOTOS",
-          "source": "Las Vegas Review-Journal"
-        },
-        {
-          "title": "Bradlee Miller Looks to Extend Lead Aboard Pretty Woman in Round 7",
-          "url": "https://sports.yahoo.com/general/articles/bradlee-miller-looks-extend-lead-234401447.html",
-          "source": "Yahoo Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "steam free games december 11",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Fri, 11 Dec 2026 03:10:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT3zXbguL2CHt3-vJ36sb7_41qboXrgmySViTIxpBktNw2sqaFnfarVWBfBvA",
-      "news": [
-        {
-          "title": "Steam makes a 9/10 Wild West shooter completely free to keep forever",
-          "url": "https://www.polygon.com/call-of-juarez-gunslinger-free-steam-december-2026/",
-          "source": "Polygon.com"
-        },
-        {
-          "title": "Deal | Red Dead Redemption meets Call of Duty in latest free game on Steam",
-          "url": "https://www.notebookcheck.net/Red-Dead-Redemption-meets-Call-of-Duty-in-latest-free-game-on-Steam.1473764.0.html",
-          "source": "Notebookcheck"
-        },
-        {
-          "title": "For a limited time: Cult classic Western shooter being given away on Steam",
-          "url": "https://www.pcgameshardware.de/Call-of-Juarez-Gunslinger-Spiel-19662/News/For-a-limited-time-Cult-classic-Western-shooter-given-away-on-Steam-1562268/",
-          "source": "PC Games Hardware"
-        }
-      ]
-    },
-    {
-      "keyword": "bills afc east clinch scenarios",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Fri, 11 Dec 2026 03:00:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYhMCMl2r_Me7n2bd-BZo2vvQmQQk_mBKBaVmH332lIExrzYzGt7KuGGEOyz8",
-      "news": [
-        {
-          "title": "Week 14 AFC Playoff Picture 2026 & who Bills fans should root for",
-          "url": "https://www.buffalobills.com/news/week-14-afc-playoff-picture-2026-who-bills-fans-should-root-for",
-          "source": "Buffalo Bills"
-        },
-        {
-          "title": "Can Bills clinch AFC East if Patriots lose to Vikings today?",
-          "url": "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/10/bills-playoff-picture-patriots-vikings-thursday-night-football/93137974007/",
-          "source": "Democrat and Chronicle"
-        },
-        {
-          "title": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
-          "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
-          "source": "CBS Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "weather tampa",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Fri, 11 Dec 2026 02:40:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi-JjKWkkKDWCvA-OQxlPhanJJFFOTr8RtxHOBjuzXoQ0NFfR2CSPoS6018KM",
-      "news": [
-        {
-          "title": "Cooler and breezy in Tampa tonight",
-          "url": "https://www.wfla.com/weather/forecast/cold-front-brings-morning-rain-cooler-afternoon/",
-          "source": "WFLA"
-        },
-        {
-          "title": "Forecast: Coldest since March",
-          "url": "https://www.tampabay28.com/weather/forecast-coldest-since-march",
-          "source": "Tampa Bay 28"
-        },
-        {
-          "title": "FOX Storm Team Alert: Florida braces for potentially severe storms to arrive Sunday into Monday",
-          "url": "https://www.fox35orlando.com/news/fox-storm-team-alert-florida-braces-potentially-severe-storms-arrive-sunday-monday",
-          "source": "FOX 35 Orlando"
-        }
-      ]
-    },
-    {
-      "keyword": "travel",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Fri, 11 Dec 2026 02:40:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNcWGuBm79cZRQYcSGDx98pCsA5HSuAe3Si7AsjwFZoma6JrZMClnW6EqUy0Y",
-      "news": [
-        {
-          "title": "Nearly 121.5 Million Americans Expected to Travel for Year-End Holidays",
-          "url": "https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/",
-          "source": "AAA Newsroom"
-        },
-        {
-          "title": "AAA predicts small decrease in holiday travelers",
-          "url": "https://www.ksl.com/article/51650942/aaa-predicts-small-decrease-in-holiday-travelers",
-          "source": "KSL"
-        },
-        {
-          "title": "AAA shares its holiday travel forecast",
-          "url": "https://www.kcrg.com/2026/12/09/aaa-shares-its-holiday-travel-forecast/",
-          "source": "KCRG"
-        }
-      ]
-    },
-    {
-      "keyword": "weather orlando",
+      "keyword": "jimmy kimmel",
       "traffic": 100,
       "traffic_label": "100+",
-      "pub_date": "Fri, 11 Dec 2026 03:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0OXz3x4Z31VezGEUXHtnKYCATSj3HP27AhAcbnSH1STvdWxbEKE1tigd1nWU",
+      "pub_date": "Sat, 12 Dec 2026 03:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4AqaZ0osAFT0RZ_1gna3ZQjZi7EsG3BF91MQdDKZn7S5YTFUNlRuciAt-d2g",
       "news": [
         {
-          "title": "FOX Storm Team Alert: Florida braces for potentially severe storms to arrive Sunday into Monday",
-          "url": "https://www.fox35orlando.com/news/fox-storm-team-alert-florida-braces-potentially-severe-storms-arrive-sunday-monday",
-          "source": "FOX 35 Orlando"
+          "title": "Jimmy Kimmel on Trump’s golf breaks: ‘No accountability, no shame’",
+          "url": "https://www.theguardian.com/culture/2026/dec/11/jimmy-kimmel-trump-golf",
+          "source": "The Guardian"
         },
         {
-          "title": "Cold front is on the way! Here’s when temperatures take a tumble",
-          "url": "https://www.clickorlando.com/weather/2026/12/09/cold-front-is-on-the-way-heres-when-temperatures-take-a-tumble/",
-          "source": "WKMG"
+          "title": "Mar-a-Lago, Other Trump Clubs Seek 179 Foreign Workers On H-2B Visas",
+          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/08/trumps-florida-clubs-want-to-hire-179-seasonal-foreign-workers/",
+          "source": "Forbes"
         },
         {
-          "title": "Tampa weather: Cold front drops temperatures into 40s before severe storms return",
-          "url": "https://www.fox13news.com/news/tampa-weather-cold-front-drops-temperatures-40s-before-severe-storms-return",
-          "source": "FOX 13 Tampa Bay"
+          "title": "Jimmy Kimmel calls Trump 'hypocrite' for hiring foreign workers at Mar-a-Lago",
+          "url": "https://mashable.com/entertainment/jimmy-kimmel-trump",
+          "source": "Mashable"
         }
       ]
     },
     {
-      "keyword": "bloomberg",
+      "keyword": "austin weather",
       "traffic": 100,
       "traffic_label": "100+",
-      "pub_date": "Fri, 11 Dec 2026 03:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEyo6LTvdnweQXErQ8IxagKM8AA-FD40RSlVGPH2y9tTNEx_CTS9VDve64iv0",
+      "pub_date": "Sat, 12 Dec 2026 03:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9wvFqK7WWT388W6tE8NHyCic47TdAv5hibF3Hrk2gRzSeYGbfjCQPPahLzTM",
       "news": [
         {
-          "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-          "source": "CNBC"
+          "title": "First Warning Weather: Mild tonight, warm Saturday, cold front Sunday",
+          "url": "https://www.kxan.com/weather/forecast/weekend-cold-front-brings-wind-spotty-rain-colder-temps/",
+          "source": "KXAN Austin"
         },
         {
-          "title": "Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/brent-oil-dives-below-85-as-surplus-outlook-compounds-tech-rout",
-          "source": "Bloomberg.com"
+          "title": "Cold front heads for San Antonio, with temperatures set to plunge",
+          "url": "https://www.mysanantonio.com/news/weather/article/cold-front-texas-freeze-22569347.php",
+          "source": "MySA"
         },
         {
-          "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
-          "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
-          "source": "Reuters"
+          "title": "Still no freeze for Austin - What it means for the rest of winter",
+          "url": "https://cbsaustin.com/news/local/still-no-freeze-for-austin-what-it-means-for-the-rest-of-winter",
+          "source": "KEYE"
         }
       ]
     },
     {
-      "keyword": "fitness",
+      "keyword": "and",
       "traffic": 100,
       "traffic_label": "100+",
-      "pub_date": "Fri, 11 Dec 2026 02:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS47Nu9W3uFBDpkXfMm9HQ9DH_yzdVJ_C6e6EgaxOI8Ff8fYm397t6px2mB4r0",
+      "pub_date": "Sat, 12 Dec 2026 03:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQf0jZqTcFMvpn4IYfHuDJvHz_NzgeOgvxWjPUjH26hnrjJqdA4Bf2a1qaC1A",
       "news": [
         {
-          "title": "Robert F. Kennedy Jr. meets with West Oahu students to promote fitness",
-          "url": "https://www.hawaiinewsnow.com/2026/12/11/robert-f-kennedy-jr-meets-with-west-oahu-students-promote-fitness/",
-          "source": "Hawaii News Now"
+          "title": "Efficacy and Safety of Ciprofol Versus Propofol for Sedation in Intensive Care and Procedural Settings: A Systematic Review and Meta-Analysis",
+          "url": "https://www.cureus.com/articles/555479-efficacy-and-safety-of-ciprofol-versus-propofol-for-sedation-in-intensive-care-and-procedural-settings-a-systematic-review-and-meta-analysis?score_article=true",
+          "source": "Cureus"
         },
         {
-          "title": "Robert F. Kennedy Jr. visits students during Get Kids Active event in Wai’anae",
-          "url": "https://www.staradvertiser.com/2026/12/10/photo-gallery/robert-f-kennedy-jr-visits-students-during-get-kids-active-event-in-waianae/",
-          "source": "Honolulu Star-Advertiser"
+          "title": "Where Raiders RB Ashton Jeanty has excelled -- and struggled -- in 2026",
+          "url": "https://www.espn.com/nfl/story/_/id/50747122/las-vegas-raiders-ashton-jeanty-rushing-receiving-2026",
+          "source": "ESPN"
         },
         {
-          "title": "Kennedy Promotes Youth Fitness at Nanakuli School in Hawaii",
-          "url": "https://bsinews.id/en/kennedy-youth-fitness-nanakuli-school",
-          "source": "bsinews.id"
+          "title": "The good and bad of Ashton Jeanty",
+          "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/147880/raiders-ashton-jeanty-running-back-2026-season",
+          "source": "Silver And Black Pride"
+        }
+      ]
+    },
+    {
+      "keyword": "usher on me",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Sat, 12 Dec 2026 02:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmZT13Qh2_AthSJHAhwPmpxU8J_zNHKakurUZfdvJbks-Q-IroQicbDJKhNS4",
+      "news": [
+        {
+          "title": "Usher Debuts New Single 'On Me' Before Closing Out 'R&B Tour'",
+          "url": "https://www.iheart.com/content/2026-12-10-usher-debuts-new-single-on-me-before-closing-out-rb-tour/",
+          "source": "iHeart"
+        },
+        {
+          "title": "#TSRTunez — #TSRExclusive: It’s USHERRR baby 🔥! The music icon has new music on the way and TSR has an exclusive first look at the music video for his song “On Me.” #Roomies, y’all here for it? ✍🏾: #TSRStaffST",
+          "url": "https://www.instagram.com/reel/DgywTU8BXel/",
+          "source": "Instagram"
+        },
+        {
+          "title": "Usher Returns With Seductive New Song ‘On Me’",
+          "url": "https://ratedrnb.com/2026/12/usher-on-me/",
+          "source": "Rated R&B"
+        }
+      ]
+    },
+    {
+      "keyword": "today's weather",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Sat, 12 Dec 2026 02:30:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy3rVvmkkdJTRcGt_G11B8OxcKQvPsqEdD4HnnTFRwpjdg1Q7oj7JtGFhK9iU",
+      "news": [
+        {
+          "title": "Good morning, Orillia! Here's today's weather!",
+          "url": "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13111299",
+          "source": "OrilliaMatters.com"
+        },
+        {
+          "title": "Good morning, Midland! Here's today's weather!",
+          "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13107467",
+          "source": "MidlandToday.ca"
+        },
+        {
+          "title": "Good morning, Innisfil! Here's today's weather!",
+          "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13107516",
+          "source": "InnisfilToday.ca"
+        }
+      ]
+    },
+    {
+      "keyword": "auburn basketball",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Sat, 12 Dec 2026 02:30:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRI62IJC9kKM6L6VWIHWwFL14Zm_jDifh_ZqrY5AnvJ2PC-I8KwrdPuSlXHrQg",
+      "news": [
+        {
+          "title": "Jason Caldwell's Friday Auburn mailbag column",
+          "url": "https://247sports.com/college/auburn/article/talking-auburn-football-auburn-basketball-and-more-294238347/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Jason Caldwell's Friday Auburn mailbag column",
+          "url": "https://247sports.com/college/auburn/article/talking-auburn-football-auburn-basketball-and-more-293859443/",
+          "source": "247Sports"
+        },
+        {
+          "title": "December 13, 2026: Auburn vs Alabama State: Second Half College Basketball Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/1980dfda-34c8-4092-a2e9-af2522c6d162/",
+          "source": "Robinhood"
         }
       ]
     }

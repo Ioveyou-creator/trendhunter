@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-11T11:46:27+00:00",
+  "generated_at": "2026-12-12T12:02:49+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-11T11:35:33+00:00"
+      "fetched_at": "2026-12-12T11:51:55+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 429, r/NintendoSwitch: HTTP 404",
-      "fetched_at": "2026-12-11T11:46:27+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
+      "fetched_at": "2026-12-12T12:02:49+00:00"
     },
     "events": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2026-12-11T11:46:27+00:00"
+      "fetched_at": "2026-12-12T12:02:49+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 65,
       "reasons": [
-        "이벤트 D-14 (2026-12-25), 지금 준비할 때"
+        "이벤트 D-13 (2026-12-25), 지금 준비할 때"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 14,
+        "days_left": 13,
         "prep_by": "2026-11-25",
         "status": "prepare_now"
       },
@@ -56,7 +56,7 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 9
+        "streak": 10
       }
     }
   ],
@@ -65,7 +65,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 14,
+      "days_left": 13,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "prepare_now",
@@ -83,109 +83,101 @@
   ],
   "other_trends": [
     {
-      "keyword": "winter storm",
+      "keyword": "tnf this week",
+      "traffic_label": "1000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tnf+this+week&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tnf+this+week",
+        "naver": "https://search.shopping.naver.com/search/all?query=tnf+this+week"
+      }
+    },
+    {
+      "keyword": "miami weather",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=winter+storm&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=winter+storm",
-        "naver": "https://search.shopping.naver.com/search/all?query=winter+storm"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=miami+weather&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=miami+weather",
+        "naver": "https://search.shopping.naver.com/search/all?query=miami+weather"
       }
     },
     {
-      "keyword": "al qadsiah vs al fateh",
+      "keyword": "ny lottery",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=al+qadsiah+vs+al+fateh&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=al+qadsiah+vs+al+fateh",
-        "naver": "https://search.shopping.naver.com/search/all?query=al+qadsiah+vs+al+fateh"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ny+lottery&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ny+lottery",
+        "naver": "https://search.shopping.naver.com/search/all?query=ny+lottery"
       }
     },
     {
-      "keyword": "round 8 nfr results",
+      "keyword": "texas lottery",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=round+8+nfr+results&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=round+8+nfr+results",
-        "naver": "https://search.shopping.naver.com/search/all?query=round+8+nfr+results"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=texas+lottery&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=texas+lottery",
+        "naver": "https://search.shopping.naver.com/search/all?query=texas+lottery"
       }
     },
     {
-      "keyword": "steam free games december 11",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=steam+free+games+december+11&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=steam+free+games+december+11",
-        "naver": "https://search.shopping.naver.com/search/all?query=steam+free+games+december+11"
-      }
-    },
-    {
-      "keyword": "bills afc east clinch scenarios",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=bills+afc+east+clinch+scenarios&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=bills+afc+east+clinch+scenarios",
-        "naver": "https://search.shopping.naver.com/search/all?query=bills+afc+east+clinch+scenarios"
-      }
-    },
-    {
-      "keyword": "weather tampa",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=weather+tampa&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=weather+tampa",
-        "naver": "https://search.shopping.naver.com/search/all?query=weather+tampa"
-      }
-    },
-    {
-      "keyword": "travel",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=travel&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=travel",
-        "naver": "https://search.shopping.naver.com/search/all?query=travel"
-      }
-    },
-    {
-      "keyword": "weather orlando",
+      "keyword": "jimmy kimmel",
       "traffic_label": "100+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=weather+orlando&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=weather+orlando",
-        "naver": "https://search.shopping.naver.com/search/all?query=weather+orlando"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jimmy+kimmel&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jimmy+kimmel",
+        "naver": "https://search.shopping.naver.com/search/all?query=jimmy+kimmel"
       }
     },
     {
-      "keyword": "bloomberg",
+      "keyword": "austin weather",
       "traffic_label": "100+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=bloomberg&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=bloomberg",
-        "naver": "https://search.shopping.naver.com/search/all?query=bloomberg"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=austin+weather&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=austin+weather",
+        "naver": "https://search.shopping.naver.com/search/all?query=austin+weather"
       }
     },
     {
-      "keyword": "fitness",
+      "keyword": "and",
       "traffic_label": "100+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=fitness&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=fitness",
-        "naver": "https://search.shopping.naver.com/search/all?query=fitness"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=and&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=and",
+        "naver": "https://search.shopping.naver.com/search/all?query=and"
+      }
+    },
+    {
+      "keyword": "usher on me",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=usher+on+me&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=usher+on+me",
+        "naver": "https://search.shopping.naver.com/search/all?query=usher+on+me"
+      }
+    },
+    {
+      "keyword": "today's weather",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=today%27s+weather&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=today%27s+weather",
+        "naver": "https://search.shopping.naver.com/search/all?query=today%27s+weather"
+      }
+    },
+    {
+      "keyword": "auburn basketball",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=auburn+basketball&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=auburn+basketball",
+        "naver": "https://search.shopping.naver.com/search/all?query=auburn+basketball"
       }
     }
   ],
-  "date": "2026-12-11",
-  "dropped": [
-    {
-      "id": "760096a256",
-      "title": "perijove covid symptoms",
-      "query": "perijove covid symptoms",
-      "score": 42,
-      "rank": 2
-    }
-  ],
+  "date": "2026-12-12",
+  "dropped": [],
   "history": {
-    "date": "2026-12-11",
-    "previous_date": "2026-12-10",
+    "date": "2026-12-12",
+    "previous_date": "2026-12-11",
     "new_count": 0
   }
 }
