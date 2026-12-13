@@ -1,247 +1,237 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-12T11:51:55+00:00",
+  "fetched_at": "2026-12-13T09:40:52+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "tnf this week",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Sat, 12 Dec 2026 02:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaCB1fCy8vHgq5HVFJi8NLY3Gz6y2qmtB7843X6MPcxNBEyFFHtSE_tmnwtik",
-      "news": [
-        {
-          "title": "Vikings-Patriots on 'Thursday Night Football': What We Learned from Minnesota's 10-9 win",
-          "url": "https://www.nfl.com/news/vikings-patriots-on-thursday-night-football-what-we-learned-from-minnesota-s-10-9-win",
-          "source": "NFL.com"
-        },
-        {
-          "title": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
-          "url": "https://www.espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots",
-          "source": "ESPN"
-        },
-        {
-          "title": "Tip by Byron Murphy, Jr. Leads to Vikings Game-Sealing Pick at Patriots",
-          "url": "https://www.vikings.com/news/byron-murphy-jr-leads-to-game-sealing-pick-patriots-week-14",
-          "source": "Vikings.com"
-        }
-      ]
-    },
-    {
-      "keyword": "miami weather",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sat, 12 Dec 2026 03:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5AixyMA6CdTgs02GKx-EkPDTPH8WnLDQh4-qUlBhB6UfuwSUm3W990-JowbQ",
-      "news": [
-        {
-          "title": "Severe weather, chance for tornadoes and flooding in Central Florida on Sunday into Monday",
-          "url": "https://www.wesh.com/article/severe-weather-tornadoes-flooding-central-florida-sunday-monday/74677330",
-          "source": "WESH"
-        },
-        {
-          "title": "FOX Storm Team Alert: Florida braces for potentially severe storms to arrive Sunday into Monday",
-          "url": "https://www.fox35orlando.com/news/fox-storm-team-alert-florida-braces-potentially-severe-storms-arrive-sunday-monday",
-          "source": "FOX 35 Orlando"
-        },
-        {
-          "title": "Heavy rain and severe threat return late this weekend",
-          "url": "https://mynews13.com/fl/orlando/news/2026/12/11/heavy-rain-and-severe-threat-return-late-this-weekend",
-          "source": "Spectrum News 13"
-        }
-      ]
-    },
-    {
-      "keyword": "ny lottery",
+      "keyword": "rob sand iowa",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Sat, 12 Dec 2026 03:10:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhOR4UyEkcI7NaJjpvZTf3rdgvxQthlq3E4-Z24GA1zXratCQgGThA54XoAaM",
+      "pub_date": "Sun, 13 Dec 2026 01:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtoSJBbYDpoDFvmlHkFziZCo93dYTjh8kVSpT0_zKMrMjILVt4HhQ2MsZUKQY",
       "news": [
         {
-          "title": "NY Lotto, Win 4, Take 5 winning numbers for Wednesday, Dec. 9",
-          "url": "https://www.yahoo.com/news/articles/ny-lotto-win-4-5-041022870.html",
-          "source": "Yahoo"
+          "title": "Louisiana U.S. Senate Midterm Election 2026: Live Results",
+          "url": "https://www.nbcnews.com/politics/2026-elections/louisiana-senate-results",
+          "source": "NBC News"
         },
         {
-          "title": "New York Lottery Publishes December 5 Draw Results",
-          "url": "https://suaragarut.id/en/new-york-lottery-draw-results",
-          "source": "SuaraGarut.ID"
+          "title": "Texas U.S. Senate Election 2026 Live Results: James Talarico Wins",
+          "url": "https://www.nbcnews.com/politics/2026-elections/texas-senate-results",
+          "source": "NBC News"
         },
         {
-          "title": "New York Lottery Releases Saturday Draw Results",
-          "url": "https://cwibc.co.id/en/new-york-draw-results-saturday",
+          "title": "Iowa Governor Election 2026 Live Results: Rob Sand Wins",
+          "url": "https://www.nbcnews.com/politics/2026-elections/iowa-governor-results",
+          "source": "NBC News"
+        }
+      ]
+    },
+    {
+      "keyword": "crude oil prices today",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Sun, 13 Dec 2026 01:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_MmAe93i06WCTCW5kufbZHt7Ikr7bIrYP32jHvz4zVkMb_kY79fZ-KKleqFo",
+      "news": [
+        {
+          "title": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+          "source": "Bloomberg.com"
+        },
+        {
+          "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
+          "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
+          "source": "Reuters"
+        },
+        {
+          "title": "U.S. Oil Prices Are Below $80 a Barrel for the First Time Since August",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/u-s-oil-prices-are-below-80-a-barrel-for-the-first-time-since-august-2F4Nd7qrrISncJpev3BG",
+          "source": "WSJ"
+        }
+      ]
+    },
+    {
+      "keyword": "braden smith",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Sun, 13 Dec 2026 01:20:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRssN3Lg4niutHIC2niSWyXvDiUa6tshhYMA-QF8FQy6oITzvcKvMGLF1ge6ow",
+      "news": [
+        {
+          "title": "NBA Draft: Luke Ertel Filling Braden Smith's Former Role at Purdue",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/nba-draft-luke-ertel-filling-030418423.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Transfer Portal Tracker: Which Iowa State Cyclone players are leaving via the transfer portal",
+          "url": "https://247sports.com/college/iowa-state/article/iowa-state-football-transfer-portal-tracker--294167361/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Cyclone football transfer portal tracker",
+          "url": "https://iowastatedaily.com/350372/sports/cyclone-football-transfer-portal-tracker/",
+          "source": "Iowa State Daily"
+        }
+      ]
+    },
+    {
+      "keyword": "sc lottery",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Sun, 13 Dec 2026 01:10:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ8uuXagpbAM9PVtqI6Bsy9JLqqhvk_DO1qS3QIMikZZqPNRK-moCGDrOOXVw",
+      "news": [
+        {
+          "title": "South Carolina Lottery Pick 3, Pick 4 results for Dec. 10, 2026",
+          "url": "https://www.greenvilleonline.com/story/news/local/2026/12/10/south-carolina-lottery-results-thursday-december-10-2026/93186094007/",
+          "source": "Greenville Online"
+        }
+      ]
+    },
+    {
+      "keyword": "pelle larsson",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Sun, 13 Dec 2026 01:10:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQv1tU4T9WuYA5RRvkaBtYxuEnUUMv7muXm_HXlw3GpDZMuWtxuuWH0rm3nMbg",
+      "news": [
+        {
+          "title": "Larsson, Giannis & Anunoby's status ahead of Heat-Knicks: Injuries, Odds & Starters",
+          "url": "https://www.si.com/nba/heat/onsi/larsson-giannis-anunoby-s-status-ahead-of-heat-knicks-injuries-odds-starters-01m9pa40kn0q",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Erik Spoelstra on Pelle Larsson's ankle, \"It's …",
+          "url": "https://www.newsbreak.com/usa-today-sports-media-group-561432/5066584547089-erik-spoelstra-on-pelle-larsson-s-ankle-it-s",
+          "source": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Pelle Larsson's injury opens door for Andrew Wiggins to reclaim his starting spot",
+          "url": "https://allucanheat.com/pelle-larsson-s-injury-opens-door-for-andrew-wiggins-to-reclaim-his-starting-spot",
+          "source": "All U Can Heat"
+        }
+      ]
+    },
+    {
+      "keyword": "fc porto",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Sun, 13 Dec 2026 01:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKfHEbqly3YOqEYESl8ktrFqeZvg5gTrveOEtg2qcsafrZmBC_K_LRXeKH3tc",
+      "news": [
+        {
+          "title": "Farioli coloca água na fervura: «O meu cabelo está a ficar branco, não louro»",
+          "url": "https://www.abola.pt/noticias/farioli-coloca-agua-na-fervura-o-meu-cabelo-esta-a-ficar-branco-nao-louro-2026121213585987861",
+          "source": "A Bola"
+        },
+        {
+          "title": "Farioli confirma baixa no ataque para o FC Porto-Estrela",
+          "url": "https://maisfutebol.iol.pt/fc-porto/porto/farioli-confirma-baixa-no-ataque-para-o-fc-porto-estrela",
+          "source": "Maisfutebol"
+        },
+        {
+          "title": "FC Porto: Prpic e Santiago Gimenez de fora, Smalling de volta",
+          "url": "https://www.ojogo.pt/futebol/artigo/fc-porto-santiago-gimenez-e-prpic-de-fora-smalling-de-volta/18158363",
+          "source": "O Jogo"
+        }
+      ]
+    },
+    {
+      "keyword": "pluto",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Sun, 13 Dec 2026 01:00:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE0A3a-wzI4y7sCLXrpsrgHRuCjBjMCqYkMpPZFo4zzZp4M6AdH3LAgyY9_XA",
+      "news": [
+        {
+          "title": "27 Years Later, Science-Fiction's Groundbreaking 4-Part Saga Is Free to Watch on Streaming",
+          "url": "https://www.polygon.com/the-matrix-movies-streaming-free-pluto-tv-december-2026/",
+          "source": "Polygon.com"
+        },
+        {
+          "title": "'Thrilling' sci-fi franchise fans call an 'absolute banger' now on Amazon Prime Video",
+          "url": "https://www.aol.co.uk/articles/thrilling-sci-fi-franchise-fans-084429000.html",
+          "source": "AOL.co.uk"
+        },
+        {
+          "title": "'Masterpiece' sci-fi film which 'defined a generation' streaming on Amazon Prime",
+          "url": "https://www.ok.co.uk/tv/masterpiece-sci-fi-film-defined-37961199",
+          "source": "OK! Magazine"
+        }
+      ]
+    },
+    {
+      "keyword": "naomi watts",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Sun, 13 Dec 2026 01:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqY7gEiTOO_weYs4DQmMQXPl_H_bVbaTVRV5LR5gwohKUR8F1c3Uiv9YOG_pk",
+      "news": [
+        {
+          "title": "Naomi Watts Starred In A Short-Lived '90s Sci-Fi Series From The Writer Of The Dark Knight",
+          "url": "https://www.slashfilm.com/2336255/naomi-watts-90s-sci-fi-series-the-dark-knight-writer-sleepwalkers/",
+          "source": "SlashFilm"
+        },
+        {
+          "title": "NBC Canceled Naomi Watts Sci-Fi Series Sleepwalkers After Two Episodes",
+          "url": "https://cwibc.co.id/en/nbc-canceled-sleepwalkers-series",
           "source": "cwibc.co.id"
+        },
+        {
+          "title": "Naomi Watts Starred In A Short-Lived '90s Sci-Fi Series From The Writer Of The Dark Knight",
+          "url": "https://www.imdb.com/news/ni66152230/?ref_=int_nwr_3",
+          "source": "IMDb"
         }
       ]
     },
     {
-      "keyword": "texas lottery",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sat, 12 Dec 2026 02:30:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZRUPqgQVuIrbDMLtnvuBvYifxt-erulpzYxSXYjfFiNwpChh_4IxI_tkF7_4",
-      "news": [
-        {
-          "title": "Texas Lottery results: Mega Millions, Pick 3 winning numbers for Dec. 11, 2026",
-          "url": "https://www.yahoo.com/news/articles/texas-lottery-results-mega-millions-041503508.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Texas Lottery results: Powerball, Lotto Texas winning numbers for Dec. 9, 2026",
-          "url": "https://www.elpasotimes.com/story/news/local/2026/12/09/texas-lottery-results-wednesday-december-9-2026/93170454007/",
-          "source": "El Paso Times"
-        },
-        {
-          "title": "Texas Lottery: 5-2-1 Pick 3 evening draw with Fireball 0",
-          "url": "https://twaslnews1.twaslnews.com/9182470/",
-          "source": "شبكة تواصل الإخبارية"
-        }
-      ]
-    },
-    {
-      "keyword": "jimmy kimmel",
+      "keyword": "eddie hearn",
       "traffic": 100,
       "traffic_label": "100+",
-      "pub_date": "Sat, 12 Dec 2026 03:20:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4AqaZ0osAFT0RZ_1gna3ZQjZi7EsG3BF91MQdDKZn7S5YTFUNlRuciAt-d2g",
+      "pub_date": "Sun, 13 Dec 2026 01:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqS7SwM67i7ruy_WDTV9HJdnZzQO6Gs_M6XWu60J66nix-UOCnBZ8NTMECczY",
       "news": [
         {
-          "title": "Jimmy Kimmel on Trump’s golf breaks: ‘No accountability, no shame’",
-          "url": "https://www.theguardian.com/culture/2026/dec/11/jimmy-kimmel-trump-golf",
-          "source": "The Guardian"
+          "title": "Eddie Hearn rips Dana White’s early Fury vs. Joshua exit: ‘The arrogance is unbelievable’",
+          "url": "https://www.mmafighting.com/boxing/525920/eddie-hearn-rips-dana-whites-early-fury-vs-joshua-exit-the-arrogance-is-unbelievable",
+          "source": "MMA Fighting"
         },
         {
-          "title": "Mar-a-Lago, Other Trump Clubs Seek 179 Foreign Workers On H-2B Visas",
-          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/08/trumps-florida-clubs-want-to-hire-179-seasonal-foreign-workers/",
-          "source": "Forbes"
+          "title": "Dana White, Eddie Hearn clash over Fury-Joshua: Is the fight being promoted badly? - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7847087/2026/12/08/fury-joshua-dana-white-eddie-hearn/",
+          "source": "The New York Times"
         },
         {
-          "title": "Jimmy Kimmel calls Trump 'hypocrite' for hiring foreign workers at Mar-a-Lago",
-          "url": "https://mashable.com/entertainment/jimmy-kimmel-trump",
-          "source": "Mashable"
+          "title": "‘He has to give serious consideration whether he wants to stay in boxing’: Bob Arum says Dana White between rock and hard place",
+          "url": "https://www.badlefthook.com/boxing-news/120929/bob-arum-says-dana-white-between-rock-and-hard-place-boxing-news-2026",
+          "source": "Bad Left Hook"
         }
       ]
     },
     {
-      "keyword": "austin weather",
+      "keyword": "ambulance",
       "traffic": 100,
       "traffic_label": "100+",
-      "pub_date": "Sat, 12 Dec 2026 03:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9wvFqK7WWT388W6tE8NHyCic47TdAv5hibF3Hrk2gRzSeYGbfjCQPPahLzTM",
+      "pub_date": "Sun, 13 Dec 2026 00:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj6h5_KXlwkzD8kw64aWhOIA7s-axw4lGWB2zawsaucWl8Mcux53UntlUp0tw",
       "news": [
         {
-          "title": "First Warning Weather: Mild tonight, warm Saturday, cold front Sunday",
-          "url": "https://www.kxan.com/weather/forecast/weekend-cold-front-brings-wind-spotty-rain-colder-temps/",
-          "source": "KXAN Austin"
+          "title": "Why you may need to try 30 times to reach 911 in Chicago this week",
+          "url": "https://www.nbcchicago.com/news/local/why-you-may-need-to-try-30-times-to-reach-911-in-chicago/4028095/",
+          "source": "NBC 5 Chicago"
         },
         {
-          "title": "Cold front heads for San Antonio, with temperatures set to plunge",
-          "url": "https://www.mysanantonio.com/news/weather/article/cold-front-texas-freeze-22569347.php",
-          "source": "MySA"
+          "title": "Dispatcher speaks out, alleges major flaws with Chicago's new 911 system: ABC7 exclusive",
+          "url": "https://abc7chicago.com/post/dispatcher-speaks-alleges-major-flaws-chicagos-new-911-system-abc7-exclusive/20138748/",
+          "source": "ABC7 Chicago"
         },
         {
-          "title": "Still no freeze for Austin - What it means for the rest of winter",
-          "url": "https://cbsaustin.com/news/local/still-no-freeze-for-austin-what-it-means-for-the-rest-of-winter",
-          "source": "KEYE"
-        }
-      ]
-    },
-    {
-      "keyword": "and",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Sat, 12 Dec 2026 03:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQf0jZqTcFMvpn4IYfHuDJvHz_NzgeOgvxWjPUjH26hnrjJqdA4Bf2a1qaC1A",
-      "news": [
-        {
-          "title": "Efficacy and Safety of Ciprofol Versus Propofol for Sedation in Intensive Care and Procedural Settings: A Systematic Review and Meta-Analysis",
-          "url": "https://www.cureus.com/articles/555479-efficacy-and-safety-of-ciprofol-versus-propofol-for-sedation-in-intensive-care-and-procedural-settings-a-systematic-review-and-meta-analysis?score_article=true",
-          "source": "Cureus"
-        },
-        {
-          "title": "Where Raiders RB Ashton Jeanty has excelled -- and struggled -- in 2026",
-          "url": "https://www.espn.com/nfl/story/_/id/50747122/las-vegas-raiders-ashton-jeanty-rushing-receiving-2026",
-          "source": "ESPN"
-        },
-        {
-          "title": "The good and bad of Ashton Jeanty",
-          "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/147880/raiders-ashton-jeanty-running-back-2026-season",
-          "source": "Silver And Black Pride"
-        }
-      ]
-    },
-    {
-      "keyword": "usher on me",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Sat, 12 Dec 2026 02:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmZT13Qh2_AthSJHAhwPmpxU8J_zNHKakurUZfdvJbks-Q-IroQicbDJKhNS4",
-      "news": [
-        {
-          "title": "Usher Debuts New Single 'On Me' Before Closing Out 'R&B Tour'",
-          "url": "https://www.iheart.com/content/2026-12-10-usher-debuts-new-single-on-me-before-closing-out-rb-tour/",
-          "source": "iHeart"
-        },
-        {
-          "title": "#TSRTunez — #TSRExclusive: It’s USHERRR baby 🔥! The music icon has new music on the way and TSR has an exclusive first look at the music video for his song “On Me.” #Roomies, y’all here for it? ✍🏾: #TSRStaffST",
-          "url": "https://www.instagram.com/reel/DgywTU8BXel/",
-          "source": "Instagram"
-        },
-        {
-          "title": "Usher Returns With Seductive New Song ‘On Me’",
-          "url": "https://ratedrnb.com/2026/12/usher-on-me/",
-          "source": "Rated R&B"
-        }
-      ]
-    },
-    {
-      "keyword": "today's weather",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Sat, 12 Dec 2026 02:30:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy3rVvmkkdJTRcGt_G11B8OxcKQvPsqEdD4HnnTFRwpjdg1Q7oj7JtGFhK9iU",
-      "news": [
-        {
-          "title": "Good morning, Orillia! Here's today's weather!",
-          "url": "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13111299",
-          "source": "OrilliaMatters.com"
-        },
-        {
-          "title": "Good morning, Midland! Here's today's weather!",
-          "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13107467",
-          "source": "MidlandToday.ca"
-        },
-        {
-          "title": "Good morning, Innisfil! Here's today's weather!",
-          "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13107516",
-          "source": "InnisfilToday.ca"
-        }
-      ]
-    },
-    {
-      "keyword": "auburn basketball",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Sat, 12 Dec 2026 02:30:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRI62IJC9kKM6L6VWIHWwFL14Zm_jDifh_ZqrY5AnvJ2PC-I8KwrdPuSlXHrQg",
-      "news": [
-        {
-          "title": "Jason Caldwell's Friday Auburn mailbag column",
-          "url": "https://247sports.com/college/auburn/article/talking-auburn-football-auburn-basketball-and-more-294238347/",
-          "source": "247Sports"
-        },
-        {
-          "title": "Jason Caldwell's Friday Auburn mailbag column",
-          "url": "https://247sports.com/college/auburn/article/talking-auburn-football-auburn-basketball-and-more-293859443/",
-          "source": "247Sports"
-        },
-        {
-          "title": "December 13, 2026: Auburn vs Alabama State: Second Half College Basketball Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/1980dfda-34c8-4092-a2e9-af2522c6d162/",
-          "source": "Robinhood"
+          "title": "Chicago heart attack victim dies after waiting an hour for ambulance same day new 911 system went live",
+          "url": "https://nypost.com/2026/12/11/us-news/chicago-heart-attack-victim-dies-after-waiting-an-hour-for-ambulance/",
+          "source": "New York Post"
         }
       ]
     }

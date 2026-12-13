@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-12T12:02:49+00:00",
+  "generated_at": "2026-12-13T09:51:43+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-12T11:51:55+00:00"
+      "fetched_at": "2026-12-13T09:40:52+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
       "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
-      "fetched_at": "2026-12-12T12:02:49+00:00"
+      "fetched_at": "2026-12-13T09:51:43+00:00"
     },
     "events": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2026-12-12T12:02:49+00:00"
+      "fetched_at": "2026-12-13T09:51:43+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 65,
       "reasons": [
-        "이벤트 D-13 (2026-12-25), 지금 준비할 때"
+        "이벤트 D-12 (2026-12-25), 지금 준비할 때"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 13,
+        "days_left": 12,
         "prep_by": "2026-11-25",
         "status": "prepare_now"
       },
@@ -56,7 +56,7 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 10
+        "streak": 11
       }
     }
   ],
@@ -65,7 +65,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 13,
+      "days_left": 12,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "prepare_now",
@@ -83,101 +83,101 @@
   ],
   "other_trends": [
     {
-      "keyword": "tnf this week",
-      "traffic_label": "1000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tnf+this+week&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tnf+this+week",
-        "naver": "https://search.shopping.naver.com/search/all?query=tnf+this+week"
-      }
-    },
-    {
-      "keyword": "miami weather",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=miami+weather&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=miami+weather",
-        "naver": "https://search.shopping.naver.com/search/all?query=miami+weather"
-      }
-    },
-    {
-      "keyword": "ny lottery",
+      "keyword": "rob sand iowa",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ny+lottery&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ny+lottery",
-        "naver": "https://search.shopping.naver.com/search/all?query=ny+lottery"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=rob+sand+iowa&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=rob+sand+iowa",
+        "naver": "https://search.shopping.naver.com/search/all?query=rob+sand+iowa"
       }
     },
     {
-      "keyword": "texas lottery",
+      "keyword": "crude oil prices today",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=texas+lottery&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=texas+lottery",
-        "naver": "https://search.shopping.naver.com/search/all?query=texas+lottery"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=crude+oil+prices+today&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=crude+oil+prices+today",
+        "naver": "https://search.shopping.naver.com/search/all?query=crude+oil+prices+today"
       }
     },
     {
-      "keyword": "jimmy kimmel",
+      "keyword": "braden smith",
       "traffic_label": "100+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jimmy+kimmel&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jimmy+kimmel",
-        "naver": "https://search.shopping.naver.com/search/all?query=jimmy+kimmel"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=braden+smith&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=braden+smith",
+        "naver": "https://search.shopping.naver.com/search/all?query=braden+smith"
       }
     },
     {
-      "keyword": "austin weather",
+      "keyword": "sc lottery",
       "traffic_label": "100+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=austin+weather&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=austin+weather",
-        "naver": "https://search.shopping.naver.com/search/all?query=austin+weather"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=sc+lottery&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=sc+lottery",
+        "naver": "https://search.shopping.naver.com/search/all?query=sc+lottery"
       }
     },
     {
-      "keyword": "and",
+      "keyword": "pelle larsson",
       "traffic_label": "100+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=and&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=and",
-        "naver": "https://search.shopping.naver.com/search/all?query=and"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pelle+larsson&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=pelle+larsson",
+        "naver": "https://search.shopping.naver.com/search/all?query=pelle+larsson"
       }
     },
     {
-      "keyword": "usher on me",
+      "keyword": "fc porto",
       "traffic_label": "100+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=usher+on+me&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=usher+on+me",
-        "naver": "https://search.shopping.naver.com/search/all?query=usher+on+me"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=fc+porto&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=fc+porto",
+        "naver": "https://search.shopping.naver.com/search/all?query=fc+porto"
       }
     },
     {
-      "keyword": "today's weather",
+      "keyword": "pluto",
       "traffic_label": "100+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=today%27s+weather&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=today%27s+weather",
-        "naver": "https://search.shopping.naver.com/search/all?query=today%27s+weather"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pluto&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=pluto",
+        "naver": "https://search.shopping.naver.com/search/all?query=pluto"
       }
     },
     {
-      "keyword": "auburn basketball",
+      "keyword": "naomi watts",
       "traffic_label": "100+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=auburn+basketball&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=auburn+basketball",
-        "naver": "https://search.shopping.naver.com/search/all?query=auburn+basketball"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=naomi+watts&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=naomi+watts",
+        "naver": "https://search.shopping.naver.com/search/all?query=naomi+watts"
+      }
+    },
+    {
+      "keyword": "eddie hearn",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=eddie+hearn&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=eddie+hearn",
+        "naver": "https://search.shopping.naver.com/search/all?query=eddie+hearn"
+      }
+    },
+    {
+      "keyword": "ambulance",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ambulance&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ambulance",
+        "naver": "https://search.shopping.naver.com/search/all?query=ambulance"
       }
     }
   ],
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "dropped": [],
   "history": {
-    "date": "2026-12-12",
-    "previous_date": "2026-12-11",
+    "date": "2026-12-13",
+    "previous_date": "2026-12-12",
     "new_count": 0
   }
 }
