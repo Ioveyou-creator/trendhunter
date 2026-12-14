@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-13T09:51:43+00:00",
+  "generated_at": "2026-12-14T10:10:23+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-13T09:40:52+00:00"
+      "fetched_at": "2026-12-14T09:59:59+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
-      "fetched_at": "2026-12-13T09:51:43+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 429, r/NintendoSwitch: HTTP 404",
+      "fetched_at": "2026-12-14T10:10:23+00:00"
     },
     "events": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2026-12-13T09:51:43+00:00"
+      "fetched_at": "2026-12-14T10:10:23+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 65,
       "reasons": [
-        "이벤트 D-12 (2026-12-25), 지금 준비할 때"
+        "이벤트 D-11 (2026-12-25), 지금 준비할 때"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 12,
+        "days_left": 11,
         "prep_by": "2026-11-25",
         "status": "prepare_now"
       },
@@ -56,7 +56,50 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 11
+        "streak": 12
+      }
+    },
+    {
+      "title": "covid symptoms",
+      "query": "covid symptoms",
+      "category": "trend",
+      "score": 37,
+      "reasons": [
+        "미국 검색 급상승 500+",
+        "상품 신호: 출시"
+      ],
+      "sources": [
+        "google_trends"
+      ],
+      "evidence": [
+        {
+          "source": "google_trends",
+          "text": "covid symptoms (500+)",
+          "url": ""
+        },
+        {
+          "source": "news",
+          "text": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
+          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21"
+        },
+        {
+          "source": "news",
+          "text": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
+          "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant"
+        }
+      ],
+      "id": "84f9131fc6",
+      "category_label": "검색 급상승",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=covid+symptoms&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=covid+symptoms",
+        "naver": "https://search.shopping.naver.com/search/all?query=covid+symptoms"
+      },
+      "trend": {
+        "status": "new",
+        "prev_rank": null,
+        "rank_change": 0,
+        "streak": 1
       }
     }
   ],
@@ -65,7 +108,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 12,
+      "days_left": 11,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "prepare_now",
@@ -83,101 +126,92 @@
   ],
   "other_trends": [
     {
-      "keyword": "rob sand iowa",
+      "keyword": "florida state seminoles football",
+      "traffic_label": "500+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=florida+state+seminoles+football&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=florida+state+seminoles+football",
+        "naver": "https://search.shopping.naver.com/search/all?query=florida+state+seminoles+football"
+      }
+    },
+    {
+      "keyword": "fred vasseur",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=rob+sand+iowa&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=rob+sand+iowa",
-        "naver": "https://search.shopping.naver.com/search/all?query=rob+sand+iowa"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=fred+vasseur&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=fred+vasseur",
+        "naver": "https://search.shopping.naver.com/search/all?query=fred+vasseur"
       }
     },
     {
-      "keyword": "crude oil prices today",
+      "keyword": "nbis",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=crude+oil+prices+today&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=crude+oil+prices+today",
-        "naver": "https://search.shopping.naver.com/search/all?query=crude+oil+prices+today"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nbis&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nbis",
+        "naver": "https://search.shopping.naver.com/search/all?query=nbis"
       }
     },
     {
-      "keyword": "braden smith",
-      "traffic_label": "100+",
+      "keyword": "lbj",
+      "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=braden+smith&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=braden+smith",
-        "naver": "https://search.shopping.naver.com/search/all?query=braden+smith"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=lbj&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=lbj",
+        "naver": "https://search.shopping.naver.com/search/all?query=lbj"
       }
     },
     {
-      "keyword": "sc lottery",
-      "traffic_label": "100+",
+      "keyword": "st louis weather",
+      "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=sc+lottery&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=sc+lottery",
-        "naver": "https://search.shopping.naver.com/search/all?query=sc+lottery"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=st+louis+weather&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=st+louis+weather",
+        "naver": "https://search.shopping.naver.com/search/all?query=st+louis+weather"
       }
     },
     {
-      "keyword": "pelle larsson",
-      "traffic_label": "100+",
+      "keyword": "new york weather",
+      "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pelle+larsson&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=pelle+larsson",
-        "naver": "https://search.shopping.naver.com/search/all?query=pelle+larsson"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=new+york+weather&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=new+york+weather",
+        "naver": "https://search.shopping.naver.com/search/all?query=new+york+weather"
       }
     },
     {
-      "keyword": "fc porto",
+      "keyword": "los angeles parking",
       "traffic_label": "100+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=fc+porto&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=fc+porto",
-        "naver": "https://search.shopping.naver.com/search/all?query=fc+porto"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=los+angeles+parking&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=los+angeles+parking",
+        "naver": "https://search.shopping.naver.com/search/all?query=los+angeles+parking"
       }
     },
     {
-      "keyword": "pluto",
+      "keyword": "seattle weather",
       "traffic_label": "100+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pluto&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=pluto",
-        "naver": "https://search.shopping.naver.com/search/all?query=pluto"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=seattle+weather&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=seattle+weather",
+        "naver": "https://search.shopping.naver.com/search/all?query=seattle+weather"
       }
     },
     {
-      "keyword": "naomi watts",
+      "keyword": "jason sudeikis",
       "traffic_label": "100+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=naomi+watts&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=naomi+watts",
-        "naver": "https://search.shopping.naver.com/search/all?query=naomi+watts"
-      }
-    },
-    {
-      "keyword": "eddie hearn",
-      "traffic_label": "100+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=eddie+hearn&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=eddie+hearn",
-        "naver": "https://search.shopping.naver.com/search/all?query=eddie+hearn"
-      }
-    },
-    {
-      "keyword": "ambulance",
-      "traffic_label": "100+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ambulance&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ambulance",
-        "naver": "https://search.shopping.naver.com/search/all?query=ambulance"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jason+sudeikis&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jason+sudeikis",
+        "naver": "https://search.shopping.naver.com/search/all?query=jason+sudeikis"
       }
     }
   ],
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "dropped": [],
   "history": {
-    "date": "2026-12-13",
-    "previous_date": "2026-12-12",
-    "new_count": 0
+    "date": "2026-12-14",
+    "previous_date": "2026-12-13",
+    "new_count": 1
   }
 }

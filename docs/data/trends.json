@@ -1,237 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-13T09:40:52+00:00",
+  "fetched_at": "2026-12-14T09:59:59+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "rob sand iowa",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sun, 13 Dec 2026 01:20:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtoSJBbYDpoDFvmlHkFziZCo93dYTjh8kVSpT0_zKMrMjILVt4HhQ2MsZUKQY",
+      "keyword": "covid symptoms",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Mon, 14 Dec 2026 01:30:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfKTVVekQiqELJzmxQmSMTjHEGVhTkGhZq6AWWrdrN2sCIKY-9sjQutOdbzIk",
       "news": [
         {
-          "title": "Louisiana U.S. Senate Midterm Election 2026: Live Results",
-          "url": "https://www.nbcnews.com/politics/2026-elections/louisiana-senate-results",
-          "source": "NBC News"
+          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
+          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
+          "source": "NewYork-Presbyterian"
         },
         {
-          "title": "Texas U.S. Senate Election 2026 Live Results: James Talarico Wins",
-          "url": "https://www.nbcnews.com/politics/2026-elections/texas-senate-results",
-          "source": "NBC News"
+          "title": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
+          "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
+          "source": "Your Local Epidemiologist"
         },
         {
-          "title": "Iowa Governor Election 2026 Live Results: Rob Sand Wins",
-          "url": "https://www.nbcnews.com/politics/2026-elections/iowa-governor-results",
-          "source": "NBC News"
+          "title": "Covid ‘super-evolvers’ are the main source of major variants – but we could stop them",
+          "url": "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/",
+          "source": "New Scientist"
         }
       ]
     },
     {
-      "keyword": "crude oil prices today",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sun, 13 Dec 2026 01:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_MmAe93i06WCTCW5kufbZHt7Ikr7bIrYP32jHvz4zVkMb_kY79fZ-KKleqFo",
+      "keyword": "florida state seminoles football",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Mon, 14 Dec 2026 01:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaeIVM7eKLzjSzCJrre2bEQon0EAMQ9ibIaGr3Jt-0eBQxFzR-kB6Yg3d5Q5c",
       "news": [
         {
-          "title": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
-          "source": "Bloomberg.com"
-        },
-        {
-          "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
-          "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
-          "source": "Reuters"
-        },
-        {
-          "title": "U.S. Oil Prices Are Below $80 a Barrel for the First Time Since August",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/u-s-oil-prices-are-below-80-a-barrel-for-the-first-time-since-august-2F4Nd7qrrISncJpev3BG",
-          "source": "WSJ"
-        }
-      ]
-    },
-    {
-      "keyword": "braden smith",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Sun, 13 Dec 2026 01:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRssN3Lg4niutHIC2niSWyXvDiUa6tshhYMA-QF8FQy6oITzvcKvMGLF1ge6ow",
-      "news": [
-        {
-          "title": "NBA Draft: Luke Ertel Filling Braden Smith's Former Role at Purdue",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/nba-draft-luke-ertel-filling-030418423.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Transfer Portal Tracker: Which Iowa State Cyclone players are leaving via the transfer portal",
-          "url": "https://247sports.com/college/iowa-state/article/iowa-state-football-transfer-portal-tracker--294167361/",
+          "title": "Florida State expected to hire Holmon Wiggins as wide receivers coach",
+          "url": "https://247sports.com/college/florida-state/article/florida-state-hiring-holmon-wiggins-as-wide-receivers-coach-294362872/",
           "source": "247Sports"
         },
         {
-          "title": "Cyclone football transfer portal tracker",
-          "url": "https://iowastatedaily.com/350372/sports/cyclone-football-transfer-portal-tracker/",
-          "source": "Iowa State Daily"
+          "title": "Seminoles Expected to Hire Holmon Wiggins as WR Coach",
+          "url": "https://sports.yahoo.com/college-football/articles/seminoles-expected-hire-holmon-wiggins-080722802.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Florida State targeting demoted Texas A&M OC Holmon Wiggins as wide receivers coach: Report",
+          "url": "https://www.on3.com/sites/aggie-yell/news/florida-state-targeting-former-texas-am-aggies-offensive-coordinator-holmon-wiggins-for-wide-receivers-coach-opening-report/",
+          "source": "On3"
         }
       ]
     },
     {
-      "keyword": "sc lottery",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Sun, 13 Dec 2026 01:10:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ8uuXagpbAM9PVtqI6Bsy9JLqqhvk_DO1qS3QIMikZZqPNRK-moCGDrOOXVw",
+      "keyword": "fred vasseur",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Mon, 14 Dec 2026 01:30:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw_eN_Qc102cZb1giHc6DnTgbBUZz6Yt_UzW7HkjCv6Oihc9pyvqRmPn6QXmY",
       "news": [
         {
-          "title": "South Carolina Lottery Pick 3, Pick 4 results for Dec. 10, 2026",
-          "url": "https://www.greenvilleonline.com/story/news/local/2026/12/10/south-carolina-lottery-results-thursday-december-10-2026/93186094007/",
-          "source": "Greenville Online"
+          "title": "Vasseur resigns as Ferrari team boss",
+          "url": "https://www.bbc.com/sport/formula1/articles/c6lywezvrrn8o",
+          "source": "BBC"
+        },
+        {
+          "title": "Fred Vasseur quits as Ferrari F1 boss after season of struggles for Hamilton, Leclerc",
+          "url": "https://www.espn.com/soccer/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+          "source": "ESPN"
+        },
+        {
+          "title": "Ferrari team principal Fred Vasseur resigns after four years in role",
+          "url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+          "source": "The Guardian"
         }
       ]
     },
     {
-      "keyword": "pelle larsson",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Sun, 13 Dec 2026 01:10:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQv1tU4T9WuYA5RRvkaBtYxuEnUUMv7muXm_HXlw3GpDZMuWtxuuWH0rm3nMbg",
+      "keyword": "nbis",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Mon, 14 Dec 2026 01:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQGt-ej45zHK1HceP5DeffAIzYsN84KzwwbmkIQaoiFn-VBreQbBlE_zZVocU",
       "news": [
         {
-          "title": "Larsson, Giannis & Anunoby's status ahead of Heat-Knicks: Injuries, Odds & Starters",
-          "url": "https://www.si.com/nba/heat/onsi/larsson-giannis-anunoby-s-status-ahead-of-heat-knicks-injuries-odds-starters-01m9pa40kn0q",
-          "source": "Sports Illustrated"
+          "title": "Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-draws-investigation-140533522.html",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Erik Spoelstra on Pelle Larsson's ankle, \"It's …",
-          "url": "https://www.newsbreak.com/usa-today-sports-media-group-561432/5066584547089-erik-spoelstra-on-pelle-larsson-s-ankle-it-s",
-          "source": "NewsBreak: Local News & Alerts"
+          "title": "Nebius: Expect More Delays And Downgrades In 2027 (NASDAQ:NBIS)",
+          "url": "https://seekingalpha.com/article/4976593-nebius-expect-more-delays-and-downgrades-in-2027",
+          "source": "Seeking Alpha"
         },
         {
-          "title": "Pelle Larsson's injury opens door for Andrew Wiggins to reclaim his starting spot",
-          "url": "https://allucanheat.com/pelle-larsson-s-injury-opens-door-for-andrew-wiggins-to-reclaim-his-starting-spot",
-          "source": "All U Can Heat"
+          "title": "Nebius Stock Flashes a Death Cross as Neocloud Risks Mount and Michael Burry’s Short Thesis Plays Out",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64104161/nebius-stock-flashes-a-death-cross-as-neocloud-risks-mount-and-michael-burrys-short-thesis-plays-out",
+          "source": "Benzinga"
         }
       ]
     },
     {
-      "keyword": "fc porto",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Sun, 13 Dec 2026 01:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKfHEbqly3YOqEYESl8ktrFqeZvg5gTrveOEtg2qcsafrZmBC_K_LRXeKH3tc",
+      "keyword": "lbj",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Mon, 14 Dec 2026 01:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKKZnaWIiUVNBI53Qfhvh-rAWLgqZ20M_6kZ4JP8179AC7haZdS5SjEzbkkFo",
       "news": [
         {
-          "title": "Farioli coloca água na fervura: «O meu cabelo está a ficar branco, não louro»",
-          "url": "https://www.abola.pt/noticias/farioli-coloca-agua-na-fervura-o-meu-cabelo-esta-a-ficar-branco-nao-louro-2026121213585987861",
-          "source": "A Bola"
+          "title": "Bygone Walla Walla: Lyndon B. Johnson dedicates Ice Harbor Dam",
+          "url": "https://www.union-bulletin.com/explore/local_history/bygone-walla-walla-lyndon-b-johnson-dedicates-ice-harbor-dam/collection_12ead56a-2b57-49c7-8632-be1ef33ac8d0.html",
+          "source": "Union-Bulletin"
         },
         {
-          "title": "Farioli confirma baixa no ataque para o FC Porto-Estrela",
-          "url": "https://maisfutebol.iol.pt/fc-porto/porto/farioli-confirma-baixa-no-ataque-para-o-fc-porto-estrela",
-          "source": "Maisfutebol"
+          "title": "LBJ embraces high-volume 3-point attack",
+          "url": "https://www.lmtonline.com/sports/article/lbj-embraces-high-volume-3-point-attack-22577881.php",
+          "source": "Laredo Morning Times"
         },
         {
-          "title": "FC Porto: Prpic e Santiago Gimenez de fora, Smalling de volta",
-          "url": "https://www.ojogo.pt/futebol/artigo/fc-porto-santiago-gimenez-e-prpic-de-fora-smalling-de-volta/18158363",
-          "source": "O Jogo"
+          "title": "LBJ Beats Cotulla 80-65 With 20 Three-Pointers",
+          "url": "https://www.limapagi.id/en/lbj-cotulla-three-point-victory",
+          "source": "Limapagi"
         }
       ]
     },
     {
-      "keyword": "pluto",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Sun, 13 Dec 2026 01:00:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE0A3a-wzI4y7sCLXrpsrgHRuCjBjMCqYkMpPZFo4zzZp4M6AdH3LAgyY9_XA",
+      "keyword": "st louis weather",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Mon, 14 Dec 2026 01:10:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9ewwb-VRRwygrWLk_4tlJiMZJN8F9u5lKmlIQGPfhknnWwaCvlqPFgJnqhzA",
       "news": [
         {
-          "title": "27 Years Later, Science-Fiction's Groundbreaking 4-Part Saga Is Free to Watch on Streaming",
-          "url": "https://www.polygon.com/the-matrix-movies-streaming-free-pluto-tv-december-2026/",
-          "source": "Polygon.com"
+          "title": "Snowfall forecast holds steady, Monday travel could be tricky",
+          "url": "https://fox2now.com/news/missouri/snowfall-forecast-holds-steady-monday-travel-could-be-tricky/",
+          "source": "FOX 2"
         },
         {
-          "title": "'Thrilling' sci-fi franchise fans call an 'absolute banger' now on Amazon Prime Video",
-          "url": "https://www.aol.co.uk/articles/thrilling-sci-fi-franchise-fans-084429000.html",
-          "source": "AOL.co.uk"
+          "title": "St. Louis begins pretreating roads, activates Code Blue ahead of Monday snow",
+          "url": "https://www.ksdk.com/article/weather/weather-impact/st-louis-begins-pretreating-roads-activates-code-blue-monday-snow/63-565b8a8d-aed0-4926-b0de-efcad4491bf9",
+          "source": "KSDK"
         },
         {
-          "title": "'Masterpiece' sci-fi film which 'defined a generation' streaming on Amazon Prime",
-          "url": "https://www.ok.co.uk/tv/masterpiece-sci-fi-film-defined-37961199",
-          "source": "OK! Magazine"
+          "title": "MODOT asks drivers to use caution while driving during Monday’s snowfall",
+          "url": "https://www.firstalert4.com/2026/12/14/modot-ask-drivers-use-caution-driving-during-mondays-snowfall/",
+          "source": "KMOV"
         }
       ]
     },
     {
-      "keyword": "naomi watts",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Sun, 13 Dec 2026 01:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqY7gEiTOO_weYs4DQmMQXPl_H_bVbaTVRV5LR5gwohKUR8F1c3Uiv9YOG_pk",
+      "keyword": "new york weather",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Mon, 14 Dec 2026 01:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxOF12K1LmEKNkdTWz4d2BMikUdfdKShgPxUSyb41gkOz8t9-fdfMgT7jnFi8",
       "news": [
         {
-          "title": "Naomi Watts Starred In A Short-Lived '90s Sci-Fi Series From The Writer Of The Dark Knight",
-          "url": "https://www.slashfilm.com/2336255/naomi-watts-90s-sci-fi-series-the-dark-knight-writer-sleepwalkers/",
-          "source": "SlashFilm"
+          "title": "Heavy rain, 40 mph wind gusts could slam NYC area Monday | Live updates",
+          "url": "https://abc7ny.com/live-updates/heavy-rain-strong-wind-gusts-could-slam-nyc-area-monday-updates/20158006/",
+          "source": "ABC7 New York"
         },
         {
-          "title": "NBC Canceled Naomi Watts Sci-Fi Series Sleepwalkers After Two Episodes",
-          "url": "https://cwibc.co.id/en/nbc-canceled-sleepwalkers-series",
-          "source": "cwibc.co.id"
+          "title": "Another Monday mess: Brace for up to 2 inches of rain, 55 mph gusts",
+          "url": "https://www.nbcnewyork.com/weather/another-monday-mess-brace-for-up-to-2-inches-of-rain-55-mph-gusts/6584441/",
+          "source": "NBC New York"
         },
         {
-          "title": "Naomi Watts Starred In A Short-Lived '90s Sci-Fi Series From The Writer Of The Dark Knight",
-          "url": "https://www.imdb.com/news/ni66152230/?ref_=int_nwr_3",
-          "source": "IMDb"
+          "title": "Heavy rain, localized flooding Monday",
+          "url": "https://www.nbcphiladelphia.com/news/local/heavy-rain-localized-flooding-monday/4512050/",
+          "source": "NBC10 Philadelphia"
         }
       ]
     },
     {
-      "keyword": "eddie hearn",
+      "keyword": "los angeles parking",
       "traffic": 100,
       "traffic_label": "100+",
-      "pub_date": "Sun, 13 Dec 2026 01:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqS7SwM67i7ruy_WDTV9HJdnZzQO6Gs_M6XWu60J66nix-UOCnBZ8NTMECczY",
+      "pub_date": "Mon, 14 Dec 2026 01:30:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdPIg4aifx4GNX9ET1Xn2YBqNa6sIRYjTPmSxvY_vzl9fFqqHNBDFM1pSxhAs",
       "news": [
         {
-          "title": "Eddie Hearn rips Dana White’s early Fury vs. Joshua exit: ‘The arrogance is unbelievable’",
-          "url": "https://www.mmafighting.com/boxing/525920/eddie-hearn-rips-dana-whites-early-fury-vs-joshua-exit-the-arrogance-is-unbelievable",
-          "source": "MMA Fighting"
+          "title": "LA group wants to kill free street parking and jack up meter fees",
+          "url": "https://www.yahoo.com/news/politics/articles/la-group-wants-kill-free-150000607.html",
+          "source": "Yahoo"
         },
         {
-          "title": "Dana White, Eddie Hearn clash over Fury-Joshua: Is the fight being promoted badly? - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7847087/2026/12/08/fury-joshua-dana-white-eddie-hearn/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "‘He has to give serious consideration whether he wants to stay in boxing’: Bob Arum says Dana White between rock and hard place",
-          "url": "https://www.badlefthook.com/boxing-news/120929/bob-arum-says-dana-white-between-rock-and-hard-place-boxing-news-2026",
-          "source": "Bad Left Hook"
-        }
-      ]
-    },
-    {
-      "keyword": "ambulance",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Sun, 13 Dec 2026 00:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj6h5_KXlwkzD8kw64aWhOIA7s-axw4lGWB2zawsaucWl8Mcux53UntlUp0tw",
-      "news": [
-        {
-          "title": "Why you may need to try 30 times to reach 911 in Chicago this week",
-          "url": "https://www.nbcchicago.com/news/local/why-you-may-need-to-try-30-times-to-reach-911-in-chicago/4028095/",
-          "source": "NBC 5 Chicago"
-        },
-        {
-          "title": "Dispatcher speaks out, alleges major flaws with Chicago's new 911 system: ABC7 exclusive",
-          "url": "https://abc7chicago.com/post/dispatcher-speaks-alleges-major-flaws-chicagos-new-911-system-abc7-exclusive/20138748/",
-          "source": "ABC7 Chicago"
-        },
-        {
-          "title": "Chicago heart attack victim dies after waiting an hour for ambulance same day new 911 system went live",
-          "url": "https://nypost.com/2026/12/11/us-news/chicago-heart-attack-victim-dies-after-waiting-an-hour-for-ambulance/",
+          "title": "LA group wants to kill free street parking and jack up meter fees",
+          "url": "https://nypost.com/2026/12/11/us-news/los-angeles-proposes-ban-on-disposable-dine-in-tableware-2/",
           "source": "New York Post"
+        },
+        {
+          "title": "Campbell Hall seeks dismissal of late teen's parents negligence suit",
+          "url": "https://www.nbclosangeles.com/news/local/campbell-hall-seeks-dismissal-of-late-teens-parents-negligence-suit/3982429/",
+          "source": "NBC Los Angeles"
+        }
+      ]
+    },
+    {
+      "keyword": "seattle weather",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Mon, 14 Dec 2026 01:30:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3zUobX-oFmi685VKNcbzKAJEzHjR38j-kKXNCAzec4JDWXTvUprgRkzOkku4",
+      "news": [
+        {
+          "title": "Atmospheric river drenching the PNW this week with heavy rain",
+          "url": "https://www.seattletimes.com/seattle-news/weather/seattle-weather-atmospheric-river-churns-through-pacific-northwest/",
+          "source": "The Seattle Times"
+        },
+        {
+          "title": "4 big storms lined up to soak Northwest while California stays dry ... for now",
+          "url": "https://www.accuweather.com/en/weather-forecasts/4-big-storms-lined-up-to-soak-northwest-while-california-stays-dry-for-now/1972876",
+          "source": "AccuWeather"
+        },
+        {
+          "title": "Heavy snow blankets Cascades over weekend",
+          "url": "https://www.king5.com/article/weather/severe-weather/winter-storm-warning-cascades-heavy-snow-falls/281-f10db511-fc8a-49e0-9714-b8f5b2446c99",
+          "source": "king5.com"
+        }
+      ]
+    },
+    {
+      "keyword": "jason sudeikis",
+      "traffic": 100,
+      "traffic_label": "100+",
+      "pub_date": "Mon, 14 Dec 2026 01:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYJOVRXUa76NnMzK7ng8FavTBapvAR91CKMAcAdUaPhBgyNkEKvBaxIXHO5Lo",
+      "news": [
+        {
+          "title": "The Star of Apple TV’s Biggest Series Officially Teases Season 5 Return",
+          "url": "https://collider.com/hannah-waddingham-ted-lasso-season-5-roy-keeley-return-tease/",
+          "source": "Collider"
+        },
+        {
+          "title": "'Ted Lasso' Season 4 Star Hannah Waddingham Reacts To Golden Globe Nom",
+          "url": "https://deadline.com/2026/12/hannah-waddingham-golden-globe-nomination-ted-lasso-lead-1237243653/",
+          "source": "Deadline"
+        },
+        {
+          "title": "Jason Sudeikis: Hannah Waddingham gets first lead actress Golden Globes nod",
+          "url": "https://twaslnews1.twaslnews.com/9446503/",
+          "source": "شبكة تواصل الإخبارية"
         }
       ]
     }

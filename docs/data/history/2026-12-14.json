@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-14",
+ "candidates": [
+  {
+   "id": "90f88a9324",
+   "title": "Christmas",
+   "query": "christmas gift",
+   "score": 65,
+   "rank": 1
+  },
+  {
+   "id": "84f9131fc6",
+   "title": "covid symptoms",
+   "query": "covid symptoms",
+   "score": 37,
+   "rank": 2
+  }
+ ]
+}
