@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-16",
+ "candidates": [
+  {
+   "id": "90f88a9324",
+   "title": "Christmas",
+   "query": "christmas gift",
+   "score": 65,
+   "rank": 1
+  },
+  {
+   "id": "bd6a53bb1c",
+   "title": "world chess",
+   "query": "world chess",
+   "score": 42,
+   "rank": 2
+  },
+  {
+   "id": "ce4510e87d",
+   "title": "colin farrell",
+   "query": "colin farrell",
+   "score": 37,
+   "rank": 3
+  }
+ ]
+}
