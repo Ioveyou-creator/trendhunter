@@ -1,33 +1,71 @@
 {
-  "generated_at": "2026-12-15T16:13:29+00:00",
+  "generated_at": "2026-12-16T10:02:44+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-15T16:02:36+00:00"
+      "fetched_at": "2026-12-16T09:51:51+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 429, r/NintendoSwitch: HTTP 404",
-      "fetched_at": "2026-12-15T16:13:29+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
+      "fetched_at": "2026-12-16T10:02:44+00:00"
     },
     "events": {
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
-      "fetched_at": "2026-12-15T16:13:29+00:00"
+      "fetched_at": "2026-12-16T10:02:44+00:00"
     }
   },
   "candidates": [
     {
+      "title": "Valentine's Day",
+      "query": "valentines gift",
+      "category": "season",
+      "score": 40,
+      "reasons": [
+        "이벤트 D-60 (2027-02-14), 준비 예정"
+      ],
+      "sources": [
+        "events"
+      ],
+      "evidence": [
+        {
+          "source": "events",
+          "text": "Valentine's Day",
+          "url": ""
+        }
+      ],
+      "event": {
+        "date": "2027-02-14",
+        "days_left": 60,
+        "prep_by": "2027-01-24",
+        "status": "upcoming"
+      },
+      "id": "1555f360f0",
+      "category_label": "시즌",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=valentines+gift&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=valentines+gift",
+        "naver": "https://search.shopping.naver.com/search/all?query=valentines+gift"
+      },
+      "trend": {
+        "status": "new",
+        "prev_rank": null,
+        "rank_change": 0,
+        "streak": 1
+      }
+    },
+    {
       "title": "Christmas",
       "query": "christmas gift",
       "category": "season",
-      "score": 65,
+      "score": 20,
       "reasons": [
-        "이벤트 D-10 (2026-12-25), 지금 준비할 때"
+        "이벤트 D-9 (2026-12-25), 배송 시간 부족"
       ],
       "sources": [
         "events"
@@ -41,9 +79,9 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 10,
+        "days_left": 9,
         "prep_by": "2026-11-25",
-        "status": "prepare_now"
+        "status": "too_late"
       },
       "id": "90f88a9324",
       "category_label": "시즌",
@@ -55,93 +93,7 @@
       "trend": {
         "status": "same",
         "prev_rank": 1,
-        "rank_change": 0,
-        "streak": 1
-      }
-    },
-    {
-      "title": "world chess",
-      "query": "world chess",
-      "category": "trend",
-      "score": 42,
-      "reasons": [
-        "미국 검색 급상승 2000+",
-        "상품 신호: 출시"
-      ],
-      "sources": [
-        "google_trends"
-      ],
-      "evidence": [
-        {
-          "source": "google_trends",
-          "text": "world chess (2000+)",
-          "url": ""
-        },
-        {
-          "source": "news",
-          "text": "Javokhir Sindarov Is the 21-Year-Old Who Rewrote the Book on Becoming World Chess Champion",
-          "url": "https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e"
-        },
-        {
-          "source": "news",
-          "text": "Javokhir Sindarov is the world chess champion. Now bring on Magnus Carlsen | Bryan Armen Graham",
-          "url": "https://www.theguardian.com/sport/2026/dec/12/javokhir-sindarov-magnus-carlsen-chess-match"
-        }
-      ],
-      "id": "bd6a53bb1c",
-      "category_label": "검색 급상승",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=world+chess&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=world+chess",
-        "naver": "https://search.shopping.naver.com/search/all?query=world+chess"
-      },
-      "trend": {
-        "status": "new",
-        "prev_rank": null,
-        "rank_change": 0,
-        "streak": 1
-      }
-    },
-    {
-      "title": "colin farrell",
-      "query": "colin farrell",
-      "category": "trend",
-      "score": 37,
-      "reasons": [
-        "미국 검색 급상승 500+",
-        "상품 신호: 한정판"
-      ],
-      "sources": [
-        "google_trends"
-      ],
-      "evidence": [
-        {
-          "source": "google_trends",
-          "text": "colin farrell (500+)",
-          "url": ""
-        },
-        {
-          "source": "news",
-          "text": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
-          "url": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/"
-        },
-        {
-          "source": "news",
-          "text": "Colin Farrell To Headline ‘We Begin At The End’ Drama Series At Prime Video",
-          "url": "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/"
-        }
-      ],
-      "id": "ce4510e87d",
-      "category_label": "검색 급상승",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=colin+farrell&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=colin+farrell",
-        "naver": "https://search.shopping.naver.com/search/all?query=colin+farrell"
-      },
-      "trend": {
-        "status": "new",
-        "prev_rank": null,
-        "rank_change": 0,
+        "rank_change": -1,
         "streak": 1
       }
     }
@@ -151,10 +103,10 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 10,
+      "days_left": 9,
       "prep_by": "2026-11-25",
       "lead_days": 30,
-      "status": "prepare_now",
+      "status": "too_late",
       "keywords": [
         "christmas gift",
         "stocking stuffer"
@@ -165,79 +117,115 @@
       "note": "미국 USPS 국제우편 연말 마감이 빨라서 여유 있게 준비",
       "source": "",
       "kind": "yearly"
+    },
+    {
+      "name": "Valentine's Day",
+      "category": "season",
+      "date": "2027-02-14",
+      "days_left": 60,
+      "prep_by": "2027-01-24",
+      "lead_days": 21,
+      "status": "upcoming",
+      "keywords": [
+        "valentines gift"
+      ],
+      "match": [
+        "valentine"
+      ],
+      "note": "",
+      "source": "",
+      "kind": "yearly"
     }
   ],
   "other_trends": [
     {
-      "keyword": "south carolina gamecocks football",
-      "traffic_label": "5000+",
+      "keyword": "ind vs sl",
+      "traffic_label": "10000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=south+carolina+gamecocks+football&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=south+carolina+gamecocks+football",
-        "naver": "https://search.shopping.naver.com/search/all?query=south+carolina+gamecocks+football"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ind+vs+sl&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ind+vs+sl",
+        "naver": "https://search.shopping.naver.com/search/all?query=ind+vs+sl"
       }
     },
     {
-      "keyword": "us housing market mortgage rates",
-      "traffic_label": "5000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=us+housing+market+mortgage+rates&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=us+housing+market+mortgage+rates",
-        "naver": "https://search.shopping.naver.com/search/all?query=us+housing+market+mortgage+rates"
-      }
-    },
-    {
-      "keyword": "avión",
+      "keyword": "cbs",
       "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=avi%C3%B3n&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=avi%C3%B3n",
-        "naver": "https://search.shopping.naver.com/search/all?query=avi%C3%B3n"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=cbs&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=cbs",
+        "naver": "https://search.shopping.naver.com/search/all?query=cbs"
       }
     },
     {
-      "keyword": "al-hazem vs al qadsiah",
-      "traffic_label": "2000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=al-hazem+vs+al+qadsiah&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=al-hazem+vs+al+qadsiah",
-        "naver": "https://search.shopping.naver.com/search/all?query=al-hazem+vs+al+qadsiah"
-      }
-    },
-    {
-      "keyword": "superdrag",
+      "keyword": "week 15 defense rankings",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=superdrag&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=superdrag",
-        "naver": "https://search.shopping.naver.com/search/all?query=superdrag"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=week+15+defense+rankings&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=week+15+defense+rankings",
+        "naver": "https://search.shopping.naver.com/search/all?query=week+15+defense+rankings"
       }
     },
     {
-      "keyword": "las vegas raiders football",
+      "keyword": "school closings and delays",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=las+vegas+raiders+football&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=las+vegas+raiders+football",
-        "naver": "https://search.shopping.naver.com/search/all?query=las+vegas+raiders+football"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=school+closings+and+delays&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=school+closings+and+delays",
+        "naver": "https://search.shopping.naver.com/search/all?query=school+closings+and+delays"
       }
     },
     {
-      "keyword": "heidi klum avengers doomsday premiere",
-      "traffic_label": "200+",
+      "keyword": "uday saharan",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=heidi+klum+avengers+doomsday+premiere&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=heidi+klum+avengers+doomsday+premiere",
-        "naver": "https://search.shopping.naver.com/search/all?query=heidi+klum+avengers+doomsday+premiere"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=uday+saharan&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=uday+saharan",
+        "naver": "https://search.shopping.naver.com/search/all?query=uday+saharan"
       }
     },
     {
-      "keyword": "canada",
+      "keyword": "india vs south africa",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=canada&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=canada",
-        "naver": "https://search.shopping.naver.com/search/all?query=canada"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=india+vs+south+africa&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=india+vs+south+africa",
+        "naver": "https://search.shopping.naver.com/search/all?query=india+vs+south+africa"
+      }
+    },
+    {
+      "keyword": "haiti",
+      "traffic_label": "200+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=haiti&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=haiti",
+        "naver": "https://search.shopping.naver.com/search/all?query=haiti"
+      }
+    },
+    {
+      "keyword": "elsa pataky",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=elsa+pataky&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=elsa+pataky",
+        "naver": "https://search.shopping.naver.com/search/all?query=elsa+pataky"
+      }
+    },
+    {
+      "keyword": "nyt spelling bee",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nyt+spelling+bee&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nyt+spelling+bee",
+        "naver": "https://search.shopping.naver.com/search/all?query=nyt+spelling+bee"
+      }
+    },
+    {
+      "keyword": "jeep",
+      "traffic_label": "100+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jeep&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jeep",
+        "naver": "https://search.shopping.naver.com/search/all?query=jeep"
       }
     }
   ],
@@ -254,6 +242,6 @@
   "history": {
     "date": "2026-12-16",
     "previous_date": "2026-12-14",
-    "new_count": 2
+    "new_count": 1
   }
 }

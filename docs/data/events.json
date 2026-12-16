@@ -1,18 +1,18 @@
 {
   "source": "events",
-  "fetched_at": "2026-12-15T16:13:29+00:00",
+  "fetched_at": "2026-12-16T10:02:44+00:00",
   "ok": true,
   "error": null,
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 10,
+      "days_left": 9,
       "prep_by": "2026-11-25",
       "lead_days": 30,
-      "status": "prepare_now",
+      "status": "too_late",
       "keywords": [
         "christmas gift",
         "stocking stuffer"
@@ -23,7 +23,25 @@
       "note": "미국 USPS 국제우편 연말 마감이 빨라서 여유 있게 준비",
       "source": "",
       "kind": "yearly"
+    },
+    {
+      "name": "Valentine's Day",
+      "category": "season",
+      "date": "2027-02-14",
+      "days_left": 60,
+      "prep_by": "2027-01-24",
+      "lead_days": 21,
+      "status": "upcoming",
+      "keywords": [
+        "valentines gift"
+      ],
+      "match": [
+        "valentine"
+      ],
+      "note": "",
+      "source": "",
+      "kind": "yearly"
     }
   ],
-  "today": "2026-12-15"
+  "today": "2026-12-16"
 }
