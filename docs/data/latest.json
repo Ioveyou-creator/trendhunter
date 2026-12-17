@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-16T10:02:44+00:00",
+  "generated_at": "2026-12-17T02:40:01+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-16T09:51:51+00:00"
+      "fetched_at": "2026-12-17T02:29:37+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
-      "fetched_at": "2026-12-16T10:02:44+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 404",
+      "fetched_at": "2026-12-17T02:40:01+00:00"
     },
     "events": {
       "ok": true,
       "count": 2,
       "error": null,
-      "fetched_at": "2026-12-16T10:02:44+00:00"
+      "fetched_at": "2026-12-17T02:40:01+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 40,
       "reasons": [
-        "이벤트 D-60 (2027-02-14), 준비 예정"
+        "이벤트 D-59 (2027-02-14), 준비 예정"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2027-02-14",
-        "days_left": 60,
+        "days_left": 59,
         "prep_by": "2027-01-24",
         "status": "upcoming"
       },
@@ -53,10 +53,10 @@
         "naver": "https://search.shopping.naver.com/search/all?query=valentines+gift"
       },
       "trend": {
-        "status": "new",
-        "prev_rank": null,
+        "status": "same",
+        "prev_rank": 1,
         "rank_change": 0,
-        "streak": 1
+        "streak": 2
       }
     },
     {
@@ -65,7 +65,7 @@
       "category": "season",
       "score": 20,
       "reasons": [
-        "이벤트 D-9 (2026-12-25), 배송 시간 부족"
+        "이벤트 D-8 (2026-12-25), 배송 시간 부족"
       ],
       "sources": [
         "events"
@@ -79,7 +79,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 9,
+        "days_left": 8,
         "prep_by": "2026-11-25",
         "status": "too_late"
       },
@@ -92,9 +92,9 @@
       },
       "trend": {
         "status": "same",
-        "prev_rank": 1,
-        "rank_change": -1,
-        "streak": 1
+        "prev_rank": 2,
+        "rank_change": 0,
+        "streak": 2
       }
     }
   ],
@@ -103,7 +103,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 9,
+      "days_left": 8,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "too_late",
@@ -122,7 +122,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 60,
+      "days_left": 59,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -139,109 +139,101 @@
   ],
   "other_trends": [
     {
-      "keyword": "ind vs sl",
+      "keyword": "donovan mitchell",
       "traffic_label": "10000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ind+vs+sl&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ind+vs+sl",
-        "naver": "https://search.shopping.naver.com/search/all?query=ind+vs+sl"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=donovan+mitchell&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=donovan+mitchell",
+        "naver": "https://search.shopping.naver.com/search/all?query=donovan+mitchell"
       }
     },
     {
-      "keyword": "cbs",
-      "traffic_label": "2000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=cbs&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=cbs",
-        "naver": "https://search.shopping.naver.com/search/all?query=cbs"
-      }
-    },
-    {
-      "keyword": "week 15 defense rankings",
+      "keyword": "sharks vs golden knights",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=week+15+defense+rankings&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=week+15+defense+rankings",
-        "naver": "https://search.shopping.naver.com/search/all?query=week+15+defense+rankings"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=sharks+vs+golden+knights&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=sharks+vs+golden+knights",
+        "naver": "https://search.shopping.naver.com/search/all?query=sharks+vs+golden+knights"
       }
     },
     {
-      "keyword": "school closings and delays",
+      "keyword": "liu vs louisville",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=school+closings+and+delays&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=school+closings+and+delays",
-        "naver": "https://search.shopping.naver.com/search/all?query=school+closings+and+delays"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=liu+vs+louisville&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=liu+vs+louisville",
+        "naver": "https://search.shopping.naver.com/search/all?query=liu+vs+louisville"
       }
     },
     {
-      "keyword": "uday saharan",
+      "keyword": "agresión",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=uday+saharan&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=uday+saharan",
-        "naver": "https://search.shopping.naver.com/search/all?query=uday+saharan"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=agresi%C3%B3n&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=agresi%C3%B3n",
+        "naver": "https://search.shopping.naver.com/search/all?query=agresi%C3%B3n"
       }
     },
     {
-      "keyword": "india vs south africa",
+      "keyword": "only murders in london",
+      "traffic_label": "500+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=only+murders+in+london&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=only+murders+in+london",
+        "naver": "https://search.shopping.naver.com/search/all?query=only+murders+in+london"
+      }
+    },
+    {
+      "keyword": "new netflix shows high ratings",
+      "traffic_label": "500+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=new+netflix+shows+high+ratings&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=new+netflix+shows+high+ratings",
+        "naver": "https://search.shopping.naver.com/search/all?query=new+netflix+shows+high+ratings"
+      }
+    },
+    {
+      "keyword": "tomi lahren",
+      "traffic_label": "500+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tomi+lahren&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tomi+lahren",
+        "naver": "https://search.shopping.naver.com/search/all?query=tomi+lahren"
+      }
+    },
+    {
+      "keyword": "tx southern vs minnesota",
+      "traffic_label": "500+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tx+southern+vs+minnesota&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tx+southern+vs+minnesota",
+        "naver": "https://search.shopping.naver.com/search/all?query=tx+southern+vs+minnesota"
+      }
+    },
+    {
+      "keyword": "kelly oubre jr.",
+      "traffic_label": "500+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=kelly+oubre+jr.&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=kelly+oubre+jr.",
+        "naver": "https://search.shopping.naver.com/search/all?query=kelly+oubre+jr."
+      }
+    },
+    {
+      "keyword": "memphis vs texas",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=india+vs+south+africa&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=india+vs+south+africa",
-        "naver": "https://search.shopping.naver.com/search/all?query=india+vs+south+africa"
-      }
-    },
-    {
-      "keyword": "haiti",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=haiti&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=haiti",
-        "naver": "https://search.shopping.naver.com/search/all?query=haiti"
-      }
-    },
-    {
-      "keyword": "elsa pataky",
-      "traffic_label": "100+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=elsa+pataky&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=elsa+pataky",
-        "naver": "https://search.shopping.naver.com/search/all?query=elsa+pataky"
-      }
-    },
-    {
-      "keyword": "nyt spelling bee",
-      "traffic_label": "100+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nyt+spelling+bee&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nyt+spelling+bee",
-        "naver": "https://search.shopping.naver.com/search/all?query=nyt+spelling+bee"
-      }
-    },
-    {
-      "keyword": "jeep",
-      "traffic_label": "100+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jeep&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jeep",
-        "naver": "https://search.shopping.naver.com/search/all?query=jeep"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=memphis+vs+texas&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=memphis+vs+texas",
+        "naver": "https://search.shopping.naver.com/search/all?query=memphis+vs+texas"
       }
     }
   ],
-  "date": "2026-12-16",
-  "dropped": [
-    {
-      "id": "84f9131fc6",
-      "title": "covid symptoms",
-      "query": "covid symptoms",
-      "score": 37,
-      "rank": 2
-    }
-  ],
+  "date": "2026-12-17",
+  "dropped": [],
   "history": {
-    "date": "2026-12-16",
-    "previous_date": "2026-12-14",
-    "new_count": 1
+    "date": "2026-12-17",
+    "previous_date": "2026-12-16",
+    "new_count": 0
   }
 }

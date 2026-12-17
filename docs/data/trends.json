@@ -1,247 +1,231 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-16T09:51:51+00:00",
+  "fetched_at": "2026-12-17T02:29:37+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "ind vs sl",
+      "keyword": "donovan mitchell",
       "traffic": 10000,
       "traffic_label": "10000+",
-      "pub_date": "Wed, 16 Dec 2026 00:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRehjm8it5DC0_b9IGXj7wdVdbIn4uXDTu8T8noZzzqj-5nBXUdbfvkj7Ia6KA",
+      "pub_date": "Wed, 16 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcd1Jk9661Kqq55W5eyNNjjzwpkrN17XzVHv6ZUPDckKtasZGendkBCLQZtNU",
       "news": [
         {
-          "title": "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win",
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
-          "url": "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-decides-083022532.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "India seek quick fix for fragile middle order in second ODI against Sri Lanka",
-          "url": "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm",
-          "source": "Rediff.com"
-        }
-      ]
-    },
-    {
-      "keyword": "cbs",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Wed, 16 Dec 2026 00:10:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIRuL2yMRqgU2tg1u9AZRz6hCPToEy-gJrF_fjQJ1rJYQhEwEFt7DCF82ldOo",
-      "news": [
-        {
-          "title": "Longtime WCCO anchors Amelia Santaniello and Frank Vascellaro retiring",
-          "url": "https://www.mprnews.org/story/2026/12/15/longtime-wcco-anchors-amelia-santaniello-frank-vascellaro-announce-leaving-station",
-          "source": "MPR News"
-        },
-        {
-          "title": "Heather Brown announces her departure from WCCO",
-          "url": "https://www.cbsnews.com/minnesota/video/heather-brown-announces-her-departure-from-wcco/",
-          "source": "CBS News"
-        },
-        {
-          "title": "Husband and Wife Co-Anchors Announce They’ll Retire Together After Over 20 Years on the Air",
-          "url": "https://people.com/husband-and-wife-co-anchors-announce-theyll-retire-together-after-over-20-years-on-the-air-12382858",
-          "source": "People.com"
-        }
-      ]
-    },
-    {
-      "keyword": "week 15 defense rankings",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Wed, 16 Dec 2026 00:30:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9q-JQy62HAh3AadTjcKah-P4iKsmulEJoJ7s4BSmwV1G7qPGTnFi2Uk43uKc",
-      "news": [
-        {
-          "title": "2026 NFL fantasy football waiver wire, Week 15: QB Cam Ward, WR Ted Hurst III among top 15 targets",
-          "url": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
-          "source": "NFL.com"
-        },
-        {
-          "title": "Fantasy football flex and superflex rankings for Week 15",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+          "title": "Victor Wembanyama scores 15 of Spurs' last 16 points to close out Cavs",
+          "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
           "source": "ESPN"
         },
         {
-          "title": "Fantasy football waiver wire Week 15: Next-man-up pickups for the fantasy playoffs - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7863649/2026/12/15/fantasy-football-waiver-wire-week-15-injury-replacements/",
+          "title": "Victor Wembanyama goes off late for Spurs to deliver another tough loss to Cavaliers",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-goes-off-late-for-spurs-to-deliver-another-tough-loss-to-cavaliers-034931156.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Player of the Night - Victor Wembanyama - December 15",
+          "url": "https://www.nba.com/watch/video/player-of-the-night-victor-wembanyama-december-15",
+          "source": "NBA.com"
+        }
+      ]
+    },
+    {
+      "keyword": "sharks vs golden knights",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Wed, 16 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "news": [
+        {
+          "title": "Sharks at Golden Knights projected lineups",
+          "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-preview-december-16-2026",
+          "source": "NHL.com"
+        },
+        {
+          "title": "San Jose Sharks vs Vegas Golden Knights Prediction, Picks & Odds | 16 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/san-jose-sharks-vs-vegas-golden-knights-prediction-odds-2026-12-16/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "How to watch Sharks vs. Golden Knights: TV channel and streaming options for December 16",
+          "url": "https://www.nytimes.com/athletic/7868632/2026/12/16/sharks-vs-golden-knights-stream-how-to-watch-dec-16/",
           "source": "The New York Times"
         }
       ]
     },
     {
-      "keyword": "school closings and delays",
+      "keyword": "liu vs louisville",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Wed, 16 Dec 2026 01:30:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8-evXVxI49oOnF40skXkY84uSv3Eyo017bvp0u9fwVAJv1ZNXCgN0QJjwM0E",
+      "pub_date": "Wed, 16 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGAQS3Ab89Wv-NKXj11XRnfYgxD53GC7z1mBeIAtCjtCbbdZf6R9z7iscJaeY",
       "news": [
         {
-          "title": "ITD closes multiple highways due to high winds and drifting snow",
-          "url": "https://www.eastidahonews.com/2026/12/itd-closes-multiple-highways-due-to-high-winds-and-drifting-snow/",
-          "source": "East Idaho News"
+          "title": "Where to Watch Louisville hosts Long Island: TV, game notes",
+          "url": "https://247sports.com/college/louisville/article/where-to-watch-louisville-hosts-long-island-tv-game-notes-294458290/",
+          "source": "247Sports"
         },
         {
-          "title": "Multiple Schools Close Tuesday Due to Icy Roads",
-          "url": "https://localnews8.com/alerts/2026/12/15/madison-school-district-closes-all-schools-tuesday-due-to-icy-roads/",
-          "source": "Local News 8"
+          "title": "Louisville basketball takes on Long Island in game at KFC Yum Center",
+          "url": "https://www.courier-journal.com/picture-gallery/sports/college/louisville/2026/12/16/louisville-long-island-college-basketball-photos-ncaa-game/93264948007/",
+          "source": "The Courier-Journal"
         },
         {
-          "title": "These schools are closed or delayed Tuesday due to severe weather conditions",
-          "url": "https://www.eastidahonews.com/2026/12/these-schools-are-closed-tuesday-due-to-severe-weather-conditions/",
-          "source": "East Idaho News"
+          "title": "Louisville vs. Long Island preview",
+          "url": "https://www.cardchronicle.com/basketball/106918/louisville-vs-long-island-preview",
+          "source": "Card Chronicle"
         }
       ]
     },
     {
-      "keyword": "uday saharan",
+      "keyword": "agresión",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Tue, 15 Dec 2026 23:50:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcxQRP4827E28L0sypHZnXYZNdqbvSyFky6QZgM_LT3JfpSFD8K3uDBI3GmNw",
+      "pub_date": "Wed, 16 Dec 2026 18:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoM08tru815IC0rHLKC7rxPB-Jb07eqHC_eJozJQdnRLJ1-6izvoO7Apk_uNs",
       "news": [
         {
-          "title": "Who are Uday Saharan and Vikalp Tiwari?",
-          "url": "https://www.cricbuzz.com/cricket-news/141307/who-are-uday-saharan-and-vikalp-tiwari",
-          "source": "Cricbuzz"
+          "title": "Repartidor venezolano baleado por un agente de ICE en Texas se declara culpable de agresión y no recibe más tiempo en prisión",
+          "url": "https://cnnespanol.cnn.com/2026/12/16/eeuu/repartidor-venezolano-disparo-ice-declara-culpable-agresion-ap",
+          "source": "CNN en Español"
         },
         {
-          "title": "IPL Auction 2027: This Uncapped Player's Rs 30 Lakh Base Price Soars To Rs 6.40 Crore, Who Is Uday Saharan?",
-          "url": "https://www.ndtvprofit.com/sports/ipl-auction-2027-this-uncapped-players-rs-30-lakh-base-price-soars-to-rs-6-40-crore-who-is-uday-saharan-12472022",
-          "source": "NDTV Profit"
+          "title": "Un juez sentencia a Wilber Garcés a tiempo cumplido en prisión. Ahora pasará a la custodia de ICE, dice su abogada",
+          "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/el-repartidor-venezolano-que-recibio-un-balazo-de-ice-en-austin-se-dec-rcna615009",
+          "source": "Telemundo"
         },
         {
-          "title": "Uday Saharan, Punjab’s young captain on whom LSG splurged Rs 6.40 crore at 2027 IPL Auction",
-          "url": "https://indianexpress.com/article/sports/cricket/uday-saharan-lsg-lucknow-super-giants-ipl-2027-rs-6-40-crore-auction-11007415/",
-          "source": "The Indian Express"
+          "title": "El inmigrante venezolano herido de bala por el ICE en Austin es sentenciado por agresión a un agente",
+          "url": "https://elpais.com/us/migracion/2026-12-16/el-inmigrante-venezolano-herido-de-bala-por-el-ice-en-austin-se-declara-culpable-de-agresion-a-un-agente.html",
+          "source": "EL PAÍS"
         }
       ]
     },
     {
-      "keyword": "india vs south africa",
+      "keyword": "only murders in london",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Wed, 16 Dec 2026 18:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRisk4GrUFDoXLLLi2-DAfZeVsw1GaZOuwE2O-jPrQo0J4hj1uZ-ad6BS64Bzk",
+      "news": [
+        {
+          "title": "A Guide to All of the Guest Stars on ‘Only Murders in London’",
+          "url": "https://www.townandcountrymag.com/leisure/arts-and-culture/a74476784/only-murders-in-the-building-london-season-6-guest-stars-cast-guide/",
+          "source": "Town & Country Magazine"
+        },
+        {
+          "title": "Only Murders in the Building Recap: Planted Evidence",
+          "url": "https://www.vulture.com/article/only-murders-in-the-building-recap-season-6-episode-3-hulu.html",
+          "source": "Vulture"
+        },
+        {
+          "title": "Hothouse flowers: Only Murders In The Building guest-star power rankings, week 2",
+          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/hothouse-flowers-only-murders-building-110047587.html",
+          "source": "Yahoo"
+        }
+      ]
+    },
+    {
+      "keyword": "new netflix shows high ratings",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Wed, 16 Dec 2026 18:00:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcNdEQ65g0d6zXZaIWn0wPA6R1x34qwa_Jl7I77cYSRb29rUkZ3VZD_1TFyjM",
+      "news": [
+        {
+          "title": "How Quinn Shephard Brought Her Teenage Dreams Live With ‘The Body’",
+          "url": "https://wwd.com/eye/people/netflix-the-body-quinn-shephard-1239485584/",
+          "source": "WWD"
+        },
+        {
+          "title": "Out With the Old & In With the New: Representation & The Body",
+          "url": "https://www.hercampus.com/school/mcmaster/out-with-the-old-in-with-the-new-representation-the-body/",
+          "source": "Her Campus"
+        },
+        {
+          "title": "Netflix’s Catholic Schoolgirl Horror Is a Rehearsal for Revolution",
+          "url": "https://sojo.net/articles/culture/netflixs-catholic-schoolgirl-horror-rehearsal-revolution",
+          "source": "Sojourners"
+        }
+      ]
+    },
+    {
+      "keyword": "tomi lahren",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Wed, 16 Dec 2026 17:50:00 -0800",
+      "picture": "",
+      "news": []
+    },
+    {
+      "keyword": "tx southern vs minnesota",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Wed, 16 Dec 2026 17:50:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdSYjDDHiXXECu7bmGUw-YY9TOn3ZuOYaW63AiYk1ticnSo9Zv4mjmt5pqy1I",
+      "news": [
+        {
+          "title": "Texas Southern at Minnesota Basketball Preview and Prediction",
+          "url": "https://247sports.com/college/minnesota/longformarticle/minnesota-gopher-basketball-game-texas-southern-niko-medved-294465641/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Crocker-Johnson and Minnesota host Texas Southern",
+          "url": "https://www.foxsports.com/articles/cbk/crockerjohnson-and-minnesota-host-texas-southern",
+          "source": "FOX Sports"
+        },
+        {
+          "title": "Gophers host Texas Southern, Fighting Hawks and Bison have home games this week",
+          "url": "https://lakesarearadio.net/2026/12/15/gophers-host-texas-southern-fighting-hawks-and-bison-have-home-games-this-week/",
+          "source": "Lakes Area Radio"
+        }
+      ]
+    },
+    {
+      "keyword": "kelly oubre jr.",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Wed, 16 Dec 2026 17:50:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUgvwgoOlAXvhfMpGWhC-RNbI7tH5mgOl9yLiZdMa-9DeupgIuYBq1Ta_BZEI",
+      "news": [
+        {
+          "title": "Lakers-Pacers trade idea would bolster LA in multiple ways",
+          "url": "https://lakeshowlife.com/lakers-pacers-trade-idea-would-bolster-la-multiple-ways",
+          "source": "Lake Show Life"
+        },
+        {
+          "title": "Massive mock trade gives Lakers backup 5 and terrific two-way wing",
+          "url": "https://sports.yahoo.com/nba/articles/massive-mock-trade-gives-lakers-190037258.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Kelly Oubre Jr.: 13.8 points per game since Tyrese Haliburton returned",
+          "url": "https://twaslnews1.twaslnews.com/9740867/",
+          "source": "شبكة تواصل الإخبارية"
+        }
+      ]
+    },
+    {
+      "keyword": "memphis vs texas",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Wed, 16 Dec 2026 00:40:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrgsfdbvyjllkpZRDynRwLgqUv0BVHh6TjfGp1ZjAhYmVVrsFngq6PadaXK8U",
+      "pub_date": "Wed, 16 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjmTzvm0rylhwTMRbcNQXXnD-pZF6XWcbZijWcQgw-DLMIkcx00q5tYLmMtEE",
       "news": [
         {
-          "title": "SA, India clash in ODIs for the first time since 2025 World Cup final",
-          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview",
-          "source": "Cricinfo"
+          "title": "Memphis at No. 2 Texas: What to know for Tigers’ tough road game",
+          "url": "https://dailymemphian.com/article/69486/memphis-tigers-vs-texas-longhorns-college-basketball-preview",
+          "source": "Daily Memphian"
         },
         {
-          "title": "This Indian team is known to respond to challenges: Amol Muzumdar",
-          "url": "https://www.bcci.tv/videos/s-this-indian-team-is-known-to-respond-to-challenges-amol-muzumdar-xl88qr",
-          "source": "BCCI"
+          "title": "No. 2 Texas puts unbeaten start on the line in home tilt against Memphis",
+          "url": "https://www.burntorangenation.com/texas-longhorns-basketball/108905/texas-longhorns-memphis-tigers-game-time-tv",
+          "source": "Burnt Orange Nation"
         },
         {
-          "title": "IND vs SA, 1st ODI: India win toss, opt to bat first",
-          "url": "https://www.indiagazette.com/news/279506996/ind-vs-sa-1st-odi-india-win-toss-opt-to-bat-first",
-          "source": "www.indiagazette.com"
-        }
-      ]
-    },
-    {
-      "keyword": "haiti",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Wed, 16 Dec 2026 00:30:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSi-ONxS9al4vfbbkCTQa_XJJ0rz53gqIzZ45QXWxY-p5GcHtTFtIGbeS8V9lg",
-      "news": [
-        {
-          "title": "Opinion | In Haiti, the Gangs Are Finally on the Run",
-          "url": "https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
-          "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Thousands evacuated from a city near Haiti’s capital as international forces battle local gangs",
-          "url": "https://www.cnn.com/2026/12/12/americas/haiti-thousands-evacuated-battles-gangs-intl-latam",
-          "source": "CNN"
-        }
-      ]
-    },
-    {
-      "keyword": "elsa pataky",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Wed, 16 Dec 2026 01:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHSi4xpGBGKVBrvdWdSGvPQ1pXlr_qsguAcQN8whqz5LRXQ6YDaTgmdr5qRQw",
-      "news": [
-        {
-          "title": "Chris Hemsworth and Elsa Pataky’s Avengers: Doomsday Premiere Date Night Will Leave You Thunderstruck",
-          "url": "https://www.eonline.com/news/1438860/chris-hemsworth-elsa-pataky-do-date-night-at-avengers-doomsday-premiere",
-          "source": "E! News"
-        },
-        {
-          "title": "Chris Hemsworth and Elsa Pataky’s $50m Byron Bay mansion amid marriage split rumours",
-          "url": "https://www.realestate.com.au/news/chris-hemsworth-and-elsa-patakys-50m-byron-bay-mansion-amid-marriage-split-rumours/",
-          "source": "Real Estate"
-        },
-        {
-          "title": "Chris Hemsworth and Elsa Pataky shut down divorce rumours with single red carpet move",
-          "url": "https://www.nine.com.au/entertainment/celebrity/chris-hemsworth-and-elsa-pataky-shut-down-divorce-rumours-in-one-swift-move-20261215-p61mnf.html",
-          "source": "Nine.com.au"
-        }
-      ]
-    },
-    {
-      "keyword": "nyt spelling bee",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Wed, 16 Dec 2026 00:50:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG2bQUFgr4k70Je6K3ac_oPmI2WxkwVK9Sub7xI_NR3cS4-u8xqr251BFAB4I",
-      "news": [
-        {
-          "title": "Spelling Bee Forum",
-          "url": "https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "New York Times Opens December 16 Spelling Bee Forum",
-          "url": "https://demokratis.co.id/en/nyt-spelling-bee-forum-december-16",
-          "source": "Demokratis.co.id"
-        },
-        {
-          "title": "Spelling Bee Hints and Answers Today (December 12, 2026): Pangram and Full Word List",
-          "url": "https://www.theunionstar.com/spelling-bee-hints-and-answers-today-december-12-2026-pangram-and-full-word-list/",
-          "source": "The Union Star"
-        }
-      ]
-    },
-    {
-      "keyword": "jeep",
-      "traffic": 100,
-      "traffic_label": "100+",
-      "pub_date": "Wed, 16 Dec 2026 00:10:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI3X9OczybKqdgrUKrFTw2UV5eb7D8s_uPzFSau91o3y9wgt1qeFCB2DYUFBI",
-      "news": [
-        {
-          "title": "Stellantis to Pause Production at Nine North American Plants",
-          "url": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
-          "source": "Edmunds"
-        },
-        {
-          "title": "Stellantis cutting Q1 production across North America to reduce inventory",
-          "url": "https://www.autonews.com/stellantis/an-stellantis-production-downtime-1214/",
-          "source": "Automotive News"
-        },
-        {
-          "title": "Stellantis factory cuts put US turnaround efforts in focus",
-          "url": "https://www.reuters.com/business/autos-transportation/stellantis-factory-cuts-put-us-turnaround-efforts-focus-2026-12-15/",
-          "source": "Reuters"
+          "title": "Memphis vs. Texas prediction, odds, time: 2026 college basketball picks for Wednesday, Dec. 16",
+          "url": "https://www.cbssports.com/betting/news/memphis-texas-prediction-odds-time-2026-college-basketball-picks-best-bets-wednesday-december-16/",
+          "source": "CBS Sports"
         }
       ]
     }
