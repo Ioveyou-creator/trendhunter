@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-17T02:40:01+00:00",
+  "generated_at": "2026-12-18T01:41:29+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-17T02:29:37+00:00"
+      "fetched_at": "2026-12-18T01:30:05+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 404",
-      "fetched_at": "2026-12-17T02:40:01+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 429, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 429, r/NintendoSwitch: HTTP 404",
+      "fetched_at": "2026-12-18T01:41:29+00:00"
     },
     "events": {
       "ok": true,
       "count": 2,
       "error": null,
-      "fetched_at": "2026-12-17T02:40:01+00:00"
+      "fetched_at": "2026-12-18T01:41:29+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 40,
       "reasons": [
-        "이벤트 D-59 (2027-02-14), 준비 예정"
+        "이벤트 D-58 (2027-02-14), 준비 예정"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2027-02-14",
-        "days_left": 59,
+        "days_left": 58,
         "prep_by": "2027-01-24",
         "status": "upcoming"
       },
@@ -56,7 +56,7 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 2
+        "streak": 3
       }
     },
     {
@@ -65,7 +65,7 @@
       "category": "season",
       "score": 20,
       "reasons": [
-        "이벤트 D-8 (2026-12-25), 배송 시간 부족"
+        "이벤트 D-7 (2026-12-25), 배송 시간 부족"
       ],
       "sources": [
         "events"
@@ -79,7 +79,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 8,
+        "days_left": 7,
         "prep_by": "2026-11-25",
         "status": "too_late"
       },
@@ -94,7 +94,7 @@
         "status": "same",
         "prev_rank": 2,
         "rank_change": 0,
-        "streak": 2
+        "streak": 3
       }
     }
   ],
@@ -103,7 +103,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 8,
+      "days_left": 7,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "too_late",
@@ -122,7 +122,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 59,
+      "days_left": 58,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -139,101 +139,101 @@
   ],
   "other_trends": [
     {
-      "keyword": "donovan mitchell",
-      "traffic_label": "10000+",
+      "keyword": "hawks vs nuggets",
+      "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=donovan+mitchell&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=donovan+mitchell",
-        "naver": "https://search.shopping.naver.com/search/all?query=donovan+mitchell"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=hawks+vs+nuggets&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=hawks+vs+nuggets",
+        "naver": "https://search.shopping.naver.com/search/all?query=hawks+vs+nuggets"
       }
     },
     {
-      "keyword": "sharks vs golden knights",
+      "keyword": "49ers game today",
+      "traffic_label": "2000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=49ers+game+today&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=49ers+game+today",
+        "naver": "https://search.shopping.naver.com/search/all?query=49ers+game+today"
+      }
+    },
+    {
+      "keyword": "whitney lauenstein",
+      "traffic_label": "2000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=whitney+lauenstein&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=whitney+lauenstein",
+        "naver": "https://search.shopping.naver.com/search/all?query=whitney+lauenstein"
+      }
+    },
+    {
+      "keyword": "iheartradio jingle ball 2026",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=sharks+vs+golden+knights&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=sharks+vs+golden+knights",
-        "naver": "https://search.shopping.naver.com/search/all?query=sharks+vs+golden+knights"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=iheartradio+jingle+ball+2026&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=iheartradio+jingle+ball+2026",
+        "naver": "https://search.shopping.naver.com/search/all?query=iheartradio+jingle+ball+2026"
       }
     },
     {
-      "keyword": "liu vs louisville",
+      "keyword": "new zealand vs australia",
+      "traffic_label": "1000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=new+zealand+vs+australia&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=new+zealand+vs+australia",
+        "naver": "https://search.shopping.naver.com/search/all?query=new+zealand+vs+australia"
+      }
+    },
+    {
+      "keyword": "hurricanes vs mammoth",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=liu+vs+louisville&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=liu+vs+louisville",
-        "naver": "https://search.shopping.naver.com/search/all?query=liu+vs+louisville"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=hurricanes+vs+mammoth&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=hurricanes+vs+mammoth",
+        "naver": "https://search.shopping.naver.com/search/all?query=hurricanes+vs+mammoth"
       }
     },
     {
-      "keyword": "agresión",
+      "keyword": "jim harbaugh",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=agresi%C3%B3n&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=agresi%C3%B3n",
-        "naver": "https://search.shopping.naver.com/search/all?query=agresi%C3%B3n"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jim+harbaugh&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jim+harbaugh",
+        "naver": "https://search.shopping.naver.com/search/all?query=jim+harbaugh"
       }
     },
     {
-      "keyword": "only murders in london",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=only+murders+in+london&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=only+murders+in+london",
-        "naver": "https://search.shopping.naver.com/search/all?query=only+murders+in+london"
-      }
-    },
-    {
-      "keyword": "new netflix shows high ratings",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=new+netflix+shows+high+ratings&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=new+netflix+shows+high+ratings",
-        "naver": "https://search.shopping.naver.com/search/all?query=new+netflix+shows+high+ratings"
-      }
-    },
-    {
-      "keyword": "tomi lahren",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tomi+lahren&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tomi+lahren",
-        "naver": "https://search.shopping.naver.com/search/all?query=tomi+lahren"
-      }
-    },
-    {
-      "keyword": "tx southern vs minnesota",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tx+southern+vs+minnesota&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tx+southern+vs+minnesota",
-        "naver": "https://search.shopping.naver.com/search/all?query=tx+southern+vs+minnesota"
-      }
-    },
-    {
-      "keyword": "kelly oubre jr.",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=kelly+oubre+jr.&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=kelly+oubre+jr.",
-        "naver": "https://search.shopping.naver.com/search/all?query=kelly+oubre+jr."
-      }
-    },
-    {
-      "keyword": "memphis vs texas",
+      "keyword": "raheem morris",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=memphis+vs+texas&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=memphis+vs+texas",
-        "naver": "https://search.shopping.naver.com/search/all?query=memphis+vs+texas"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=raheem+morris&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=raheem+morris",
+        "naver": "https://search.shopping.naver.com/search/all?query=raheem+morris"
+      }
+    },
+    {
+      "keyword": "joy behar",
+      "traffic_label": "200+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=joy+behar&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=joy+behar",
+        "naver": "https://search.shopping.naver.com/search/all?query=joy+behar"
+      }
+    },
+    {
+      "keyword": "이민",
+      "traffic_label": "200+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=%EC%9D%B4%EB%AF%BC&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=%EC%9D%B4%EB%AF%BC",
+        "naver": "https://search.shopping.naver.com/search/all?query=%EC%9D%B4%EB%AF%BC"
       }
     }
   ],
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "dropped": [],
   "history": {
-    "date": "2026-12-17",
-    "previous_date": "2026-12-16",
+    "date": "2026-12-18",
+    "previous_date": "2026-12-17",
     "new_count": 0
   }
 }
