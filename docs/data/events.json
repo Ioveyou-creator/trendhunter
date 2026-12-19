@@ -1,6 +1,6 @@
 {
   "source": "events",
-  "fetched_at": "2026-12-18T01:41:29+00:00",
+  "fetched_at": "2026-12-19T01:32:47+00:00",
   "ok": true,
   "error": null,
   "count": 2,
@@ -9,7 +9,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 7,
+      "days_left": 6,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "too_late",
@@ -28,7 +28,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 58,
+      "days_left": 57,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -43,5 +43,5 @@
       "kind": "yearly"
     }
   ],
-  "today": "2026-12-18"
+  "today": "2026-12-19"
 }

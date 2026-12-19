@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-19",
+ "candidates": [
+  {
+   "id": "1555f360f0",
+   "title": "Valentine's Day",
+   "query": "valentines gift",
+   "score": 41,
+   "rank": 1
+  },
+  {
+   "id": "70174c0a78",
+   "title": "dazn",
+   "query": "dazn",
+   "score": 37,
+   "rank": 2
+  },
+  {
+   "id": "24408ce3f0",
+   "title": "florida",
+   "query": "florida",
+   "score": 37,
+   "rank": 3
+  },
+  {
+   "id": "90f88a9324",
+   "title": "Christmas",
+   "query": "christmas gift",
+   "score": 20,
+   "rank": 4
+  }
+ ]
+}

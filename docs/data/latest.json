@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-18T01:41:29+00:00",
+  "generated_at": "2026-12-19T01:32:47+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-18T01:30:05+00:00"
+      "fetched_at": "2026-12-19T01:21:25+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 429, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 429, r/NintendoSwitch: HTTP 404",
-      "fetched_at": "2026-12-18T01:41:29+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
+      "fetched_at": "2026-12-19T01:32:47+00:00"
     },
     "events": {
       "ok": true,
       "count": 2,
       "error": null,
-      "fetched_at": "2026-12-18T01:41:29+00:00"
+      "fetched_at": "2026-12-19T01:32:47+00:00"
     }
   },
   "candidates": [
@@ -25,9 +25,9 @@
       "title": "Valentine's Day",
       "query": "valentines gift",
       "category": "season",
-      "score": 40,
+      "score": 41,
       "reasons": [
-        "이벤트 D-58 (2027-02-14), 준비 예정"
+        "이벤트 D-57 (2027-02-14), 준비 예정"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2027-02-14",
-        "days_left": 58,
+        "days_left": 57,
         "prep_by": "2027-01-24",
         "status": "upcoming"
       },
@@ -56,7 +56,93 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 3
+        "streak": 4
+      }
+    },
+    {
+      "title": "dazn",
+      "query": "dazn",
+      "category": "trend",
+      "score": 37,
+      "reasons": [
+        "미국 검색 급상승 500+",
+        "상품 신호: 출시"
+      ],
+      "sources": [
+        "google_trends"
+      ],
+      "evidence": [
+        {
+          "source": "google_trends",
+          "text": "dazn (500+)",
+          "url": ""
+        },
+        {
+          "source": "news",
+          "text": "Cacace v Ball: High stakes as 'different animal' Cacace defends title against confident challenger",
+          "url": "https://www.bbc.com/sport/boxing/articles/ck5y11ve2wz8o"
+        },
+        {
+          "source": "news",
+          "text": "Devin Haney vs. Liam Paro, Jarrell Miller in Ghana and a Cacace-Ball barnburner: 5 things for the boxing weekend",
+          "url": "https://sports.yahoo.com/boxing/article/devin-haney-vs-liam-paro-jarrell-miller-in-ghana-anthony-cacace-nick-ball-5-things-for-the-boxing-weekend-173856844.html"
+        }
+      ],
+      "id": "70174c0a78",
+      "category_label": "검색 급상승",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=dazn&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=dazn",
+        "naver": "https://search.shopping.naver.com/search/all?query=dazn"
+      },
+      "trend": {
+        "status": "new",
+        "prev_rank": null,
+        "rank_change": 0,
+        "streak": 1
+      }
+    },
+    {
+      "title": "florida",
+      "query": "florida",
+      "category": "trend",
+      "score": 37,
+      "reasons": [
+        "미국 검색 급상승 500+",
+        "상품 신호: 바이럴"
+      ],
+      "sources": [
+        "google_trends"
+      ],
+      "evidence": [
+        {
+          "source": "google_trends",
+          "text": "florida (500+)",
+          "url": ""
+        },
+        {
+          "source": "news",
+          "text": "USPS worker seen in profanity-laced tirade at Hialeah post office surrenders; 45-year-old charged with battery, robbery",
+          "url": "https://wsvn.com/news/local/miami-dade/usps-worker-arrested-hialeah/"
+        },
+        {
+          "source": "news",
+          "text": "USPS employee turns self in to Hialeah police after viral video of heated interaction",
+          "url": "https://www.nbcmiami.com/news/local/usps-employee-turns-self-in-to-hialeah-police-after-viral-video-of-heated-interaction/3902246/"
+        }
+      ],
+      "id": "24408ce3f0",
+      "category_label": "검색 급상승",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=florida&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=florida",
+        "naver": "https://search.shopping.naver.com/search/all?query=florida"
+      },
+      "trend": {
+        "status": "new",
+        "prev_rank": null,
+        "rank_change": 0,
+        "streak": 1
       }
     },
     {
@@ -65,7 +151,7 @@
       "category": "season",
       "score": 20,
       "reasons": [
-        "이벤트 D-7 (2026-12-25), 배송 시간 부족"
+        "이벤트 D-6 (2026-12-25), 배송 시간 부족"
       ],
       "sources": [
         "events"
@@ -79,7 +165,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 7,
+        "days_left": 6,
         "prep_by": "2026-11-25",
         "status": "too_late"
       },
@@ -93,8 +179,8 @@
       "trend": {
         "status": "same",
         "prev_rank": 2,
-        "rank_change": 0,
-        "streak": 3
+        "rank_change": -2,
+        "streak": 4
       }
     }
   ],
@@ -103,7 +189,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 7,
+      "days_left": 6,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "too_late",
@@ -122,7 +208,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 58,
+      "days_left": 57,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -139,101 +225,83 @@
   ],
   "other_trends": [
     {
-      "keyword": "hawks vs nuggets",
+      "keyword": "dune 2",
+      "traffic_label": "20000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=dune+2&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=dune+2",
+        "naver": "https://search.shopping.naver.com/search/all?query=dune+2"
+      }
+    },
+    {
+      "keyword": "steph curry",
       "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=hawks+vs+nuggets&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=hawks+vs+nuggets",
-        "naver": "https://search.shopping.naver.com/search/all?query=hawks+vs+nuggets"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=steph+curry&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=steph+curry",
+        "naver": "https://search.shopping.naver.com/search/all?query=steph+curry"
       }
     },
     {
-      "keyword": "49ers game today",
-      "traffic_label": "2000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=49ers+game+today&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=49ers+game+today",
-        "naver": "https://search.shopping.naver.com/search/all?query=49ers+game+today"
-      }
-    },
-    {
-      "keyword": "whitney lauenstein",
-      "traffic_label": "2000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=whitney+lauenstein&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=whitney+lauenstein",
-        "naver": "https://search.shopping.naver.com/search/all?query=whitney+lauenstein"
-      }
-    },
-    {
-      "keyword": "iheartradio jingle ball 2026",
-      "traffic_label": "1000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=iheartradio+jingle+ball+2026&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=iheartradio+jingle+ball+2026",
-        "naver": "https://search.shopping.naver.com/search/all?query=iheartradio+jingle+ball+2026"
-      }
-    },
-    {
-      "keyword": "new zealand vs australia",
-      "traffic_label": "1000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=new+zealand+vs+australia&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=new+zealand+vs+australia",
-        "naver": "https://search.shopping.naver.com/search/all?query=new+zealand+vs+australia"
-      }
-    },
-    {
-      "keyword": "hurricanes vs mammoth",
+      "keyword": "ajay mitchell",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=hurricanes+vs+mammoth&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=hurricanes+vs+mammoth",
-        "naver": "https://search.shopping.naver.com/search/all?query=hurricanes+vs+mammoth"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ajay+mitchell&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ajay+mitchell",
+        "naver": "https://search.shopping.naver.com/search/all?query=ajay+mitchell"
       }
     },
     {
-      "keyword": "jim harbaugh",
+      "keyword": "greg mcelroy",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jim+harbaugh&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jim+harbaugh",
-        "naver": "https://search.shopping.naver.com/search/all?query=jim+harbaugh"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=greg+mcelroy&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=greg+mcelroy",
+        "naver": "https://search.shopping.naver.com/search/all?query=greg+mcelroy"
       }
     },
     {
-      "keyword": "raheem morris",
-      "traffic_label": "200+",
+      "keyword": "top 5 news",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=raheem+morris&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=raheem+morris",
-        "naver": "https://search.shopping.naver.com/search/all?query=raheem+morris"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=top+5+news&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=top+5+news",
+        "naver": "https://search.shopping.naver.com/search/all?query=top+5+news"
       }
     },
     {
-      "keyword": "joy behar",
-      "traffic_label": "200+",
+      "keyword": "braden atkinson",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=joy+behar&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=joy+behar",
-        "naver": "https://search.shopping.naver.com/search/all?query=joy+behar"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=braden+atkinson&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=braden+atkinson",
+        "naver": "https://search.shopping.naver.com/search/all?query=braden+atkinson"
       }
     },
     {
-      "keyword": "이민",
+      "keyword": "jalen duren",
+      "traffic_label": "500+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jalen+duren&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jalen+duren",
+        "naver": "https://search.shopping.naver.com/search/all?query=jalen+duren"
+      }
+    },
+    {
+      "keyword": "tiger bachmeier",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=%EC%9D%B4%EB%AF%BC&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=%EC%9D%B4%EB%AF%BC",
-        "naver": "https://search.shopping.naver.com/search/all?query=%EC%9D%B4%EB%AF%BC"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tiger+bachmeier&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tiger+bachmeier",
+        "naver": "https://search.shopping.naver.com/search/all?query=tiger+bachmeier"
       }
     }
   ],
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "dropped": [],
   "history": {
-    "date": "2026-12-18",
-    "previous_date": "2026-12-17",
-    "new_count": 0
+    "date": "2026-12-19",
+    "previous_date": "2026-12-18",
+    "new_count": 2
   }
 }
