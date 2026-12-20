@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-20",
+ "candidates": [
+  {
+   "id": "f314a077a3",
+   "title": "christmas storm forecast",
+   "query": "christmas storm forecast",
+   "score": 53,
+   "rank": 1
+  },
+  {
+   "id": "1555f360f0",
+   "title": "Valentine's Day",
+   "query": "valentines gift",
+   "score": 41,
+   "rank": 2
+  },
+  {
+   "id": "90f88a9324",
+   "title": "Christmas",
+   "query": "christmas gift",
+   "score": 30,
+   "rank": 3
+  }
+ ]
+}

@@ -1,247 +1,237 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-19T01:21:25+00:00",
+  "fetched_at": "2026-12-20T01:02:50+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "dune 2",
+      "keyword": "zach charbonnet",
       "traffic": 20000,
       "traffic_label": "20000+",
-      "pub_date": "Fri, 18 Dec 2026 16:50:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0zdCeiztpIeONlVEHMMF3KuCccy8SOyWtVMoRIwcXiqX1AEwm429wtzEMbOs",
+      "pub_date": "Sat, 19 Dec 2026 16:20:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH_mjkrOyE93qSNsm3ZH6Mgiu5W_4CDhEjPJBwFDKcQNuCRh6jpw7j6VKD0wc",
       "news": [
         {
-          "title": "‘Dune’ Recap: What to Remember Before ‘Dune: Part Three’",
-          "url": "https://www.nytimes.com/2026/12/18/movies/dune-part-three-recap.html",
-          "source": "The New York Times"
+          "title": "Zach Charbonnet & Jarran Reed Active For Seahawks’ Week 15 Game at Philadelphia",
+          "url": "https://www.seahawks.com/news/zach-charbonnet-jarran-reed-active-for-seahawks-week-15-game-at-philadelphia",
+          "source": "Seattle Seahawks"
         },
         {
-          "title": "‘Dune: Part Three’ is out today. The search for 70mm theaters is underway.",
-          "url": "https://www.washingtonpost.com/entertainment/movies/2026/12/18/only-25-theaters-offer-imax-70mm-dune-part-three-releases/",
-          "source": "The Washington Post"
+          "title": "Zach Charbonnet ruled out due to a concussion",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-ruled-out-due-to-a-concussion",
+          "source": "NBC Sports"
         },
         {
-          "title": "‘Dune: Part Three’: Biggest changes from the book to movie",
-          "url": "https://ew.com/dune-part-three-biggest-changes-from-book-to-movie-12390327",
-          "source": "Entertainment Weekly"
+          "title": "Seahawks to get one starter back, lose another for Eagles game",
+          "url": "https://www.seattletimes.com/sports/seahawks/seahawks-to-get-abe-lucas-back-vs-eagles-demarcus-lawrence-ruled-out/",
+          "source": "The Seattle Times"
         }
       ]
     },
     {
-      "keyword": "steph curry",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Fri, 18 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWevOcW-n0oCeJRVokoAmaALGq-chSe36dWC6NYkMztiGKqf0WvC145lkgK_E",
+      "keyword": "christmas storm forecast",
+      "traffic": 10000,
+      "traffic_label": "10000+",
+      "pub_date": "Sat, 19 Dec 2026 16:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8RfMJ7y9ssxeairdsVEkZL_WgtiwC4ygOedtJPFaL-_Fd-yGNHgKUBAl0xBA",
       "news": [
         {
-          "title": "Injury updates: Draymond Green out, De’Anthony Melton & Steph Curry questionable",
-          "url": "https://sports.yahoo.com/nba/articles/injury-updates-draymond-green-anthony-185605249.html",
+          "title": "A massive storm is due to hit the eastern U.S. on biggest Christmas travel day",
+          "url": "https://www.yahoo.com/news/weather-news/article/a-massive-storm-is-due-to-hit-the-eastern-us-on-biggest-christmas-travel-day-215409090.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Powerful Christmas week storm threatens travel across 35 states with heavy rain, severe weather or snow",
+          "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
+          "source": "FOX Weather"
+        },
+        {
+          "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+          "source": "NPR"
+        }
+      ]
+    },
+    {
+      "keyword": "joe milton injury",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Sat, 19 Dec 2026 16:30:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIojCp6CuuhOCoC7BocZVFaBrpVwFJvr9tyqBJZIFd2YMhiT7Wzr1UamAjleU",
+      "news": [
+        {
+          "title": "Joe Milton injury update as Eagles QB hurts leg vs Seahawks",
+          "url": "https://www.usatoday.com/story/sports/nfl/eagles/2026/12/19/joe-milton-injury-update-eagles-qb/93275588007/",
+          "source": "USA Today"
+        },
+        {
+          "title": "Zach Charbonnet to locker room in 4th quarter",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/zach-charbonnet-to-locker-room-in-4th-quarter",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Joe Milton Injured, Latest News on Eagles QB's Ankle After Being Carted Off vs. Seahawks",
+          "url": "https://bleacherreport.com/articles/25547103-joe-milton-injured-latest-news-eagles-qbs-ankle-after-being-carted-vs-seahawks",
+          "source": "Bleacher Report"
+        }
+      ]
+    },
+    {
+      "keyword": "jesse palmer",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Sat, 19 Dec 2026 16:30:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR45pk-SsE5TUebfXeYP_KjxB6MJpNLfkGPHJvI4Cth-NStx2ZhDTYAWtvqaEU",
+      "news": [
+        {
+          "title": "Ex-Giants QB says Bears star Caleb Williams 'can win a Super Bowl'",
+          "url": "https://sports.yahoo.com/nfl/articles/ex-giants-qb-says-bears-181820210.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Western Notes: Draymond, Bassey, Doncic, Bailey, Pullin",
-          "url": "https://www.hoopsrumors.com/2026/12/western-notes-draymond-bassey-doncic-bailey-pullin.html",
-          "source": "Hoops Rumors"
+          "title": "Ex-Giants QB says Bears star Caleb Williams 'can win a Super Bowl'",
+          "url": "https://www.bnd.com/sports/article318640771.html",
+          "source": "Belleville News-Democrat"
         },
         {
-          "title": "Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody",
-          "url": "https://www.espn.com/nba/story/_/id/50762210/warriors-draymond-green-ruled-second-straight-game",
+          "title": "AKC National Championship Dog Show 2026 Results, Winners and Top Photos, Videos",
+          "url": "https://bleacherreport.com/articles/25545047-akc-national-championship-dog-show-2026-results-winners-and-top-photos-videos",
+          "source": "Bleacher Report"
+        }
+      ]
+    },
+    {
+      "keyword": "milton eagles",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Sat, 19 Dec 2026 16:30:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMof9s5_rZt9YbT4Kkja3FEjo-BUet81jblKCHgJtYRTDZmBay3Xbs-rvb0Js",
+      "news": [
+        {
+          "title": "Class 6A: Thomas County Central 79, Milton 38",
+          "url": "https://www.gpb.org/blogs/gpb-sports-blog/2026/12/16/class-6a-thomas-county-central-79-milton-38",
+          "source": "Georgia Public Broadcasting"
+        },
+        {
+          "title": "Thomas County Central tops Milton in 6A GHSA state championship",
+          "url": "https://www.ajc.com/sports/2026/12/thomas-county-central-state-championship/",
+          "source": "The Atlanta Journal-Constitution"
+        },
+        {
+          "title": "Championship pedigree and elite talent collide as Milton and Thomas County Central meet inside The Benz",
+          "url": "https://www.on3.com/rivals/news/championship-pedigree-and-elite-talent-collide-as-milton-and-thomas-county-central-meet-inside-the-benz/",
+          "source": "On3"
+        }
+      ]
+    },
+    {
+      "keyword": "nfl standings 2026",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Sat, 19 Dec 2026 16:30:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQw6aJe2NQKUocsdWfF3hnjilfCeBhqjC3YQRLnOwBL2JN2wi46psY6dCOfgHY",
+      "news": [
+        {
+          "title": "Playoff-clinching scenarios for Week 15 of 2026 NFL season",
+          "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-15-2026-nfl-season",
+          "source": "NFL.com"
+        },
+        {
+          "title": "AFC Playoff Picture: Can the Broncos or Jaguars Catch the Bills in the No. 1 Seed Race?",
+          "url": "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-broncos-jaguars-002056808.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+          "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
           "source": "ESPN"
         }
       ]
     },
     {
-      "keyword": "ajay mitchell",
+      "keyword": "jalen hurts injury",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Fri, 18 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8Y81h16VXrhAmy2WzXodnqoeJ7s1Rb1koyIs_3GWmPpUp60A2L5CRsCc0SL4",
+      "pub_date": "Sat, 19 Dec 2026 16:30:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEaWvMrqoxEpyhbuwj381D8HqmoW2m6Gze3GwaTibJ6Lu0JtCwgUPfPRiqaqg",
       "news": [
         {
-          "title": "Ajay Mitchell's fearlessness is both admirable and self destructive",
-          "url": "https://thunderousintentions.com/okc-thunder-ajay-mitchell-fearlessness-both-admirable-and-self-destructive",
-          "source": "Thunderous Intentions"
+          "title": "Jalen Hurts Reportedly Begins 'Light Workouts' After Returning to Eagles amid Blood Clot Recovery",
+          "url": "https://bleacherreport.com/articles/25546437-jalen-hurts-reportedly-begins-light-workouts-after-returning-eagles-amid-blood-clot-recovery",
+          "source": "Bleacher Report"
         },
         {
-          "title": "Gilgeous-Alexander scores 25, Thunder return to .500 with 123-104 rout of Suns",
-          "url": "https://www.lmtonline.com/sports/article/gilgeous-alexander-scores-25-thunder-return-to-22575698.php",
-          "source": "Laredo Morning Times"
+          "title": "QB CHAOS: Jalen Hurts IS DONE with Philadelphia Eagles & Dak Prescott TRADE TALKS for Dallas Cowboys",
+          "url": "https://www.wthr.com/video/sports/locked-on/lo-national/locked-on-nfl/qb-chaos-jalen-hurts-is-done-with-philadelphia-eagles-dak-prescott-trade-talks-for-dallas-cowboys/535-5dfeefa7-85f6-489c-b981-0c211dd007af",
+          "source": "WTHR"
         },
         {
-          "title": "Ajay Mitchell has 25 points in win over Suns",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/ajay-mitchell-has-25-points-in-win-over-suns",
-          "source": "NBC Sports"
+          "title": "Jalen Hurts has reportedly been back in the Eagles’ weight room",
+          "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193842/jalen-hurts-has-reportedly-been-back-in-the-eagles-weight-room",
+          "source": "Bleeding Green Nation"
         }
       ]
     },
     {
-      "keyword": "greg mcelroy",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Fri, 18 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN9GCVISpLmUE2e5Fxw2OzMf4eFw8m_vjepSyony_CqY9wikYqLiZH0xmkukA",
-      "news": [
-        {
-          "title": "Embrace the beauty of an Iowa-Tennessee slugfest: ‘This has got a chance to be pretty violent’ - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7870080/2026/12/18/iowa-tennessee-defense-college-football-playoff/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Recruits predict how Vols will fare against Iowa, in College Football Playoff",
-          "url": "https://247sports.com/college/tennessee/longformarticle/tennessee-recruiting-targets-predict-how-vols-will-fare-against-iowa-in-college-football-playoff-294569343/",
-          "source": "247Sports"
-        },
-        {
-          "title": "CFP First Round Preview: No. 11 Iowa at No. 6 Tennessee",
-          "url": "https://collegefootballplayoff.com/sports/2026/12/12/R1-iowa-at-tenn",
-          "source": "College Football Playoff"
-        }
-      ]
-    },
-    {
-      "keyword": "top 5 news",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Fri, 18 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1IqaHg7cgQQq4Yw3II1BIwUT9X9QRxXIDMjXqk2BIMQ4DepOzsfz37785osc",
-      "news": [
-        {
-          "title": "2026 In Focus: The Top 5 News Stories from T&D World",
-          "url": "https://www.tdworld.com/utility-business/article/55426022/2026-in-focus-the-top-5-news-stories-from-td-world",
-          "source": "TD World"
-        },
-        {
-          "title": "MDN’s Energy Stories of Interest: Thu, Dec 17, 2026",
-          "url": "https://marcellusdrilling.com/2026/12/mdns-energy-stories-of-interest-thu-dec-17-2026/",
-          "source": "Marcellus Drilling News"
-        },
-        {
-          "title": "Most Read Energy Policy Blog Posts of 2026",
-          "url": "https://energyathaas.wordpress.com/2026/12/14/most-read-energy-institute-blog-posts-of-2026/",
-          "source": "Energy Institute Blog"
-        }
-      ]
-    },
-    {
-      "keyword": "dazn",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Fri, 18 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKi9m4FAoGbf3R_fn9s5hOnTZ2m1q__IphEMcCzBBapdY2BB-TM6uQtm_JpIo",
-      "news": [
-        {
-          "title": "Cacace v Ball: High stakes as 'different animal' Cacace defends title against confident challenger",
-          "url": "https://www.bbc.com/sport/boxing/articles/ck5y11ve2wz8o",
-          "source": "BBC"
-        },
-        {
-          "title": "Devin Haney vs. Liam Paro, Jarrell Miller in Ghana and a Cacace-Ball barnburner: 5 things for the boxing weekend",
-          "url": "https://sports.yahoo.com/boxing/article/devin-haney-vs-liam-paro-jarrell-miller-in-ghana-anthony-cacace-nick-ball-5-things-for-the-boxing-weekend-173856844.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "‘I couldn’t afford to buy lunch for my children...’ Anto Cacace’s battle from skid row to becoming champion of the world",
-          "url": "https://www.irishnews.com/sport/boxing/i-couldnt-afford-to-buy-lunch-for-my-children-anto-cacaces-battle-from-skid-row-to-becoming-champion-of-the-world-TAFYLCAM3JEWJC6QOJ6L6KEVVA/",
-          "source": "The Irish News"
-        }
-      ]
-    },
-    {
-      "keyword": "florida",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Fri, 18 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3KL1_jjQP9hwuq1D81xN2vqtQSKgk4Uf4Ikm9ldnIksMWNu29j7ZfA3C_z_A",
-      "news": [
-        {
-          "title": "USPS worker seen in profanity-laced tirade at Hialeah post office surrenders; 45-year-old charged with battery, robbery",
-          "url": "https://wsvn.com/news/local/miami-dade/usps-worker-arrested-hialeah/",
-          "source": "WSVN"
-        },
-        {
-          "title": "USPS employee turns self in to Hialeah police after viral video of heated interaction",
-          "url": "https://www.nbcmiami.com/news/local/usps-employee-turns-self-in-to-hialeah-police-after-viral-video-of-heated-interaction/3902246/",
-          "source": "NBC 6 South Florida"
-        },
-        {
-          "title": "‘Are you a dumba**?’ Hialeah postal worker accused of snatching customer’s legal documents, threatening to throw tape dispenser at him",
-          "url": "https://www.local10.com/news/local/2026/12/18/are-you-a-dumba-hialeah-postal-worker-accused-of-snatching-customers-legal-documents-threatening-to-throw-tape-dispenser-at-him/",
-          "source": "WPLG Local 10"
-        }
-      ]
-    },
-    {
-      "keyword": "braden atkinson",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Fri, 18 Dec 2026 16:50:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScJbwuJOaYPOI76kcSdUONgL-vEI4NUmzda4sp-5q_e7wgJFrZ1aRfkvTzGgo",
-      "news": [
-        {
-          "title": "College football transfer portal live updates: Oregon State QB Braden Atkinson to enter portal after OC's departure to Miami",
-          "url": "https://sports.yahoo.com/college-football/live/college-football-transfer-portal-live-updates-oregon-state-qb-braden-atkinson-to-enter-portal-after-ocs-departure-to-miami-005306497.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Oregon State's Atkinson entering transfer portal",
-          "url": "https://www.thescore.com/ncaaf/news/3687572/oregon-states-atkinson-entering-transfer-portal",
-          "source": "theScore"
-        },
-        {
-          "title": "UCLA basketball gives five-star 2029 recruit JJ Crawford an offer",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/ucla-basketball-gives-five-star-152923099.html",
-          "source": "Yahoo Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "jalen duren",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Fri, 18 Dec 2026 16:50:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvWipNIUAJhF35leqocOnHlsN5qX7IHrBTD9Dmp4GKNFM3Ku1Cw2HozxOrD_s",
-      "news": [
-        {
-          "title": "Pistons' Jalen Duren late scratch vs. Cavs due to hamstring tightness",
-          "url": "https://www.detroitnews.com/story/sports/nba/pistons/2026/12/18/pistons-jalen-duren-late-scratch-vs-cavs-due-to-hamstring-tightness/93303327007/",
-          "source": "The Detroit News"
-        },
-        {
-          "title": "Why did Jalen Duren leave game early in injury return for Pistons?",
-          "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/16/jalen-duren-injury-update-detroit-pistons/93272443007/",
-          "source": "Detroit Free Press"
-        },
-        {
-          "title": "Jalen Duren scratched at the last minute for Pistons-Cavaliers matchup",
-          "url": "https://www.mlive.com/pistons/2026/12/jalen-duren-scratched-at-the-last-minute-for-pistons-cavaliers-matchup.html",
-          "source": "MLive.com"
-        }
-      ]
-    },
-    {
-      "keyword": "tiger bachmeier",
+      "keyword": "super bowl 2026",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Fri, 18 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfbUZU9elN9TsYm_D9k8GZzZ_ave2d47mLKb147EUKRUUi6c2mIuritpLs_Bg",
+      "pub_date": "Sat, 19 Dec 2026 16:40:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDSE0tCmn_Md8DBN0wbh2gRuDdRlmjOwjPZw0dt-3XybkD9-Yjpo13hRCLrVs",
       "news": [
         {
-          "title": "FOOTBALL-NCAA/",
-          "url": "https://tulsaworld.com/image_c272fab8-2aca-5418-a5e2-91e43efd7a47.html",
-          "source": "Tulsa World"
+          "title": "2026 NFL Playoffs: QBs most likely to win their first Super Bowl title",
+          "url": "https://nflspinzone.com/2026-nfl-playoffs-qbs-most-likely-to-win-their-first-super-bowl-title",
+          "source": "NFL Spin Zone"
+        }
+      ]
+    },
+    {
+      "keyword": "luther burden",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Sat, 19 Dec 2026 16:40:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKI31Ce3Xdh2XCoTpPbj_Vkl09bE874FbWfSLtkyEu3Z0rCQ35h1pvS2skKYs",
+      "news": [
+        {
+          "title": "Bears vs Bills Anytime Touchdown Scorer Predictions: Week 15",
+          "url": "https://www.covers.com/nfl/bears-vs-bills-anytime-touchdown-picks-week-15-2026",
+          "source": "Covers.com"
         },
         {
-          "title": "OVERLOOKED: Bear Bachmeier is the BYU Cougars Key WEAPON to Beat Indiana in College Football Playoff",
-          "url": "https://www.wbir.com/video/sports/locked-on/lo-utah/byu-cougars-show/overlooked-bear-bachmeier-is-the-byu-cougars-key-weapon-to-beat-indiana-in-college-football-playoff/535-4f55d84f-3a64-4e03-8d9e-777d2ea677e5",
-          "source": "WBIR"
+          "title": "Fantasy Football Start or Sit Week 15: Monangai, Burden, Odunze, Williams, Swift",
+          "url": "https://www.si.com/nfl/bears/onsi/fantasy-football-start-sit-week-15-monangai-burden-odunze-williams-swift",
+          "source": "Sports Illustrated"
         },
         {
-          "title": "OVERLOOKED: Bear Bachmeier is the BYU Cougars Key WEAPON to Beat Indiana in College Football Playoff",
-          "url": "https://www.fox61.com/video/sports/locked-on/lo-utah/byu-cougars-show/overlooked-bear-bachmeier-is-the-byu-cougars-key-weapon-to-beat-indiana-in-college-football-playoff/535-4f55d84f-3a64-4e03-8d9e-777d2ea677e5",
-          "source": "fox61.com"
+          "title": "Who Should I Start for Week 15? Rome Odunze, Kalif Raymond, Kyle Monangai, D'Andre Swift, DJ Moore, Khalil Shakir, Luther Burden III, Keon Coleman, James Cook III",
+          "url": "https://www.rotoballer.com/who-should-i-start-for-week-15-rome-odunze-kalif-raymond-kyle-monangai-dandre-swift-dj-moore-khalil-shakir-luther-burden-iii-keon-coleman-james-cook-iii-2/2026011",
+          "source": "RotoBaller"
+        }
+      ]
+    },
+    {
+      "keyword": "explosión",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Sat, 19 Dec 2026 16:40:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQK9VpizPJSq67hAe1BLQ7MRW8kemkdz4itdGv76BcIhwot4manVlP5YkVk0E",
+      "news": [
+        {
+          "title": "Serbia busca ayuda internacional para investigar explosiones en fábrica de explosivos",
+          "url": "https://apnews.com/article/serbia-fabrica-explosion-investigacion-9dee89417acf27d5c18b2695d9c25f24",
+          "source": "AP News"
+        },
+        {
+          "title": "Estados Unidos cree que Rusia está detrás de la explosión mortal en una fábrica de municiones en Serbia",
+          "url": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
+          "source": "EL PAÍS"
+        },
+        {
+          "title": "La Inteligencia de EEUU atribuye a agentes rusos las devastadoras explosiones en una fábrica militar en Serbia",
+          "url": "https://www.infobae.com/america/mundo/2026/12/19/la-inteligencia-de-eeuu-atribuye-a-agentes-rusos-las-devastadoras-explosiones-en-una-fabrica-militar-en-serbia/",
+          "source": "Infobae"
         }
       ]
     }
