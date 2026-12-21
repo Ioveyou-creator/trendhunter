@@ -1,237 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-20T01:02:50+00:00",
+  "fetched_at": "2026-12-21T01:17:51+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "zach charbonnet",
+      "keyword": "raiders nfl standings",
+      "traffic": 200000,
+      "traffic_label": "200000+",
+      "pub_date": "Sun, 20 Dec 2026 16:40:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm7NPeIbGooTnJtsOoi6fI_bakEpHQs2gta-ohai-J0pcE1vkQc_x1dypfxcc",
+      "news": [
+        {
+          "title": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+          "source": "ESPN"
+        },
+        {
+          "title": "Fantasy Football Week 15 Booms and Busts: Panthers offense is the gift that keeps on giving",
+          "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-week-15-booms-and-busts-panthers-offense-is-the-gift-that-keeps-on-giving-004237108.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "2026 NFL season, Week 15: What We Learned from Sunday's games",
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games",
+          "source": "NFL.com"
+        }
+      ]
+    },
+    {
+      "keyword": "nfl standings cowboys",
       "traffic": 20000,
       "traffic_label": "20000+",
-      "pub_date": "Sat, 19 Dec 2026 16:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH_mjkrOyE93qSNsm3ZH6Mgiu5W_4CDhEjPJBwFDKcQNuCRh6jpw7j6VKD0wc",
+      "pub_date": "Sun, 20 Dec 2026 16:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCuGUaJE89rCjdNGpiC5_YtkD2WU-6OdsC9CZPPQFTlNQ7bspfZ4PUuLBJ6YQ",
       "news": [
         {
-          "title": "Zach Charbonnet & Jarran Reed Active For Seahawks’ Week 15 Game at Philadelphia",
-          "url": "https://www.seahawks.com/news/zach-charbonnet-jarran-reed-active-for-seahawks-week-15-game-at-philadelphia",
-          "source": "Seattle Seahawks"
+          "title": "Where the Cowboys stand in the NFC East and Wild Card race right now",
+          "url": "https://www.bloggingtheboys.com/dallas-cowboys-nfl-playoffs/230856/nfl-playoff-picture-nfc-east-standings-wild-card-chances",
+          "source": "Blogging The Boys"
         },
         {
-          "title": "Zach Charbonnet ruled out due to a concussion",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-ruled-out-due-to-a-concussion",
-          "source": "NBC Sports"
+          "title": "How the Cowboys can be eliminated from playoff contention in Week 15",
+          "url": "https://sports.yahoo.com/nfl/articles/cowboys-eliminated-playoff-contention-week-170000366.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Seahawks to get one starter back, lose another for Eagles game",
-          "url": "https://www.seattletimes.com/sports/seahawks/seahawks-to-get-abe-lucas-back-vs-eagles-demarcus-lawrence-ruled-out/",
-          "source": "The Seattle Times"
+          "title": "Dak Prescott keeping focus on beating the Rams with playoff chances on the line",
+          "url": "https://www.dallascowboys.com/news/dak-prescott-keeping-focus-on-beating-the-rams-with-playoff-chances-on-the-line",
+          "source": "Dallas Cowboys | Official Site of the Dallas Cowboys"
         }
       ]
     },
     {
-      "keyword": "christmas storm forecast",
+      "keyword": "nfl standings rams",
       "traffic": 10000,
       "traffic_label": "10000+",
-      "pub_date": "Sat, 19 Dec 2026 16:20:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8RfMJ7y9ssxeairdsVEkZL_WgtiwC4ygOedtJPFaL-_Fd-yGNHgKUBAl0xBA",
+      "pub_date": "Sun, 20 Dec 2026 16:40:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtnXI3dtwJv-ZwlwLDwGYB9dnTWrX5m7M4Nf8i9fxJvCN4x1CWAaNQ4z31mFQ",
       "news": [
         {
-          "title": "A massive storm is due to hit the eastern U.S. on biggest Christmas travel day",
-          "url": "https://www.yahoo.com/news/weather-news/article/a-massive-storm-is-due-to-hit-the-eastern-us-on-biggest-christmas-travel-day-215409090.html",
-          "source": "Yahoo"
+          "title": "Rams Playoff Scenarios: 2-Game Slide Ends Against Dallas and 2 Games Against Seahawks Remain",
+          "url": "https://sports.yahoo.com/nfl/articles/rams-playoff-scenarios-2-game-002358100.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Powerful Christmas week storm threatens travel across 35 states with heavy rain, severe weather or snow",
-          "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
-          "source": "FOX Weather"
+          "title": "Where are the Rams in the NFC Wild Card standings after Week 15?",
+          "url": "https://www.turfshowtimes.com/los-angeles-rams-nfl-playoffs/157814/rams-playoff-picture-updating-nfc-wild-card-standings-week-15",
+          "source": "Turf Show Times"
         },
         {
-          "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
-          "source": "NPR"
+          "title": "Can the Rams still make the playoffs? Week 15 playoff picture for LA",
+          "url": "https://www.usatoday.com/story/sports/nfl/rams/2026/12/20/rams-nfl-playoff-picture-week-15/93322241007/",
+          "source": "USA Today"
         }
       ]
     },
     {
-      "keyword": "joe milton injury",
+      "keyword": "lions schedule",
+      "traffic": 5000,
+      "traffic_label": "5000+",
+      "pub_date": "Sun, 20 Dec 2026 16:40:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7e6VBuJp-gDuP-sdWa7OxQenkcPGUPzQjJyO9fF5cJMomUoTGWF5JoF6ph6k",
+      "news": [
+        {
+          "title": "Lions inactives as Detroit is down two running backs vs Vikings",
+          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/20/detroit-lions-inactives-minnesota-vikings/93324048007/",
+          "source": "Detroit Free Press"
+        },
+        {
+          "title": "INACTIVES: Lions at Vikings",
+          "url": "https://www.detroitlions.com/news/inactives-lions-at-vikings-vaki-pacheco-miller",
+          "source": "Detroit Lions"
+        },
+        {
+          "title": "Lions rookie Keith Abney active against Vikings",
+          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/20/lions-vikings-inactives-rookie-keith-abney-active/93325457007/",
+          "source": "The Detroit News"
+        }
+      ]
+    },
+    {
+      "keyword": "netflix thriller streaming charts",
       "traffic": 2000,
       "traffic_label": "2000+",
-      "pub_date": "Sat, 19 Dec 2026 16:30:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIojCp6CuuhOCoC7BocZVFaBrpVwFJvr9tyqBJZIFd2YMhiT7Wzr1UamAjleU",
+      "pub_date": "Sun, 20 Dec 2026 16:40:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbqZM3MyPHvK8LSlHG4nAC7w0srbhphUXCeCbqzUjelSviNEnGudCloT05vEc",
       "news": [
         {
-          "title": "Joe Milton injury update as Eagles QB hurts leg vs Seahawks",
-          "url": "https://www.usatoday.com/story/sports/nfl/eagles/2026/12/19/joe-milton-injury-update-eagles-qb/93275588007/",
-          "source": "USA Today"
+          "title": "Netflix's (Very) R-Rated 8-Part Thriller Remains One of the Biggest Shows on Streaming",
+          "url": "https://movieweb.com/the-body-netflix-nielsen-ratings-december-2026/",
+          "source": "MovieWeb"
         },
         {
-          "title": "Zach Charbonnet to locker room in 4th quarter",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/zach-charbonnet-to-locker-room-in-4th-quarter",
-          "source": "NBC Sports"
+          "title": "Netflix drama series ‘The Body’ draws protests",
+          "url": "https://www.osvnews.com/netflix-drama-series-the-body-draws-protests/",
+          "source": "OSV News"
         },
         {
-          "title": "Joe Milton Injured, Latest News on Eagles QB's Ankle After Being Carted Off vs. Seahawks",
-          "url": "https://bleacherreport.com/articles/25547103-joe-milton-injured-latest-news-eagles-qbs-ankle-after-being-carted-vs-seahawks",
-          "source": "Bleacher Report"
+          "title": "A century before Netflix’s ‘The Body,’ Pentecostal women were among serpent handling’s fiercest defenders, even as church leaders turned against it",
+          "url": "https://theconversation.com/a-century-before-netflixs-the-body-pentecostal-women-were-among-serpent-handlings-fiercest-defenders-even-as-church-leaders-turned-against-it-298693",
+          "source": "The Conversation"
         }
       ]
     },
     {
-      "keyword": "jesse palmer",
+      "keyword": "denver broncos schedule",
       "traffic": 1000,
       "traffic_label": "1000+",
-      "pub_date": "Sat, 19 Dec 2026 16:30:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR45pk-SsE5TUebfXeYP_KjxB6MJpNLfkGPHJvI4Cth-NStx2ZhDTYAWtvqaEU",
+      "pub_date": "Sun, 20 Dec 2026 17:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0-tgoaEo_Sq2duAsDnYs2lWsJ8aF_1dKDcpGVEHJqakLMgU32Su_dhJHpseg",
       "news": [
         {
-          "title": "Ex-Giants QB says Bears star Caleb Williams 'can win a Super Bowl'",
-          "url": "https://sports.yahoo.com/nfl/articles/ex-giants-qb-says-bears-181820210.html",
+          "title": "Broncos announce inactive players for Week 15 game vs. Raiders",
+          "url": "https://www.denverbroncos.com/news/broncos-announce-inactive-players-for-week-15-game-vs-raiders",
+          "source": "Denver Broncos"
+        },
+        {
+          "title": "Broncos vs. Raiders practice participation report: Friday",
+          "url": "https://www.milehighreport.com/denver-broncos-injuries/196184/broncos-vs-raiders-injury-report-week-15",
+          "source": "Mile High Report"
+        },
+        {
+          "title": "Broncos won't have Jonathon Cooper against Raiders – Denver Sports",
+          "url": "https://denversports.com/nfl/denver-broncos/broncos-cooper-raiders",
+          "source": "Denver Sports 104.3 The Fan"
+        }
+      ]
+    },
+    {
+      "keyword": "nbc",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Sun, 20 Dec 2026 17:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTamiQ1rx__MgpeHpBuwQWp0RcKpDTEK7Co5hXQHvSrHzPdo77NE-WhvJF0IbE",
+      "news": [
+        {
+          "title": "The Cosby Show’s Legacy and NBC’s 100th Anniversary",
+          "url": "https://www.nationalreview.com/article/before-the-charges-against-cosby-his-show-was-great-for-nbc-and-american-culture",
+          "source": "National Review"
+        },
+        {
+          "title": "‘NBC100’ tactfully crops out Bill Cosby while still honoring ‘The Cosby Show’",
+          "url": "https://ew.com/nbc100-tactfully-crops-out-bill-cosby-honoring-the-cosby-show-12367274",
+          "source": "Entertainment Weekly"
+        },
+        {
+          "title": "NBC Omits Bill Cosby From 100th Anniversary Tribute Photo",
+          "url": "https://cwibc.co.id/en/nbc-cosby-anniversary-tribute-photo",
+          "source": "cwibc.co.id"
+        }
+      ]
+    },
+    {
+      "keyword": "andrej stojaković",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Sun, 20 Dec 2026 17:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIpVp9yZYuZpRBffVZZlFE9BOkErfTBjLaHjvKdbQD9m4FYTTF978j8kkulUE",
+      "news": [
+        {
+          "title": "No. 1 Illinois Star Andrej Stojakovic Reportedly Returns to Practice",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-1-illinois-star-andrej-173504700.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Ex-Giants QB says Bears star Caleb Williams 'can win a Super Bowl'",
-          "url": "https://www.bnd.com/sports/article318640771.html",
-          "source": "Belleville News-Democrat"
+          "title": "Illinois basketball's Jason Jakstys electrified State Farm Center with a slam made for the NBA dunk contest",
+          "url": "https://writingillini.com/illinois-basketball-s-jason-jakstys-electrified-state-farm-center-with-a-slam-made-for-the-nba-dunk-contest",
+          "source": "Writing Illini"
         },
         {
-          "title": "AKC National Championship Dog Show 2026 Results, Winners and Top Photos, Videos",
-          "url": "https://bleacherreport.com/articles/25545047-akc-national-championship-dog-show-2026-results-winners-and-top-photos-videos",
-          "source": "Bleacher Report"
+          "title": "Illinois’ Andrej Stojakovic injury update a good sign for Missouri Braggin’ Rights showdown",
+          "url": "https://clutchpoints.com/ncaa-basketball/illinois-basketball-news-andrej-stojakovic-injury-update-good-sign-missouri-braggin-rights-showdown",
+          "source": "ClutchPoints"
         }
       ]
     },
     {
-      "keyword": "milton eagles",
+      "keyword": "top 5 news",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Sat, 19 Dec 2026 16:30:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMof9s5_rZt9YbT4Kkja3FEjo-BUet81jblKCHgJtYRTDZmBay3Xbs-rvb0Js",
+      "pub_date": "Sun, 20 Dec 2026 17:00:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQipsoMl5ou4jfBWwQFskbt_A0Up4QV6k6PHzYoJ8ILp36UcwPky9EwzOl7-y0",
       "news": [
         {
-          "title": "Class 6A: Thomas County Central 79, Milton 38",
-          "url": "https://www.gpb.org/blogs/gpb-sports-blog/2026/12/16/class-6a-thomas-county-central-79-milton-38",
-          "source": "Georgia Public Broadcasting"
+          "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+          "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+          "source": "CNBC"
         },
         {
-          "title": "Thomas County Central tops Milton in 6A GHSA state championship",
-          "url": "https://www.ajc.com/sports/2026/12/thomas-county-central-state-championship/",
-          "source": "The Atlanta Journal-Constitution"
+          "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/copper-extends-rebound-as-rally-in-tech-stocks-bolsters-demand",
+          "source": "Bloomberg.com"
         },
         {
-          "title": "Championship pedigree and elite talent collide as Milton and Thomas County Central meet inside The Benz",
-          "url": "https://www.on3.com/rivals/news/championship-pedigree-and-elite-talent-collide-as-milton-and-thomas-county-central-meet-inside-the-benz/",
-          "source": "On3"
+          "title": "Morgan Stanley forecasts a modest copper rebound in 2027, below 2026 highs",
+          "url": "https://superpowerdaily.com/posts/morgan-stanley-forecasts-a-modest-copper-rebound-in-2027-below-2026-highs",
+          "source": "Superpower Daily"
         }
       ]
     },
     {
-      "keyword": "nfl standings 2026",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sat, 19 Dec 2026 16:30:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQw6aJe2NQKUocsdWfF3hnjilfCeBhqjC3YQRLnOwBL2JN2wi46psY6dCOfgHY",
-      "news": [
-        {
-          "title": "Playoff-clinching scenarios for Week 15 of 2026 NFL season",
-          "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-15-2026-nfl-season",
-          "source": "NFL.com"
-        },
-        {
-          "title": "AFC Playoff Picture: Can the Broncos or Jaguars Catch the Bills in the No. 1 Seed Race?",
-          "url": "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-broncos-jaguars-002056808.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
-          "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
-          "source": "ESPN"
-        }
-      ]
-    },
-    {
-      "keyword": "jalen hurts injury",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sat, 19 Dec 2026 16:30:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEaWvMrqoxEpyhbuwj381D8HqmoW2m6Gze3GwaTibJ6Lu0JtCwgUPfPRiqaqg",
-      "news": [
-        {
-          "title": "Jalen Hurts Reportedly Begins 'Light Workouts' After Returning to Eagles amid Blood Clot Recovery",
-          "url": "https://bleacherreport.com/articles/25546437-jalen-hurts-reportedly-begins-light-workouts-after-returning-eagles-amid-blood-clot-recovery",
-          "source": "Bleacher Report"
-        },
-        {
-          "title": "QB CHAOS: Jalen Hurts IS DONE with Philadelphia Eagles & Dak Prescott TRADE TALKS for Dallas Cowboys",
-          "url": "https://www.wthr.com/video/sports/locked-on/lo-national/locked-on-nfl/qb-chaos-jalen-hurts-is-done-with-philadelphia-eagles-dak-prescott-trade-talks-for-dallas-cowboys/535-5dfeefa7-85f6-489c-b981-0c211dd007af",
-          "source": "WTHR"
-        },
-        {
-          "title": "Jalen Hurts has reportedly been back in the Eagles’ weight room",
-          "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193842/jalen-hurts-has-reportedly-been-back-in-the-eagles-weight-room",
-          "source": "Bleeding Green Nation"
-        }
-      ]
-    },
-    {
-      "keyword": "super bowl 2026",
+      "keyword": "jon favreau",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Sat, 19 Dec 2026 16:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDSE0tCmn_Md8DBN0wbh2gRuDdRlmjOwjPZw0dt-3XybkD9-Yjpo13hRCLrVs",
+      "pub_date": "Sun, 20 Dec 2026 17:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsIEowg9eefVRdgycktUizC44gfygrDg0tLQAUaUMVWjlk-cagOw_3mCKbi4E",
       "news": [
         {
-          "title": "2026 NFL Playoffs: QBs most likely to win their first Super Bowl title",
-          "url": "https://nflspinzone.com/2026-nfl-playoffs-qbs-most-likely-to-win-their-first-super-bowl-title",
-          "source": "NFL Spin Zone"
-        }
-      ]
-    },
-    {
-      "keyword": "luther burden",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sat, 19 Dec 2026 16:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKI31Ce3Xdh2XCoTpPbj_Vkl09bE874FbWfSLtkyEu3Z0rCQ35h1pvS2skKYs",
-      "news": [
-        {
-          "title": "Bears vs Bills Anytime Touchdown Scorer Predictions: Week 15",
-          "url": "https://www.covers.com/nfl/bears-vs-bills-anytime-touchdown-picks-week-15-2026",
-          "source": "Covers.com"
+          "title": "Jon Favreau Celebrates ‘Iron Man’ Costar Robert Downey Jr.’s ‘Deep Sense of Humility’",
+          "url": "https://people.com/robert-downey-jr-humility-celebrated-by-jon-favreau-12390947",
+          "source": "People.com"
         },
         {
-          "title": "Fantasy Football Start or Sit Week 15: Monangai, Burden, Odunze, Williams, Swift",
-          "url": "https://www.si.com/nfl/bears/onsi/fantasy-football-start-sit-week-15-monangai-burden-odunze-williams-swift",
-          "source": "Sports Illustrated"
+          "title": "‘He’s Gorgeous’: Robert Downey Jr. Shouts out Rarely Seen Son Indio at Walk of Fame Ceremony",
+          "url": "https://www.today.com/parents/dads/robert-downey-jr-son-indio-rare-appearance-walk-of-fame-rcna615174",
+          "source": "TODAY.com"
         },
         {
-          "title": "Who Should I Start for Week 15? Rome Odunze, Kalif Raymond, Kyle Monangai, D'Andre Swift, DJ Moore, Khalil Shakir, Luther Burden III, Keon Coleman, James Cook III",
-          "url": "https://www.rotoballer.com/who-should-i-start-for-week-15-rome-odunze-kalif-raymond-kyle-monangai-dandre-swift-dj-moore-khalil-shakir-luther-burden-iii-keon-coleman-james-cook-iii-2/2026011",
-          "source": "RotoBaller"
-        }
-      ]
-    },
-    {
-      "keyword": "explosión",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sat, 19 Dec 2026 16:40:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQK9VpizPJSq67hAe1BLQ7MRW8kemkdz4itdGv76BcIhwot4manVlP5YkVk0E",
-      "news": [
-        {
-          "title": "Serbia busca ayuda internacional para investigar explosiones en fábrica de explosivos",
-          "url": "https://apnews.com/article/serbia-fabrica-explosion-investigacion-9dee89417acf27d5c18b2695d9c25f24",
-          "source": "AP News"
-        },
-        {
-          "title": "Estados Unidos cree que Rusia está detrás de la explosión mortal en una fábrica de municiones en Serbia",
-          "url": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
-          "source": "EL PAÍS"
-        },
-        {
-          "title": "La Inteligencia de EEUU atribuye a agentes rusos las devastadoras explosiones en una fábrica militar en Serbia",
-          "url": "https://www.infobae.com/america/mundo/2026/12/19/la-inteligencia-de-eeuu-atribuye-a-agentes-rusos-las-devastadoras-explosiones-en-una-fabrica-militar-en-serbia/",
-          "source": "Infobae"
+          "title": "Robert Downey Jr. Shares Rare Details About Son Indio, 33, at First Public Appearance Together in 4 Years",
+          "url": "https://www.eonline.com/news/1438864/robert-downey-jr-son-indio-falconer-downey-at-hollywood-walk-of-fame-pic",
+          "source": "E! News"
         }
       ]
     }

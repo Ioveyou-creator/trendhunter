@@ -1,76 +1,33 @@
 {
-  "generated_at": "2026-12-20T01:13:44+00:00",
+  "generated_at": "2026-12-21T01:28:45+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-20T01:02:50+00:00"
+      "fetched_at": "2026-12-21T01:17:51+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
       "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
-      "fetched_at": "2026-12-20T01:13:44+00:00"
+      "fetched_at": "2026-12-21T01:28:45+00:00"
     },
     "events": {
       "ok": true,
       "count": 2,
       "error": null,
-      "fetched_at": "2026-12-20T01:13:44+00:00"
+      "fetched_at": "2026-12-21T01:28:45+00:00"
     }
   },
   "candidates": [
-    {
-      "title": "christmas storm forecast",
-      "query": "christmas storm forecast",
-      "category": "trend",
-      "score": 53,
-      "reasons": [
-        "미국 검색 급상승 10000+",
-        "다가오는 이벤트와 연결: Christmas (D-5)"
-      ],
-      "sources": [
-        "google_trends"
-      ],
-      "evidence": [
-        {
-          "source": "google_trends",
-          "text": "christmas storm forecast (10000+)",
-          "url": ""
-        },
-        {
-          "source": "news",
-          "text": "A massive storm is due to hit the eastern U.S. on biggest Christmas travel day",
-          "url": "https://www.yahoo.com/news/weather-news/article/a-massive-storm-is-due-to-hit-the-eastern-us-on-biggest-christmas-travel-day-215409090.html"
-        },
-        {
-          "source": "news",
-          "text": "Powerful Christmas week storm threatens travel across 35 states with heavy rain, severe weather or snow",
-          "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow"
-        }
-      ],
-      "id": "f314a077a3",
-      "category_label": "검색 급상승",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=christmas+storm+forecast&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=christmas+storm+forecast",
-        "naver": "https://search.shopping.naver.com/search/all?query=christmas+storm+forecast"
-      },
-      "trend": {
-        "status": "new",
-        "prev_rank": null,
-        "rank_change": 0,
-        "streak": 1
-      }
-    },
     {
       "title": "Valentine's Day",
       "query": "valentines gift",
       "category": "season",
       "score": 41,
       "reasons": [
-        "이벤트 D-56 (2027-02-14), 준비 예정"
+        "이벤트 D-55 (2027-02-14), 준비 예정"
       ],
       "sources": [
         "events"
@@ -84,7 +41,7 @@
       ],
       "event": {
         "date": "2027-02-14",
-        "days_left": 56,
+        "days_left": 55,
         "prep_by": "2027-01-24",
         "status": "upcoming"
       },
@@ -97,39 +54,32 @@
       },
       "trend": {
         "status": "same",
-        "prev_rank": 1,
-        "rank_change": -1,
-        "streak": 5
+        "prev_rank": 2,
+        "rank_change": 1,
+        "streak": 6
       }
     },
     {
       "title": "Christmas",
       "query": "christmas gift",
       "category": "season",
-      "score": 30,
+      "score": 20,
       "reasons": [
-        "이벤트 D-5 (2026-12-25), 배송 시간 부족",
-        "다른 소스에서 1건 언급"
+        "이벤트 D-4 (2026-12-25), 배송 시간 부족"
       ],
       "sources": [
-        "events",
-        "google_trends"
+        "events"
       ],
       "evidence": [
         {
           "source": "events",
           "text": "미국 USPS 국제우편 연말 마감이 빨라서 여유 있게 준비",
           "url": ""
-        },
-        {
-          "source": "google_trends",
-          "text": "christmas storm forecast",
-          "url": ""
         }
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 5,
+        "days_left": 4,
         "prep_by": "2026-11-25",
         "status": "too_late"
       },
@@ -142,9 +92,9 @@
       },
       "trend": {
         "status": "same",
-        "prev_rank": 4,
+        "prev_rank": 3,
         "rank_change": 1,
-        "streak": 5
+        "streak": 6
       }
     }
   ],
@@ -153,7 +103,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 5,
+      "days_left": 4,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "too_late",
@@ -172,7 +122,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 56,
+      "days_left": 55,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -189,107 +139,109 @@
   ],
   "other_trends": [
     {
-      "keyword": "zach charbonnet",
+      "keyword": "raiders nfl standings",
+      "traffic_label": "200000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=raiders+nfl+standings&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=raiders+nfl+standings",
+        "naver": "https://search.shopping.naver.com/search/all?query=raiders+nfl+standings"
+      }
+    },
+    {
+      "keyword": "nfl standings cowboys",
       "traffic_label": "20000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=zach+charbonnet&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=zach+charbonnet",
-        "naver": "https://search.shopping.naver.com/search/all?query=zach+charbonnet"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nfl+standings+cowboys&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nfl+standings+cowboys",
+        "naver": "https://search.shopping.naver.com/search/all?query=nfl+standings+cowboys"
       }
     },
     {
-      "keyword": "joe milton injury",
+      "keyword": "nfl standings rams",
+      "traffic_label": "10000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nfl+standings+rams&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nfl+standings+rams",
+        "naver": "https://search.shopping.naver.com/search/all?query=nfl+standings+rams"
+      }
+    },
+    {
+      "keyword": "lions schedule",
+      "traffic_label": "5000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=lions+schedule&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=lions+schedule",
+        "naver": "https://search.shopping.naver.com/search/all?query=lions+schedule"
+      }
+    },
+    {
+      "keyword": "netflix thriller streaming charts",
       "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=joe+milton+injury&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=joe+milton+injury",
-        "naver": "https://search.shopping.naver.com/search/all?query=joe+milton+injury"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=netflix+thriller+streaming+charts&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=netflix+thriller+streaming+charts",
+        "naver": "https://search.shopping.naver.com/search/all?query=netflix+thriller+streaming+charts"
       }
     },
     {
-      "keyword": "jesse palmer",
+      "keyword": "denver broncos schedule",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jesse+palmer&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jesse+palmer",
-        "naver": "https://search.shopping.naver.com/search/all?query=jesse+palmer"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=denver+broncos+schedule&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=denver+broncos+schedule",
+        "naver": "https://search.shopping.naver.com/search/all?query=denver+broncos+schedule"
       }
     },
     {
-      "keyword": "milton eagles",
+      "keyword": "nbc",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=milton+eagles&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=milton+eagles",
-        "naver": "https://search.shopping.naver.com/search/all?query=milton+eagles"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nbc&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nbc",
+        "naver": "https://search.shopping.naver.com/search/all?query=nbc"
       }
     },
     {
-      "keyword": "nfl standings 2026",
+      "keyword": "andrej stojaković",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nfl+standings+2026&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nfl+standings+2026",
-        "naver": "https://search.shopping.naver.com/search/all?query=nfl+standings+2026"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=andrej+stojakovi%C4%87&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=andrej+stojakovi%C4%87",
+        "naver": "https://search.shopping.naver.com/search/all?query=andrej+stojakovi%C4%87"
       }
     },
     {
-      "keyword": "jalen hurts injury",
+      "keyword": "top 5 news",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jalen+hurts+injury&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jalen+hurts+injury",
-        "naver": "https://search.shopping.naver.com/search/all?query=jalen+hurts+injury"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=top+5+news&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=top+5+news",
+        "naver": "https://search.shopping.naver.com/search/all?query=top+5+news"
       }
     },
     {
-      "keyword": "super bowl 2026",
+      "keyword": "jon favreau",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=super+bowl+2026&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=super+bowl+2026",
-        "naver": "https://search.shopping.naver.com/search/all?query=super+bowl+2026"
-      }
-    },
-    {
-      "keyword": "luther burden",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=luther+burden&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=luther+burden",
-        "naver": "https://search.shopping.naver.com/search/all?query=luther+burden"
-      }
-    },
-    {
-      "keyword": "explosión",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=explosi%C3%B3n&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=explosi%C3%B3n",
-        "naver": "https://search.shopping.naver.com/search/all?query=explosi%C3%B3n"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jon+favreau&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jon+favreau",
+        "naver": "https://search.shopping.naver.com/search/all?query=jon+favreau"
       }
     }
   ],
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "dropped": [
     {
-      "id": "70174c0a78",
-      "title": "dazn",
-      "query": "dazn",
-      "score": 37,
-      "rank": 2
-    },
-    {
-      "id": "24408ce3f0",
-      "title": "florida",
-      "query": "florida",
-      "score": 37,
-      "rank": 3
+      "id": "f314a077a3",
+      "title": "christmas storm forecast",
+      "query": "christmas storm forecast",
+      "score": 53,
+      "rank": 1
     }
   ],
   "history": {
-    "date": "2026-12-20",
-    "previous_date": "2026-12-19",
-    "new_count": 1
+    "date": "2026-12-21",
+    "previous_date": "2026-12-20",
+    "new_count": 0
   }
 }
