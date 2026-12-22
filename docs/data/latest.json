@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-21T01:28:45+00:00",
+  "generated_at": "2026-12-22T03:31:43+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-21T01:17:51+00:00"
+      "fetched_at": "2026-12-22T03:21:19+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
-      "fetched_at": "2026-12-21T01:28:45+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 429, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
+      "fetched_at": "2026-12-22T03:31:43+00:00"
     },
     "events": {
       "ok": true,
       "count": 2,
       "error": null,
-      "fetched_at": "2026-12-21T01:28:45+00:00"
+      "fetched_at": "2026-12-22T03:31:43+00:00"
     }
   },
   "candidates": [
@@ -25,9 +25,9 @@
       "title": "Valentine's Day",
       "query": "valentines gift",
       "category": "season",
-      "score": 41,
+      "score": 42,
       "reasons": [
-        "이벤트 D-55 (2027-02-14), 준비 예정"
+        "이벤트 D-54 (2027-02-14), 준비 예정"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2027-02-14",
-        "days_left": 55,
+        "days_left": 54,
         "prep_by": "2027-01-24",
         "status": "upcoming"
       },
@@ -54,9 +54,9 @@
       },
       "trend": {
         "status": "same",
-        "prev_rank": 2,
-        "rank_change": 1,
-        "streak": 6
+        "prev_rank": 1,
+        "rank_change": 0,
+        "streak": 7
       }
     },
     {
@@ -65,7 +65,7 @@
       "category": "season",
       "score": 20,
       "reasons": [
-        "이벤트 D-4 (2026-12-25), 배송 시간 부족"
+        "이벤트 D-3 (2026-12-25), 배송 시간 부족"
       ],
       "sources": [
         "events"
@@ -79,7 +79,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 4,
+        "days_left": 3,
         "prep_by": "2026-11-25",
         "status": "too_late"
       },
@@ -92,9 +92,9 @@
       },
       "trend": {
         "status": "same",
-        "prev_rank": 3,
-        "rank_change": 1,
-        "streak": 6
+        "prev_rank": 2,
+        "rank_change": 0,
+        "streak": 7
       }
     }
   ],
@@ -103,7 +103,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 4,
+      "days_left": 3,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "too_late",
@@ -122,7 +122,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 55,
+      "days_left": 54,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -139,109 +139,101 @@
   ],
   "other_trends": [
     {
-      "keyword": "raiders nfl standings",
-      "traffic_label": "200000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=raiders+nfl+standings&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=raiders+nfl+standings",
-        "naver": "https://search.shopping.naver.com/search/all?query=raiders+nfl+standings"
-      }
-    },
-    {
-      "keyword": "nfl standings cowboys",
-      "traffic_label": "20000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nfl+standings+cowboys&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nfl+standings+cowboys",
-        "naver": "https://search.shopping.naver.com/search/all?query=nfl+standings+cowboys"
-      }
-    },
-    {
-      "keyword": "nfl standings rams",
-      "traffic_label": "10000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nfl+standings+rams&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nfl+standings+rams",
-        "naver": "https://search.shopping.naver.com/search/all?query=nfl+standings+rams"
-      }
-    },
-    {
-      "keyword": "lions schedule",
+      "keyword": "nuggets vs clippers",
       "traffic_label": "5000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=lions+schedule&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=lions+schedule",
-        "naver": "https://search.shopping.naver.com/search/all?query=lions+schedule"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nuggets+vs+clippers&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nuggets+vs+clippers",
+        "naver": "https://search.shopping.naver.com/search/all?query=nuggets+vs+clippers"
       }
     },
     {
-      "keyword": "netflix thriller streaming charts",
+      "keyword": "ja morant",
       "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=netflix+thriller+streaming+charts&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=netflix+thriller+streaming+charts",
-        "naver": "https://search.shopping.naver.com/search/all?query=netflix+thriller+streaming+charts"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ja+morant&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ja+morant",
+        "naver": "https://search.shopping.naver.com/search/all?query=ja+morant"
       }
     },
     {
-      "keyword": "denver broncos schedule",
+      "keyword": "fred warner",
+      "traffic_label": "2000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=fred+warner&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=fred+warner",
+        "naver": "https://search.shopping.naver.com/search/all?query=fred+warner"
+      }
+    },
+    {
+      "keyword": "eric bieniemy",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=denver+broncos+schedule&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=denver+broncos+schedule",
-        "naver": "https://search.shopping.naver.com/search/all?query=denver+broncos+schedule"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=eric+bieniemy&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=eric+bieniemy",
+        "naver": "https://search.shopping.naver.com/search/all?query=eric+bieniemy"
       }
     },
     {
-      "keyword": "nbc",
+      "keyword": "boomer esiason",
+      "traffic_label": "1000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=boomer+esiason&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=boomer+esiason",
+        "naver": "https://search.shopping.naver.com/search/all?query=boomer+esiason"
+      }
+    },
+    {
+      "keyword": "norman powell",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nbc&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nbc",
-        "naver": "https://search.shopping.naver.com/search/all?query=nbc"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=norman+powell&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=norman+powell",
+        "naver": "https://search.shopping.naver.com/search/all?query=norman+powell"
       }
     },
     {
-      "keyword": "andrej stojaković",
+      "keyword": "devin booker",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=andrej+stojakovi%C4%87&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=andrej+stojakovi%C4%87",
-        "naver": "https://search.shopping.naver.com/search/all?query=andrej+stojakovi%C4%87"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=devin+booker&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=devin+booker",
+        "naver": "https://search.shopping.naver.com/search/all?query=devin+booker"
       }
     },
     {
-      "keyword": "top 5 news",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=top+5+news&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=top+5+news",
-        "naver": "https://search.shopping.naver.com/search/all?query=top+5+news"
-      }
-    },
-    {
-      "keyword": "jon favreau",
+      "keyword": "candice bergen",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jon+favreau&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jon+favreau",
-        "naver": "https://search.shopping.naver.com/search/all?query=jon+favreau"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=candice+bergen&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=candice+bergen",
+        "naver": "https://search.shopping.naver.com/search/all?query=candice+bergen"
+      }
+    },
+    {
+      "keyword": "kenya wade",
+      "traffic_label": "200+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=kenya+wade&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=kenya+wade",
+        "naver": "https://search.shopping.naver.com/search/all?query=kenya+wade"
+      }
+    },
+    {
+      "keyword": "unaccustomed earth netflix",
+      "traffic_label": "200+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=unaccustomed+earth+netflix&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=unaccustomed+earth+netflix",
+        "naver": "https://search.shopping.naver.com/search/all?query=unaccustomed+earth+netflix"
       }
     }
   ],
-  "date": "2026-12-21",
-  "dropped": [
-    {
-      "id": "f314a077a3",
-      "title": "christmas storm forecast",
-      "query": "christmas storm forecast",
-      "score": 53,
-      "rank": 1
-    }
-  ],
+  "date": "2026-12-22",
+  "dropped": [],
   "history": {
-    "date": "2026-12-21",
-    "previous_date": "2026-12-20",
+    "date": "2026-12-22",
+    "previous_date": "2026-12-21",
     "new_count": 0
   }
 }

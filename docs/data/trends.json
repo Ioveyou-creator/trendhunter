@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-21T01:17:51+00:00",
+  "fetched_at": "2026-12-22T03:21:19+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "raiders nfl standings",
-      "traffic": 200000,
-      "traffic_label": "200000+",
-      "pub_date": "Sun, 20 Dec 2026 16:40:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm7NPeIbGooTnJtsOoi6fI_bakEpHQs2gta-ohai-J0pcE1vkQc_x1dypfxcc",
+      "keyword": "nuggets vs clippers",
+      "traffic": 5000,
+      "traffic_label": "5000+",
+      "pub_date": "Mon, 21 Dec 2026 18:40:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn_i2UcSwVbShHgjvowtrNSuDpy4ZeZ9a-ZbNPu_YMoWBWsTaokOz-9jQWESA",
       "news": [
         {
-          "title": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
-          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+          "title": "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
+          "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
           "source": "ESPN"
         },
         {
-          "title": "Fantasy Football Week 15 Booms and Busts: Panthers offense is the gift that keeps on giving",
-          "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-week-15-booms-and-busts-panthers-offense-is-the-gift-that-keeps-on-giving-004237108.html",
+          "title": "Clippers Injury Report vs. Nuggets: Aaron Gordon to Debut for Short-Handed LA",
+          "url": "https://sports.yahoo.com/nba/articles/clippers-injury-report-vs-nuggets-223749779.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "2026 NFL season, Week 15: What We Learned from Sunday's games",
-          "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games",
-          "source": "NFL.com"
+          "title": "The Nuggets Made the Trade Nikola Jokic Needed",
+          "url": "https://www.theringer.com/2026/12/17/nba/aaron-gordon-trade-denver-nuggets-nikola-jokic-los-angeles-clippers",
+          "source": "The Ringer"
         }
       ]
     },
     {
-      "keyword": "nfl standings cowboys",
-      "traffic": 20000,
-      "traffic_label": "20000+",
-      "pub_date": "Sun, 20 Dec 2026 16:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCuGUaJE89rCjdNGpiC5_YtkD2WU-6OdsC9CZPPQFTlNQ7bspfZ4PUuLBJ6YQ",
-      "news": [
-        {
-          "title": "Where the Cowboys stand in the NFC East and Wild Card race right now",
-          "url": "https://www.bloggingtheboys.com/dallas-cowboys-nfl-playoffs/230856/nfl-playoff-picture-nfc-east-standings-wild-card-chances",
-          "source": "Blogging The Boys"
-        },
-        {
-          "title": "How the Cowboys can be eliminated from playoff contention in Week 15",
-          "url": "https://sports.yahoo.com/nfl/articles/cowboys-eliminated-playoff-contention-week-170000366.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Dak Prescott keeping focus on beating the Rams with playoff chances on the line",
-          "url": "https://www.dallascowboys.com/news/dak-prescott-keeping-focus-on-beating-the-rams-with-playoff-chances-on-the-line",
-          "source": "Dallas Cowboys | Official Site of the Dallas Cowboys"
-        }
-      ]
-    },
-    {
-      "keyword": "nfl standings rams",
-      "traffic": 10000,
-      "traffic_label": "10000+",
-      "pub_date": "Sun, 20 Dec 2026 16:40:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtnXI3dtwJv-ZwlwLDwGYB9dnTWrX5m7M4Nf8i9fxJvCN4x1CWAaNQ4z31mFQ",
-      "news": [
-        {
-          "title": "Rams Playoff Scenarios: 2-Game Slide Ends Against Dallas and 2 Games Against Seahawks Remain",
-          "url": "https://sports.yahoo.com/nfl/articles/rams-playoff-scenarios-2-game-002358100.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Where are the Rams in the NFC Wild Card standings after Week 15?",
-          "url": "https://www.turfshowtimes.com/los-angeles-rams-nfl-playoffs/157814/rams-playoff-picture-updating-nfc-wild-card-standings-week-15",
-          "source": "Turf Show Times"
-        },
-        {
-          "title": "Can the Rams still make the playoffs? Week 15 playoff picture for LA",
-          "url": "https://www.usatoday.com/story/sports/nfl/rams/2026/12/20/rams-nfl-playoff-picture-week-15/93322241007/",
-          "source": "USA Today"
-        }
-      ]
-    },
-    {
-      "keyword": "lions schedule",
-      "traffic": 5000,
-      "traffic_label": "5000+",
-      "pub_date": "Sun, 20 Dec 2026 16:40:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7e6VBuJp-gDuP-sdWa7OxQenkcPGUPzQjJyO9fF5cJMomUoTGWF5JoF6ph6k",
-      "news": [
-        {
-          "title": "Lions inactives as Detroit is down two running backs vs Vikings",
-          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/20/detroit-lions-inactives-minnesota-vikings/93324048007/",
-          "source": "Detroit Free Press"
-        },
-        {
-          "title": "INACTIVES: Lions at Vikings",
-          "url": "https://www.detroitlions.com/news/inactives-lions-at-vikings-vaki-pacheco-miller",
-          "source": "Detroit Lions"
-        },
-        {
-          "title": "Lions rookie Keith Abney active against Vikings",
-          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/20/lions-vikings-inactives-rookie-keith-abney-active/93325457007/",
-          "source": "The Detroit News"
-        }
-      ]
-    },
-    {
-      "keyword": "netflix thriller streaming charts",
+      "keyword": "ja morant",
       "traffic": 2000,
       "traffic_label": "2000+",
-      "pub_date": "Sun, 20 Dec 2026 16:40:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbqZM3MyPHvK8LSlHG4nAC7w0srbhphUXCeCbqzUjelSviNEnGudCloT05vEc",
+      "pub_date": "Mon, 21 Dec 2026 18:40:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGVD2NzOrxxBkF9SbQf5hTbym6HwkyhlkzhVsXNIpXuk_WpyC74Rod_oaMooI",
       "news": [
         {
-          "title": "Netflix's (Very) R-Rated 8-Part Thriller Remains One of the Biggest Shows on Streaming",
-          "url": "https://movieweb.com/the-body-netflix-nielsen-ratings-december-2026/",
-          "source": "MovieWeb"
+          "title": "Ja Morant Injured, Latest Updates on Blazers Star After Exiting vs. Nets",
+          "url": "https://bleacherreport.com/articles/25548125-ja-morant-injured-latest-updates-blazers-star-after-exiting-vs-nets",
+          "source": "Bleacher Report"
         },
         {
-          "title": "Netflix drama series ‘The Body’ draws protests",
-          "url": "https://www.osvnews.com/netflix-drama-series-the-body-draws-protests/",
-          "source": "OSV News"
+          "title": "T.J. McConnell (hamstring) downgraded to out",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-21/t-j-mcconnell-hamstring-downgraded-to-out",
+          "source": "NBC Sports"
         },
         {
-          "title": "A century before Netflix’s ‘The Body,’ Pentecostal women were among serpent handling’s fiercest defenders, even as church leaders turned against it",
-          "url": "https://theconversation.com/a-century-before-netflixs-the-body-pentecostal-women-were-among-serpent-handlings-fiercest-defenders-even-as-church-leaders-turned-against-it-298693",
-          "source": "The Conversation"
+          "title": "Morant, Williams Exit Early Versus Nets With Injuries",
+          "url": "https://www.blazersedge.com/trail-blazers-news/120097/portland-trail-blazers-ja-morant-robert-williams-nba-injury-news-brooklyn-nets-update",
+          "source": "Blazer's Edge"
         }
       ]
     },
     {
-      "keyword": "denver broncos schedule",
+      "keyword": "fred warner",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Mon, 21 Dec 2026 18:40:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNpEuSxEiujj_MMrPjH6P9Sl8mO7PNvXobB8R81sT8C1mVN0nqmt7ecj8FeKk",
+      "news": [
+        {
+          "title": "49ers vs. Chiefs odds: Patrick Mahomes is a home underdog against the Niners",
+          "url": "https://www.ninersnation.com/san-francisco-49ers-odds/167534/49ers-vs-chiefs-odds-week-16-opening-lines-point-spread-total",
+          "source": "Niners Nation"
+        },
+        {
+          "title": "49ers vs. Chiefs betting line is shocking given recent history",
+          "url": "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/21/nfl-betting-lines-49ers-chiefs-opening-point-spread/93328925007/",
+          "source": "Niners Wire"
+        },
+        {
+          "title": "49ers’ Fred Warner on visiting Chiefs: ‘We’re ready for this moment’",
+          "url": "https://www.mercurynews.com/2026/12/21/49ers-fred-warner-on-visiting-chiefs-were-ready-for-this-moment/",
+          "source": "The Mercury News"
+        }
+      ]
+    },
+    {
+      "keyword": "eric bieniemy",
       "traffic": 1000,
       "traffic_label": "1000+",
-      "pub_date": "Sun, 20 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0-tgoaEo_Sq2duAsDnYs2lWsJ8aF_1dKDcpGVEHJqakLMgU32Su_dhJHpseg",
+      "pub_date": "Mon, 21 Dec 2026 19:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT63bI0diDmyMA4gTEiOPt0bgLAeB2lAdRPnNmmbeqjg6AGNrDcqfiXTIXisMs",
       "news": [
         {
-          "title": "Broncos announce inactive players for Week 15 game vs. Raiders",
-          "url": "https://www.denverbroncos.com/news/broncos-announce-inactive-players-for-week-15-game-vs-raiders",
-          "source": "Denver Broncos"
+          "title": "Chiefs’ Eric Bieniemy says Travis Kelce must show ‘captain behavior’ after sideline incident - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7873722/2026/12/18/chiefs-travis-kelce-sideline-outburst-bieniemy-reid/",
+          "source": "The New York Times"
         },
         {
-          "title": "Broncos vs. Raiders practice participation report: Friday",
-          "url": "https://www.milehighreport.com/denver-broncos-injuries/196184/broncos-vs-raiders-injury-report-week-15",
-          "source": "Mile High Report"
-        },
-        {
-          "title": "Broncos won't have Jonathon Cooper against Raiders – Denver Sports",
-          "url": "https://denversports.com/nfl/denver-broncos/broncos-cooper-raiders",
-          "source": "Denver Sports 104.3 The Fan"
-        }
-      ]
-    },
-    {
-      "keyword": "nbc",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sun, 20 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTamiQ1rx__MgpeHpBuwQWp0RcKpDTEK7Co5hXQHvSrHzPdo77NE-WhvJF0IbE",
-      "news": [
-        {
-          "title": "The Cosby Show’s Legacy and NBC’s 100th Anniversary",
-          "url": "https://www.nationalreview.com/article/before-the-charges-against-cosby-his-show-was-great-for-nbc-and-american-culture",
-          "source": "National Review"
-        },
-        {
-          "title": "‘NBC100’ tactfully crops out Bill Cosby while still honoring ‘The Cosby Show’",
-          "url": "https://ew.com/nbc100-tactfully-crops-out-bill-cosby-honoring-the-cosby-show-12367274",
-          "source": "Entertainment Weekly"
-        },
-        {
-          "title": "NBC Omits Bill Cosby From 100th Anniversary Tribute Photo",
-          "url": "https://cwibc.co.id/en/nbc-cosby-anniversary-tribute-photo",
-          "source": "cwibc.co.id"
-        }
-      ]
-    },
-    {
-      "keyword": "andrej stojaković",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sun, 20 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIpVp9yZYuZpRBffVZZlFE9BOkErfTBjLaHjvKdbQD9m4FYTTF978j8kkulUE",
-      "news": [
-        {
-          "title": "No. 1 Illinois Star Andrej Stojakovic Reportedly Returns to Practice",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-1-illinois-star-andrej-173504700.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Illinois basketball's Jason Jakstys electrified State Farm Center with a slam made for the NBA dunk contest",
-          "url": "https://writingillini.com/illinois-basketball-s-jason-jakstys-electrified-state-farm-center-with-a-slam-made-for-the-nba-dunk-contest",
-          "source": "Writing Illini"
-        },
-        {
-          "title": "Illinois’ Andrej Stojakovic injury update a good sign for Missouri Braggin’ Rights showdown",
-          "url": "https://clutchpoints.com/ncaa-basketball/illinois-basketball-news-andrej-stojakovic-injury-update-good-sign-missouri-braggin-rights-showdown",
-          "source": "ClutchPoints"
-        }
-      ]
-    },
-    {
-      "keyword": "top 5 news",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sun, 20 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQipsoMl5ou4jfBWwQFskbt_A0Up4QV6k6PHzYoJ8ILp36UcwPky9EwzOl7-y0",
-      "news": [
-        {
-          "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-          "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
-          "source": "CNBC"
-        },
-        {
-          "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/copper-extends-rebound-as-rally-in-tech-stocks-bolsters-demand",
-          "source": "Bloomberg.com"
-        },
-        {
-          "title": "Morgan Stanley forecasts a modest copper rebound in 2027, below 2026 highs",
-          "url": "https://superpowerdaily.com/posts/morgan-stanley-forecasts-a-modest-copper-rebound-in-2027-below-2026-highs",
-          "source": "Superpower Daily"
-        }
-      ]
-    },
-    {
-      "keyword": "jon favreau",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Sun, 20 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsIEowg9eefVRdgycktUizC44gfygrDg0tLQAUaUMVWjlk-cagOw_3mCKbi4E",
-      "news": [
-        {
-          "title": "Jon Favreau Celebrates ‘Iron Man’ Costar Robert Downey Jr.’s ‘Deep Sense of Humility’",
-          "url": "https://people.com/robert-downey-jr-humility-celebrated-by-jon-favreau-12390947",
+          "title": "Chiefs Coach Eric Bieniemy on Where He and Travis Kelce Stand After Star Tight End’s Fiery Outburst",
+          "url": "https://people.com/chiefs-eric-bieniemy-addresses-travis-kelce-outburst-12393479",
           "source": "People.com"
         },
         {
-          "title": "‘He’s Gorgeous’: Robert Downey Jr. Shouts out Rarely Seen Son Indio at Walk of Fame Ceremony",
-          "url": "https://www.today.com/parents/dads/robert-downey-jr-son-indio-rare-appearance-walk-of-fame-rcna615174",
-          "source": "TODAY.com"
+          "title": "Travis Kelce erupts at Andy Reid, coaches on sideline during Chiefs loss to Bengals",
+          "url": "https://www.cbssports.com/nfl/news/travis-kelce-erupts-andy-reid-coaches-chiefs-vs-bengals/",
+          "source": "CBS Sports"
+        }
+      ]
+    },
+    {
+      "keyword": "boomer esiason",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Mon, 21 Dec 2026 19:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLY79glBwwuH138Qf29C3Q2j-z8KisPbI4zkRiJzGv8vJl9JHNnLPLAkWMyOU",
+      "news": [
+        {
+          "title": "Boomer Esiason sees something different with Kayvon Thibodeaux since explosive feud",
+          "url": "https://nypost.com/2026/12/21/sports/boomer-esiason-sees-something-different-with-kayvon-thibodeaux-since-explosive-feud/",
+          "source": "New York Post"
         },
         {
-          "title": "Robert Downey Jr. Shares Rare Details About Son Indio, 33, at First Public Appearance Together in 4 Years",
-          "url": "https://www.eonline.com/news/1438864/robert-downey-jr-son-indio-falconer-downey-at-hollywood-walk-of-fame-pic",
-          "source": "E! News"
+          "title": "Ryan Clark Connects Kayvon Thibodeaux's Sack on Shedeur Sanders to Boomer Esiason Feud",
+          "url": "https://www.profootballnetwork.com/ryan-clark-connects-kayvon-thibodeaux-sack-shedeur-sanders-boomer-esiason-feud/",
+          "source": "Pro Football Network"
+        },
+        {
+          "title": "‘He Had His Moment’ — Boomer Esiason Changes Tune About Kayvon Thibodeaux After Giants LB’s ‘Huge Play’ on Shedeur Sanders",
+          "url": "https://sports.yahoo.com/nfl/articles/had-moment-boomer-esiason-changes-190142911.html",
+          "source": "Yahoo Sports"
+        }
+      ]
+    },
+    {
+      "keyword": "norman powell",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Mon, 21 Dec 2026 18:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNs99Rc73-CZAo-LwzQxpxl_PzaQ7dDCZfB6r8KB5-nm3eRGauMtZSqcOmvts",
+      "news": [
+        {
+          "title": "Bulls Sending the Right Message (For Now) as Trade Rumors Begin to Soar",
+          "url": "https://sports.yahoo.com/nba/articles/bulls-sending-message-now-trade-221052075.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Lakers, Knicks get bad news on mutual trade target",
+          "url": "https://basketnews.com/news-261659-lakers-knicks-get-bad-news-on-mutual-trade-target.html",
+          "source": "BasketNews.com"
+        },
+        {
+          "title": "Bulls' Tiago Splitter Talks All the Jalen Smith Trade Chatter (And He's Got Jokes)",
+          "url": "https://www.si.com/nba/bulls/onsi/bulls-tiago-splitter-talks-all-the-jalen-smith-trade-chatter-and-he-s-got-jokes-20",
+          "source": "Sports Illustrated"
+        }
+      ]
+    },
+    {
+      "keyword": "devin booker",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Mon, 21 Dec 2026 18:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqo0oH_KrJzfco7L-lrdAy0vO7fKBl9Kl2Bt0CmDQKay51ZWE-TJ4rMPl-TZE",
+      "news": [
+        {
+          "title": "Devin Booker had a week worthy of Player of the Week",
+          "url": "https://sports.yahoo.com/nba/articles/devin-booker-had-week-worthy-221547864.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "The Solar Report, Week 9: The Suns are finally making basketball sense",
+          "url": "https://www.brightsideofthesun.com/phoenix-suns-weekly/115903/solar-report-week-nine-devin-booker-dejounte-murray-roster-cohesion-four-game-winning-streak",
+          "source": "Bright Side Of The Sun"
+        },
+        {
+          "title": "Suns Week 9 Breakdown: Booker Scores 142 Across Four Wins",
+          "url": "https://www.newsbreak.com/stadium-rant-1733948/5083241724237-suns-week-9-breakdown-booker-scores-142-across-four-wins",
+          "source": "NewsBreak: Local News & Alerts"
+        }
+      ]
+    },
+    {
+      "keyword": "candice bergen",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Mon, 21 Dec 2026 19:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz52yR3V9zufIx-mdXTuowKbdoGrl_gTLvhMhajEDSwKgQQPLwxAsWi54EHfU",
+      "news": [
+        {
+          "title": "Candice Bergen Bids Farewell to Her Central Park-Facing Home",
+          "url": "https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Candice Bergen Puts Manhattan Apartment Under Contract",
+          "url": "https://cwibc.co.id/en/bergen-manhattan-apartment-sale",
+          "source": "cwibc.co.id"
+        },
+        {
+          "title": "Candice Bergen Finds Buyer for Fifth Avenue Apartment",
+          "url": "https://www.limapagi.id/en/candice-bergen-fifth-avenue-apartment",
+          "source": "Limapagi"
+        }
+      ]
+    },
+    {
+      "keyword": "kenya wade",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Mon, 21 Dec 2026 18:50:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRa22svPb4AwRdhGJebgsxAoWcbZAlLQ2XA0XfmiqhXkJr9s6inysUT4CFYNT4",
+      "news": [
+        {
+          "title": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
+          "url": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
+          "source": "Fox News"
+        },
+        {
+          "title": "Newly elected lawmaker from Louisville arrested on failure to appear warrant",
+          "url": "https://www.wlky.com/article/louisville-representative-arrested-warrant-kenya-wade/74751280",
+          "source": "WLKY"
+        },
+        {
+          "title": "New Kentucky representative arrested weeks before taking office",
+          "url": "https://www.courier-journal.com/story/news/politics/elections/2026/12/19/kentucky-representative-kenya-wade-arrested/93312266007/",
+          "source": "The Courier-Journal"
+        }
+      ]
+    },
+    {
+      "keyword": "unaccustomed earth netflix",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Mon, 21 Dec 2026 18:50:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJLt7DE2Okn9-Mop0RwvFz9BU-W81kPct67MAtFpoydYfxz0tf35HydOe263s",
+      "news": [
+        {
+          "title": "'Unaccustomed Earth' Review: Freida Pinto, Sarayu Blue Netflix Drama",
+          "url": "https://www.hollywoodreporter.com/tv/tv-reviews/unaccustomed-earth-review-freida-pinto-sarayu-blue-netflix-1236775775/",
+          "source": "The Hollywood Reporter"
+        },
+        {
+          "title": "Netflix’s New 8-Part #1 Bestselling Book Adaptation With Strong RT Score Is Instantly A Global Streaming Hit",
+          "url": "https://screenrant.com/unaccustomed-earth-netflix-streaming-success-december-2026/",
+          "source": "ScreenRant"
+        },
+        {
+          "title": "Unaccustomed Earth Ending Explained: Where Do Parul and Amit Go from Here?",
+          "url": "https://www.netflix.com/tudum/articles/unaccustomed-earth-ending-explained",
+          "source": "Netflix"
         }
       ]
     }
