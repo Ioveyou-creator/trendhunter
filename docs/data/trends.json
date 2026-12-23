@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-22T03:21:19+00:00",
+  "fetched_at": "2026-12-23T02:27:33+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "nuggets vs clippers",
+      "keyword": "cnn",
       "traffic": 5000,
       "traffic_label": "5000+",
-      "pub_date": "Mon, 21 Dec 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn_i2UcSwVbShHgjvowtrNSuDpy4ZeZ9a-ZbNPu_YMoWBWsTaokOz-9jQWESA",
+      "pub_date": "Tue, 22 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRWtCBUFVDjy_HrLY2ELGRMvGqhxqP-DNv4HuT8V1TEYhnaSm28xQWQsRPagk",
       "news": [
         {
-          "title": "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-          "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
-          "source": "ESPN"
+          "title": "CNN Renews ‘Have I Got News For You’ With Expanded Sixth Season",
+          "url": "https://variety.com/2026/tv/news/cnn-have-i-got-news-for-you-renews-expanded-sixth-season-1236982432/",
+          "source": "Variety"
         },
         {
-          "title": "Clippers Injury Report vs. Nuggets: Aaron Gordon to Debut for Short-Handed LA",
-          "url": "https://sports.yahoo.com/nba/articles/clippers-injury-report-vs-nuggets-223749779.html",
-          "source": "Yahoo Sports"
+          "title": "Superman DCU Star’s Popular TV Show Renewed for New Season With 20 More Episodes",
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/superman-dcu-star-popular-tv-224934067.html",
+          "source": "Yahoo"
         },
         {
-          "title": "The Nuggets Made the Trade Nikola Jokic Needed",
-          "url": "https://www.theringer.com/2026/12/17/nba/aaron-gordon-trade-denver-nuggets-nikola-jokic-los-angeles-clippers",
-          "source": "The Ringer"
+          "title": "CNN Renews ‘Have I Got News For You’ For Sixth Season",
+          "url": "https://deadline.com/2026/12/cnn-renews-have-i-got-news-for-you-1237256776/",
+          "source": "Deadline"
         }
       ]
     },
     {
-      "keyword": "ja morant",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Mon, 21 Dec 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGVD2NzOrxxBkF9SbQf5hTbym6HwkyhlkzhVsXNIpXuk_WpyC74Rod_oaMooI",
+      "keyword": "celebrity deaths 2026",
+      "traffic": 5000,
+      "traffic_label": "5000+",
+      "pub_date": "Tue, 22 Dec 2026 17:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQYzhD6KO4gYUXDOxlCEWaKa4ZFt_RzZilh_Ln_oT8WunTExQuUeNOQEeiGJA",
       "news": [
         {
-          "title": "Ja Morant Injured, Latest Updates on Blazers Star After Exiting vs. Nets",
-          "url": "https://bleacherreport.com/articles/25548125-ja-morant-injured-latest-updates-blazers-star-after-exiting-vs-nets",
-          "source": "Bleacher Report"
+          "title": "In Memoriam: Stars We Lost in 2026",
+          "url": "https://www.imdb.com/best-of/stars-we-lost-in-2026/ls4154313445/mediaviewer/rm285356032/",
+          "source": "IMDb"
         },
         {
-          "title": "T.J. McConnell (hamstring) downgraded to out",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-21/t-j-mcconnell-hamstring-downgraded-to-out",
-          "source": "NBC Sports"
+          "title": "Notable deaths of 2026",
+          "url": "https://www.reuters.com/obituary/notable-deaths-2026-2026-12-18/",
+          "source": "Reuters"
         },
         {
-          "title": "Morant, Williams Exit Early Versus Nets With Injuries",
-          "url": "https://www.blazersedge.com/trail-blazers-news/120097/portland-trail-blazers-ja-morant-robert-williams-nba-injury-news-brooklyn-nets-update",
-          "source": "Blazer's Edge"
+          "title": "Art-World Giants We Lost in 2026",
+          "url": "https://hyperallergic.com/art-world-giants-we-lost-in-2026/",
+          "source": "Hyperallergic"
         }
       ]
     },
     {
-      "keyword": "fred warner",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Mon, 21 Dec 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNpEuSxEiujj_MMrPjH6P9Sl8mO7PNvXobB8R81sT8C1mVN0nqmt7ecj8FeKk",
-      "news": [
-        {
-          "title": "49ers vs. Chiefs odds: Patrick Mahomes is a home underdog against the Niners",
-          "url": "https://www.ninersnation.com/san-francisco-49ers-odds/167534/49ers-vs-chiefs-odds-week-16-opening-lines-point-spread-total",
-          "source": "Niners Nation"
-        },
-        {
-          "title": "49ers vs. Chiefs betting line is shocking given recent history",
-          "url": "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/21/nfl-betting-lines-49ers-chiefs-opening-point-spread/93328925007/",
-          "source": "Niners Wire"
-        },
-        {
-          "title": "49ers’ Fred Warner on visiting Chiefs: ‘We’re ready for this moment’",
-          "url": "https://www.mercurynews.com/2026/12/21/49ers-fred-warner-on-visiting-chiefs-were-ready-for-this-moment/",
-          "source": "The Mercury News"
-        }
-      ]
-    },
-    {
-      "keyword": "eric bieniemy",
+      "keyword": "john wayne",
       "traffic": 1000,
       "traffic_label": "1000+",
-      "pub_date": "Mon, 21 Dec 2026 19:00:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT63bI0diDmyMA4gTEiOPt0bgLAeB2lAdRPnNmmbeqjg6AGNrDcqfiXTIXisMs",
+      "pub_date": "Tue, 22 Dec 2026 18:00:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4vfvy-K6f9l5BM5s9QuL6CnKDtzvIXrfXH2CWfhBeQrLCXClZ-QkU6UMFncY",
       "news": [
         {
-          "title": "Chiefs’ Eric Bieniemy says Travis Kelce must show ‘captain behavior’ after sideline incident - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7873722/2026/12/18/chiefs-travis-kelce-sideline-outburst-bieniemy-reid/",
-          "source": "The New York Times"
+          "title": "‘The Betsy’: The unlikely Hollywood casting choice that saw Laurence Olivier succeed John Wayne",
+          "url": "https://faroutmagazine.co.uk/the-unlikely-hollywood-casting-choice-that-saw-laurence-olivier-succeed-john-wayne/",
+          "source": "Far Out Magazine"
         },
         {
-          "title": "Chiefs Coach Eric Bieniemy on Where He and Travis Kelce Stand After Star Tight End’s Fiery Outburst",
-          "url": "https://people.com/chiefs-eric-bieniemy-addresses-travis-kelce-outburst-12393479",
+          "title": "16 Years Ago Today, a Western Remake Outdid a John Wayne Classic",
+          "url": "https://www.mensjournal.com/news/16-years-ago-today-a-western-remake-outdid-a-john-wayne-classic",
+          "source": "Men's Journal"
+        },
+        {
+          "title": "Matt Damon’s 110-Minute Western Masterpiece Is Perfect From Start to Finish",
+          "url": "https://collider.com/matt-damon-true-grit-streaming-free-pluto-tv-december-2026/",
+          "source": "Collider"
+        }
+      ]
+    },
+    {
+      "keyword": "sam elliott",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Tue, 22 Dec 2026 18:00:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgwyO5ADN1zWtqPWW8KRZnloUGnDAyzyNs72E2TX-Olf8jGlew0k26wsHQqq4",
+      "news": [
+        {
+          "title": "Sam Elliott Played A Free Spirited Hippie On A Popular Workplace Sitcom",
+          "url": "https://www.imdb.com/news/ni66162145/?ref_=nwc_art_perm",
+          "source": "IMDb"
+        },
+        {
+          "title": "In 1969, Sam Elliott Didn’t Dare Speak to Katharine Ross. Today, They’ve Been Married for 42 Years",
+          "url": "https://graziamagazine.com/us/articles/in-1969-sam-elliott-didnt-dare-speak-to-katharine-ross-today-theyve-been-married-for-42-years/",
+          "source": "graziamagazine.com"
+        },
+        {
+          "title": "Sam Elliott Played A Free Spirited Hippie On A Popular Workplace Sitcom",
+          "url": "https://www.tvline.com/2346951/sam-elliott-hippie-workplace-sitcom-parks-and-recreation/",
+          "source": "TVLine"
+        }
+      ]
+    },
+    {
+      "keyword": "tmz news",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Tue, 22 Dec 2026 18:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBlWjQ8wFfAN2bLP6gJWl7QKeE_Ryoq5OaQhGS2IH_OhiJFLy2qCuX4oKuIBk",
+      "news": [
+        {
+          "title": "Brandi Glanville Facing Eviction Days Before Christmas",
+          "url": "https://www.tmz.com/2026/12/22/brandi-glanville-facing-eviction-over-utility-payments/",
+          "source": "TMZ"
+        },
+        {
+          "title": "Brandi Glanville Allegedly Facing Eviction Over Unpaid Bills After Promoting GoFundMe",
+          "url": "https://theblast.com/904643/brandi-glanville-facing-eviction-unpaid/",
+          "source": "The Blast"
+        },
+        {
+          "title": "Brandi Glanville facing eviction from LA apartment days after saying she can't afford doctor's visit",
+          "url": "https://pagesix.com/2026/12/22/celebrity-news/brandi-glanville-facing-eviction-from-la-apartment-days-after-saying-she-cant-afford-doctors-visit/",
+          "source": "Page Six"
+        }
+      ]
+    },
+    {
+      "keyword": "smu basketball",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Tue, 22 Dec 2026 18:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg_cVmIo-j_x57aF8IbFtVrgaqa0nQcEBIscAqoWSsy4iDzXKT3Ae8sCST0Ac",
+      "news": [
+        {
+          "title": "Oklahoma vs SMU preview: Three keys for OU as BJ Edwards returns to Dallas",
+          "url": "https://247sports.com/college/oklahoma/article/oklahoma-smu-basketball-preview-three-keys-bj-edwards-return-294744347/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Oklahoma vs SMU Prediction, Pick, College Basketball Odds for Tuesday, Dec. 22",
+          "url": "https://www.actionnetwork.com/ncaab/oklahoma-sooners-vs-smu-mustangs-prediction-pick-odds-college-basketball-tuesday-december-22",
+          "source": "Action Network"
+        },
+        {
+          "title": "Surging SMU hosts Oklahoma in important Power 4 clash",
+          "url": "https://www.galvnews.com/news_reuters/sports/surging-smu-hosts-oklahoma-in-important-power-4-clash/article_6cd3cd18-b5b3-5a93-ac55-51d19ce865c4.html",
+          "source": "The Daily News | Texas' Oldest Newspaper"
+        }
+      ]
+    },
+    {
+      "keyword": "people magazine",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Tue, 22 Dec 2026 18:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_-xzZY8rQ5MTkdShPnNSY0UKG9nSelOREcodlAAvr5TFh8BQnZZ0BTKFgaR0",
+      "news": [
+        {
+          "title": "‘The Bachelor’ Alum Daisy Kent Marries Thor Herbst in a ‘Winter Fairy-Tale’ Wedding Full of ‘Holiday Magic’ (Exclusive)",
+          "url": "https://people.com/the-bachelor-alum-daisy-kent-marries-thor-herbst-exclusive-12392442",
           "source": "People.com"
         },
         {
-          "title": "Travis Kelce erupts at Andy Reid, coaches on sideline during Chiefs loss to Bengals",
-          "url": "https://www.cbssports.com/nfl/news/travis-kelce-erupts-andy-reid-coaches-chiefs-vs-bengals/",
-          "source": "CBS Sports"
+          "title": "Daisy Kent Marries Thor Herbst in Stunning Winter Wedding! See the Photos",
+          "url": "https://bachelornation.com/2026/12/21/daisy-kent-marries-thor-herbst-in-stunning-winter-wedding-see-the-photos/",
+          "source": "Bachelor Nation"
+        },
+        {
+          "title": "'The Bachelor's Daisy Kent Is Married to Thor Herbst: Details on Their Wedding",
+          "url": "https://www.tvinsider.com/swooon/1345211/the-bachelor-daisy-kent-married-thor-herbst-wedding-details/",
+          "source": "TV Insider"
         }
       ]
     },
     {
-      "keyword": "boomer esiason",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Mon, 21 Dec 2026 19:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLY79glBwwuH138Qf29C3Q2j-z8KisPbI4zkRiJzGv8vJl9JHNnLPLAkWMyOU",
-      "news": [
-        {
-          "title": "Boomer Esiason sees something different with Kayvon Thibodeaux since explosive feud",
-          "url": "https://nypost.com/2026/12/21/sports/boomer-esiason-sees-something-different-with-kayvon-thibodeaux-since-explosive-feud/",
-          "source": "New York Post"
-        },
-        {
-          "title": "Ryan Clark Connects Kayvon Thibodeaux's Sack on Shedeur Sanders to Boomer Esiason Feud",
-          "url": "https://www.profootballnetwork.com/ryan-clark-connects-kayvon-thibodeaux-sack-shedeur-sanders-boomer-esiason-feud/",
-          "source": "Pro Football Network"
-        },
-        {
-          "title": "‘He Had His Moment’ — Boomer Esiason Changes Tune About Kayvon Thibodeaux After Giants LB’s ‘Huge Play’ on Shedeur Sanders",
-          "url": "https://sports.yahoo.com/nfl/articles/had-moment-boomer-esiason-changes-190142911.html",
-          "source": "Yahoo Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "norman powell",
+      "keyword": "shai gilgeous-alexander",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Mon, 21 Dec 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNs99Rc73-CZAo-LwzQxpxl_PzaQ7dDCZfB6r8KB5-nm3eRGauMtZSqcOmvts",
+      "pub_date": "Tue, 22 Dec 2026 18:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyRuFOMw3gpx-s2B0ygdF7-tMmkg5ix2QLqEpaT4-gTINfw_0jH2b4DATe4sI",
       "news": [
         {
-          "title": "Bulls Sending the Right Message (For Now) as Trade Rumors Begin to Soar",
-          "url": "https://sports.yahoo.com/nba/articles/bulls-sending-message-now-trade-221052075.html",
+          "title": "Thunder 120-110 Hawks (Dec 20, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910154",
+          "source": "ESPN"
+        },
+        {
+          "title": "Quin Snyder Traces Hawks' Long Defensive Possessions to Thunder Offensive Rebounds",
+          "url": "https://sports.yahoo.com/nba/articles/quin-snyder-traces-hawks-long-005202158.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Lakers, Knicks get bad news on mutual trade target",
-          "url": "https://basketnews.com/news-261659-lakers-knicks-get-bad-news-on-mutual-trade-target.html",
-          "source": "BasketNews.com"
-        },
-        {
-          "title": "Bulls' Tiago Splitter Talks All the Jalen Smith Trade Chatter (And He's Got Jokes)",
-          "url": "https://www.si.com/nba/bulls/onsi/bulls-tiago-splitter-talks-all-the-jalen-smith-trade-chatter-and-he-s-got-jokes-20",
-          "source": "Sports Illustrated"
+          "title": "Slow-starting Hawks unable to mount comeback in loss to Thunder",
+          "url": "https://www.peachtreehoops.com/analysis/74275/slow-starting-hawks-atlanta-loss-oklahoma-thunder-kingston-flemings-nickeil-alexander-walker-video-analysis-quotes",
+          "source": "Peachtree Hoops"
         }
       ]
     },
     {
-      "keyword": "devin booker",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Mon, 21 Dec 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqo0oH_KrJzfco7L-lrdAy0vO7fKBl9Kl2Bt0CmDQKay51ZWE-TJ4rMPl-TZE",
-      "news": [
-        {
-          "title": "Devin Booker had a week worthy of Player of the Week",
-          "url": "https://sports.yahoo.com/nba/articles/devin-booker-had-week-worthy-221547864.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "The Solar Report, Week 9: The Suns are finally making basketball sense",
-          "url": "https://www.brightsideofthesun.com/phoenix-suns-weekly/115903/solar-report-week-nine-devin-booker-dejounte-murray-roster-cohesion-four-game-winning-streak",
-          "source": "Bright Side Of The Sun"
-        },
-        {
-          "title": "Suns Week 9 Breakdown: Booker Scores 142 Across Four Wins",
-          "url": "https://www.newsbreak.com/stadium-rant-1733948/5083241724237-suns-week-9-breakdown-booker-scores-142-across-four-wins",
-          "source": "NewsBreak: Local News & Alerts"
-        }
-      ]
-    },
-    {
-      "keyword": "candice bergen",
+      "keyword": "immanuel quickley",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Mon, 21 Dec 2026 19:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz52yR3V9zufIx-mdXTuowKbdoGrl_gTLvhMhajEDSwKgQQPLwxAsWi54EHfU",
+      "pub_date": "Tue, 22 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToxx_67gZGD6pgY9y_Uslhdh97WpMWDzRdLHATZgb7QN8B-5NXcX7zA9XgQEg",
       "news": [
         {
-          "title": "Candice Bergen Bids Farewell to Her Central Park-Facing Home",
-          "url": "https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html",
-          "source": "The New York Times"
+          "title": "NBA Picks & Predictions: Tuesday (12/22)",
+          "url": "https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-22-2026/",
+          "source": "BettingPros"
         },
         {
-          "title": "Candice Bergen Puts Manhattan Apartment Under Contract",
-          "url": "https://cwibc.co.id/en/bergen-manhattan-apartment-sale",
+          "title": "NBA Best Bets for Raptors vs Wizards, Pistons vs Thunder, More (Tuesday, Dec. 22)",
+          "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-thunder-vs-pistons-wizards-vs-raptors-more-tuesday-december-22",
+          "source": "Action Network"
+        },
+        {
+          "title": "NBA Matchups: December 21",
+          "url": "https://establishtherun.com/nba-matchups-december-21-2/",
+          "source": "Establish The Run"
+        }
+      ]
+    },
+    {
+      "keyword": "bill murray",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Tue, 22 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc8yff1i__rLSARa-qbUZC2CVMwQPNmqRqeoTRC1eImMLUodkWLsU4Bs4JQ9g",
+      "news": [
+        {
+          "title": "Rob Schneider Recalls Bill Murray's Hostility Toward SNL Cast",
+          "url": "https://demokratis.co.id/en/schneider-murray-snl-cast-hostility",
+          "source": "Demokratis.co.id"
+        },
+        {
+          "title": "Rob Schneider Recalls Bill Murray's Hostile SNL Visit",
+          "url": "https://cwibc.co.id/en/schneider-murray-snl-hostility",
           "source": "cwibc.co.id"
         },
         {
-          "title": "Candice Bergen Finds Buyer for Fifth Avenue Apartment",
-          "url": "https://www.limapagi.id/en/candice-bergen-fifth-avenue-apartment",
-          "source": "Limapagi"
-        }
-      ]
-    },
-    {
-      "keyword": "kenya wade",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Mon, 21 Dec 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRa22svPb4AwRdhGJebgsxAoWcbZAlLQ2XA0XfmiqhXkJr9s6inysUT4CFYNT4",
-      "news": [
-        {
-          "title": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
-          "url": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
-          "source": "Fox News"
-        },
-        {
-          "title": "Newly elected lawmaker from Louisville arrested on failure to appear warrant",
-          "url": "https://www.wlky.com/article/louisville-representative-arrested-warrant-kenya-wade/74751280",
-          "source": "WLKY"
-        },
-        {
-          "title": "New Kentucky representative arrested weeks before taking office",
-          "url": "https://www.courier-journal.com/story/news/politics/elections/2026/12/19/kentucky-representative-kenya-wade-arrested/93312266007/",
-          "source": "The Courier-Journal"
-        }
-      ]
-    },
-    {
-      "keyword": "unaccustomed earth netflix",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Mon, 21 Dec 2026 18:50:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJLt7DE2Okn9-Mop0RwvFz9BU-W81kPct67MAtFpoydYfxz0tf35HydOe263s",
-      "news": [
-        {
-          "title": "'Unaccustomed Earth' Review: Freida Pinto, Sarayu Blue Netflix Drama",
-          "url": "https://www.hollywoodreporter.com/tv/tv-reviews/unaccustomed-earth-review-freida-pinto-sarayu-blue-netflix-1236775775/",
-          "source": "The Hollywood Reporter"
-        },
-        {
-          "title": "Netflix’s New 8-Part #1 Bestselling Book Adaptation With Strong RT Score Is Instantly A Global Streaming Hit",
-          "url": "https://screenrant.com/unaccustomed-earth-netflix-streaming-success-december-2026/",
-          "source": "ScreenRant"
-        },
-        {
-          "title": "Unaccustomed Earth Ending Explained: Where Do Parul and Amit Go from Here?",
-          "url": "https://www.netflix.com/tudum/articles/unaccustomed-earth-ending-explained",
-          "source": "Netflix"
+          "title": "Rob Schneider Says Bill Murray Was Hostile to SNL Cast During 1993 Hosting",
+          "url": "https://gadget.qoo10.co.id/en/news/rob-schneider-bill-murray-hostility-snl-cast-1993/",
+          "source": "gadget.qoo10.co.id"
         }
       ]
     }

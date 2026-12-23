@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-22T03:31:43+00:00",
+  "generated_at": "2026-12-23T02:38:27+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-22T03:21:19+00:00"
+      "fetched_at": "2026-12-23T02:27:33+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 429, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
-      "fetched_at": "2026-12-22T03:31:43+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 429, r/NintendoSwitch: HTTP 404",
+      "fetched_at": "2026-12-23T02:38:27+00:00"
     },
     "events": {
       "ok": true,
       "count": 2,
       "error": null,
-      "fetched_at": "2026-12-22T03:31:43+00:00"
+      "fetched_at": "2026-12-23T02:38:27+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 42,
       "reasons": [
-        "이벤트 D-54 (2027-02-14), 준비 예정"
+        "이벤트 D-53 (2027-02-14), 준비 예정"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2027-02-14",
-        "days_left": 54,
+        "days_left": 53,
         "prep_by": "2027-01-24",
         "status": "upcoming"
       },
@@ -56,7 +56,50 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 7
+        "streak": 8
+      }
+    },
+    {
+      "title": "people magazine",
+      "query": "people magazine",
+      "category": "trend",
+      "score": 37,
+      "reasons": [
+        "미국 검색 급상승 500+",
+        "상품 신호: 한정판"
+      ],
+      "sources": [
+        "google_trends"
+      ],
+      "evidence": [
+        {
+          "source": "google_trends",
+          "text": "people magazine (500+)",
+          "url": ""
+        },
+        {
+          "source": "news",
+          "text": "‘The Bachelor’ Alum Daisy Kent Marries Thor Herbst in a ‘Winter Fairy-Tale’ Wedding Full of ‘Holiday Magic’ (Exclusive)",
+          "url": "https://people.com/the-bachelor-alum-daisy-kent-marries-thor-herbst-exclusive-12392442"
+        },
+        {
+          "source": "news",
+          "text": "Daisy Kent Marries Thor Herbst in Stunning Winter Wedding! See the Photos",
+          "url": "https://bachelornation.com/2026/12/21/daisy-kent-marries-thor-herbst-in-stunning-winter-wedding-see-the-photos/"
+        }
+      ],
+      "id": "b617e34e13",
+      "category_label": "검색 급상승",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=people+magazine&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=people+magazine",
+        "naver": "https://search.shopping.naver.com/search/all?query=people+magazine"
+      },
+      "trend": {
+        "status": "new",
+        "prev_rank": null,
+        "rank_change": 0,
+        "streak": 1
       }
     },
     {
@@ -65,7 +108,7 @@
       "category": "season",
       "score": 20,
       "reasons": [
-        "이벤트 D-3 (2026-12-25), 배송 시간 부족"
+        "이벤트 D-2 (2026-12-25), 배송 시간 부족"
       ],
       "sources": [
         "events"
@@ -79,7 +122,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 3,
+        "days_left": 2,
         "prep_by": "2026-11-25",
         "status": "too_late"
       },
@@ -93,8 +136,8 @@
       "trend": {
         "status": "same",
         "prev_rank": 2,
-        "rank_change": 0,
-        "streak": 7
+        "rank_change": -1,
+        "streak": 8
       }
     }
   ],
@@ -103,7 +146,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 3,
+      "days_left": 2,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "too_late",
@@ -122,7 +165,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 54,
+      "days_left": 53,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -139,101 +182,92 @@
   ],
   "other_trends": [
     {
-      "keyword": "nuggets vs clippers",
+      "keyword": "cnn",
       "traffic_label": "5000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nuggets+vs+clippers&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nuggets+vs+clippers",
-        "naver": "https://search.shopping.naver.com/search/all?query=nuggets+vs+clippers"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=cnn&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=cnn",
+        "naver": "https://search.shopping.naver.com/search/all?query=cnn"
       }
     },
     {
-      "keyword": "ja morant",
-      "traffic_label": "2000+",
+      "keyword": "celebrity deaths 2026",
+      "traffic_label": "5000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ja+morant&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ja+morant",
-        "naver": "https://search.shopping.naver.com/search/all?query=ja+morant"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=celebrity+deaths+2026&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=celebrity+deaths+2026",
+        "naver": "https://search.shopping.naver.com/search/all?query=celebrity+deaths+2026"
       }
     },
     {
-      "keyword": "fred warner",
-      "traffic_label": "2000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=fred+warner&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=fred+warner",
-        "naver": "https://search.shopping.naver.com/search/all?query=fred+warner"
-      }
-    },
-    {
-      "keyword": "eric bieniemy",
+      "keyword": "john wayne",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=eric+bieniemy&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=eric+bieniemy",
-        "naver": "https://search.shopping.naver.com/search/all?query=eric+bieniemy"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=john+wayne&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=john+wayne",
+        "naver": "https://search.shopping.naver.com/search/all?query=john+wayne"
       }
     },
     {
-      "keyword": "boomer esiason",
+      "keyword": "sam elliott",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=boomer+esiason&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=boomer+esiason",
-        "naver": "https://search.shopping.naver.com/search/all?query=boomer+esiason"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=sam+elliott&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=sam+elliott",
+        "naver": "https://search.shopping.naver.com/search/all?query=sam+elliott"
       }
     },
     {
-      "keyword": "norman powell",
+      "keyword": "tmz news",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=norman+powell&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=norman+powell",
-        "naver": "https://search.shopping.naver.com/search/all?query=norman+powell"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tmz+news&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tmz+news",
+        "naver": "https://search.shopping.naver.com/search/all?query=tmz+news"
       }
     },
     {
-      "keyword": "devin booker",
+      "keyword": "smu basketball",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=devin+booker&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=devin+booker",
-        "naver": "https://search.shopping.naver.com/search/all?query=devin+booker"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=smu+basketball&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=smu+basketball",
+        "naver": "https://search.shopping.naver.com/search/all?query=smu+basketball"
       }
     },
     {
-      "keyword": "candice bergen",
-      "traffic_label": "200+",
+      "keyword": "shai gilgeous-alexander",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=candice+bergen&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=candice+bergen",
-        "naver": "https://search.shopping.naver.com/search/all?query=candice+bergen"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=shai+gilgeous-alexander&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=shai+gilgeous-alexander",
+        "naver": "https://search.shopping.naver.com/search/all?query=shai+gilgeous-alexander"
       }
     },
     {
-      "keyword": "kenya wade",
+      "keyword": "immanuel quickley",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=kenya+wade&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=kenya+wade",
-        "naver": "https://search.shopping.naver.com/search/all?query=kenya+wade"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=immanuel+quickley&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=immanuel+quickley",
+        "naver": "https://search.shopping.naver.com/search/all?query=immanuel+quickley"
       }
     },
     {
-      "keyword": "unaccustomed earth netflix",
+      "keyword": "bill murray",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=unaccustomed+earth+netflix&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=unaccustomed+earth+netflix",
-        "naver": "https://search.shopping.naver.com/search/all?query=unaccustomed+earth+netflix"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=bill+murray&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=bill+murray",
+        "naver": "https://search.shopping.naver.com/search/all?query=bill+murray"
       }
     }
   ],
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "dropped": [],
   "history": {
-    "date": "2026-12-22",
-    "previous_date": "2026-12-21",
-    "new_count": 0
+    "date": "2026-12-23",
+    "previous_date": "2026-12-22",
+    "new_count": 1
   }
 }

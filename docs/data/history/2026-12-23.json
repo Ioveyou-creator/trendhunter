@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-23",
+ "candidates": [
+  {
+   "id": "1555f360f0",
+   "title": "Valentine's Day",
+   "query": "valentines gift",
+   "score": 42,
+   "rank": 1
+  },
+  {
+   "id": "b617e34e13",
+   "title": "people magazine",
+   "query": "people magazine",
+   "score": 37,
+   "rank": 2
+  },
+  {
+   "id": "90f88a9324",
+   "title": "Christmas",
+   "query": "christmas gift",
+   "score": 20,
+   "rank": 3
+  }
+ ]
+}
