@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-24T02:52:50+00:00",
+  "generated_at": "2026-12-25T02:48:22+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-24T02:41:28+00:00"
+      "fetched_at": "2026-12-25T02:37:30+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
-      "fetched_at": "2026-12-24T02:52:50+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 429, r/NintendoSwitch: HTTP 404",
+      "fetched_at": "2026-12-25T02:48:22+00:00"
     },
     "events": {
       "ok": true,
       "count": 2,
       "error": null,
-      "fetched_at": "2026-12-24T02:52:50+00:00"
+      "fetched_at": "2026-12-25T02:48:22+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 42,
       "reasons": [
-        "이벤트 D-52 (2027-02-14), 준비 예정"
+        "이벤트 D-51 (2027-02-14), 준비 예정"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2027-02-14",
-        "days_left": 52,
+        "days_left": 51,
         "prep_by": "2027-01-24",
         "status": "upcoming"
       },
@@ -56,7 +56,7 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 9
+        "streak": 10
       }
     },
     {
@@ -65,7 +65,7 @@
       "category": "season",
       "score": 20,
       "reasons": [
-        "이벤트 D-1 (2026-12-25), 배송 시간 부족"
+        "이벤트 D-0 (2026-12-25), 배송 시간 부족"
       ],
       "sources": [
         "events"
@@ -79,7 +79,7 @@
       ],
       "event": {
         "date": "2026-12-25",
-        "days_left": 1,
+        "days_left": 0,
         "prep_by": "2026-11-25",
         "status": "too_late"
       },
@@ -92,9 +92,9 @@
       },
       "trend": {
         "status": "same",
-        "prev_rank": 3,
-        "rank_change": 1,
-        "streak": 9
+        "prev_rank": 2,
+        "rank_change": 0,
+        "streak": 10
       }
     }
   ],
@@ -103,7 +103,7 @@
       "name": "Christmas",
       "category": "season",
       "date": "2026-12-25",
-      "days_left": 1,
+      "days_left": 0,
       "prep_by": "2026-11-25",
       "lead_days": 30,
       "status": "too_late",
@@ -122,7 +122,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 52,
+      "days_left": 51,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -139,109 +139,101 @@
   ],
   "other_trends": [
     {
-      "keyword": "nuggets vs lakers",
-      "traffic_label": "10000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nuggets+vs+lakers&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nuggets+vs+lakers",
-        "naver": "https://search.shopping.naver.com/search/all?query=nuggets+vs+lakers"
-      }
-    },
-    {
-      "keyword": "mavericks vs kings",
-      "traffic_label": "2000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=mavericks+vs+kings&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=mavericks+vs+kings",
-        "naver": "https://search.shopping.naver.com/search/all?query=mavericks+vs+kings"
-      }
-    },
-    {
-      "keyword": "jude law",
+      "keyword": "mike mcdaniel",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jude+law&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jude+law",
-        "naver": "https://search.shopping.naver.com/search/all?query=jude+law"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=mike+mcdaniel&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=mike+mcdaniel",
+        "naver": "https://search.shopping.naver.com/search/all?query=mike+mcdaniel"
       }
     },
     {
-      "keyword": "love actually cast",
+      "keyword": "narnia",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=love+actually+cast&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=love+actually+cast",
-        "naver": "https://search.shopping.naver.com/search/all?query=love+actually+cast"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=narnia&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=narnia",
+        "naver": "https://search.shopping.naver.com/search/all?query=narnia"
       }
     },
     {
-      "keyword": "palmer movie",
+      "keyword": "kate winslet",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=palmer+movie&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=palmer+movie",
-        "naver": "https://search.shopping.naver.com/search/all?query=palmer+movie"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=kate+winslet&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=kate+winslet",
+        "naver": "https://search.shopping.naver.com/search/all?query=kate+winslet"
       }
     },
     {
-      "keyword": "vince vaughn",
+      "keyword": "jean smart",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=vince+vaughn&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=vince+vaughn",
-        "naver": "https://search.shopping.naver.com/search/all?query=vince+vaughn"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jean+smart&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jean+smart",
+        "naver": "https://search.shopping.naver.com/search/all?query=jean+smart"
       }
     },
     {
-      "keyword": "anthropic shadow company ai",
+      "keyword": "waffle house near me",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=anthropic+shadow+company+ai&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=anthropic+shadow+company+ai",
-        "naver": "https://search.shopping.naver.com/search/all?query=anthropic+shadow+company+ai"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=waffle+house+near+me&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=waffle+house+near+me",
+        "naver": "https://search.shopping.naver.com/search/all?query=waffle+house+near+me"
       }
     },
     {
-      "keyword": "nvidia 2030 stock valuation forecast",
-      "traffic_label": "200+",
+      "keyword": "elijah moore",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=nvidia+2030+stock+valuation+forecast&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=nvidia+2030+stock+valuation+forecast",
-        "naver": "https://search.shopping.naver.com/search/all?query=nvidia+2030+stock+valuation+forecast"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=elijah+moore&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=elijah+moore",
+        "naver": "https://search.shopping.naver.com/search/all?query=elijah+moore"
       }
     },
     {
-      "keyword": "artificial intelligence labor market data",
+      "keyword": "mel gibson",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=artificial+intelligence+labor+market+data&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=artificial+intelligence+labor+market+data",
-        "naver": "https://search.shopping.naver.com/search/all?query=artificial+intelligence+labor+market+data"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=mel+gibson&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=mel+gibson",
+        "naver": "https://search.shopping.naver.com/search/all?query=mel+gibson"
       }
     },
     {
-      "keyword": "kalen deboer dl coach hire",
+      "keyword": "keira knightley",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=kalen+deboer+dl+coach+hire&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=kalen+deboer+dl+coach+hire",
-        "naver": "https://search.shopping.naver.com/search/all?query=kalen+deboer+dl+coach+hire"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=keira+knightley&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=keira+knightley",
+        "naver": "https://search.shopping.naver.com/search/all?query=keira+knightley"
+      }
+    },
+    {
+      "keyword": "demi moore",
+      "traffic_label": "200+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=demi+moore&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=demi+moore",
+        "naver": "https://search.shopping.naver.com/search/all?query=demi+moore"
+      }
+    },
+    {
+      "keyword": "jake dickert michigan coaching overhaul",
+      "traffic_label": "200+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jake+dickert+michigan+coaching+overhaul&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jake+dickert+michigan+coaching+overhaul",
+        "naver": "https://search.shopping.naver.com/search/all?query=jake+dickert+michigan+coaching+overhaul"
       }
     }
   ],
-  "date": "2026-12-24",
-  "dropped": [
-    {
-      "id": "b617e34e13",
-      "title": "people magazine",
-      "query": "people magazine",
-      "score": 37,
-      "rank": 2
-    }
-  ],
+  "date": "2026-12-25",
+  "dropped": [],
   "history": {
-    "date": "2026-12-24",
-    "previous_date": "2026-12-23",
+    "date": "2026-12-25",
+    "previous_date": "2026-12-24",
     "new_count": 0
   }
 }
