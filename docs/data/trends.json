@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-25T02:37:30+00:00",
+  "fetched_at": "2026-12-26T02:22:06+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "mike mcdaniel",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Thu, 24 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkqGX2gdrap9vpN9EH9R0Gtrtp4odXFqKuwdl2opUKS9710J6TOCFeScOOf4E",
+      "keyword": "aaron donald",
+      "traffic": 20000,
+      "traffic_label": "20000+",
+      "pub_date": "Fri, 25 Dec 2026 17:30:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNqFgqv6qmvu1GaiwWsJKs5yU4Hp44twsfmdoZvK-IExcIRzgyGjbVrvk3kDM",
       "news": [
         {
-          "title": "Mike McDaniel to Join Netflix’s Christmas Day NFL Coverage",
-          "url": "https://frontofficesports.com/article/mike-mcdaniel-to-join-netflixs-christmas-day-nfl-coverage/",
-          "source": "Front Office Sports"
+          "title": "Jason Myers' 57-yard FG trims Rams' lead 7-3",
+          "url": "https://www.nfl.com/videos/jason-myers-57-yard-fg-trims-rams-lead-7-3",
+          "source": "NFL.com"
         },
         {
-          "title": "Mike McDaniel lands new NFL gig on Christmas Day after Chargers firing",
-          "url": "https://nypost.com/2026/12/24/sports/mike-mcdaniel-joins-netflixs-nfl-coverage-after-chargers-firing/",
-          "source": "New York Post"
+          "title": "NFL playoff picture: How the Vikings can clinch a playoff spot in Week 16",
+          "url": "https://www.sbnation.com/nfl/1140700/minnesota-vikings-playoff-picture-clinching-scenarios-tiebreakers-week-16",
+          "source": "SB Nation"
         },
         {
-          "title": "Mike McDaniel joins Netflix's Christmas Day NFL pregame coverage, weeks after being dismissed by Chargers",
-          "url": "https://sports.yahoo.com/nfl/article/mike-mcdaniel-joins-netflixs-christmas-day-nfl-pregame-coverage-weeks-after-being-dismissed-by-chargers-230651349.html",
+          "title": "Lions forge into first-place tie in NFC North, complete season sweep of Vikings",
+          "url": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
+          "source": "ESPN"
+        }
+      ]
+    },
+    {
+      "keyword": "mixon",
+      "traffic": 5000,
+      "traffic_label": "5000+",
+      "pub_date": "Fri, 25 Dec 2026 18:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIhag7HK3vvkuuw7WFluQ4wOlyfUaVu_0GrtxEVBvq7NoYn4T3xU5lJoVOzCo",
+      "news": [
+        {
+          "title": "Seahawks elevate RB Joe Mixon off practice squad to play vs. Rams",
+          "url": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
+          "source": "ESPN"
+        },
+        {
+          "title": "Source: Seahawks currently plan to start RB Joe Mixon vs. Rams",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/source-seahawks-currently-plan-to-start-rb-joe-mixon-vs-rams",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "“Feels Like an Absolute Set Up,” “This Gotta Be a Joke”: Fans Disappointed as Seahawks Reportedly Turn to Joe Mixon Over Emanuel Wilson for Week 16 Clash vs. Rams",
+          "url": "https://sports.yahoo.com/nfl/articles/feels-absolute-set-gotta-joke-223659703.html",
           "source": "Yahoo Sports"
         }
       ]
     },
     {
-      "keyword": "narnia",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Thu, 24 Dec 2026 18:10:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMMDPBTOjZXxgaj7FFl2k5BMpX6r3JQFVsuXyfTXhZSDfd8q6v_CeajLHhj7o",
+      "keyword": "peso mexicano",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Fri, 25 Dec 2026 18:00:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOoUObQ51rxlEwCBZWfxT4c96oYSoTycCkgsJy5JdvUBCXWmc41u4EwCwadFY",
       "news": [
         {
-          "title": "Watch the New Narnia: The Magician’s Nephew Trailer",
-          "url": "https://www.netflix.com/tudum/videos/narnia-the-magicians-nephew-trailer-aslan",
-          "source": "Netflix"
+          "title": "Así está el dólar en México hoy: tipo de cambio y cotizaciones en bancos",
+          "url": "https://www.dallasnews.com/espanol/al-dia/mexico/article/precio-dolar-mexico-hoy-viernes-25-diciembre-2026-22597332.php",
+          "source": "Dallas News"
         },
         {
-          "title": "How ‘Narnia: The Magician’s Nephew’ reimagines a classic fantasy world",
-          "url": "https://ew.com/how-narnia-the-magicians-nephew-reimagines-classic-fantasy-world-12383412",
-          "source": "Entertainment Weekly"
+          "title": "Precio del dólar HOY viernes 25 de diciembre de 2026: Así cotiza el tipo de cambio en México",
+          "url": "https://www.milenio.com/negocios/precio-del-dolar-hoy-25-diciembre-2026-a-cuanto-cotiza-en-vivo-atm",
+          "source": "Milenio"
         },
         {
-          "title": "Christian imagination through the wardrobe",
-          "url": "https://baptistnews.com/article/christian-imagination-through-the-wardrobe/",
-          "source": "Baptist News Global"
+          "title": "Precio del dólar hoy en México: cotización de apertura del 25 de diciembre",
+          "url": "https://www.infobae.com/mexico/2026/12/25/precio-del-dolar-hoy-en-mexico-cotizacion-de-apertura-del-25-de-diciembre/",
+          "source": "Infobae"
         }
       ]
     },
     {
-      "keyword": "kate winslet",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Thu, 24 Dec 2026 18:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTH_EA06UrnTv4gz9b0zx2g0iTJnJBMaLCbGk-PWnS1zD2sDEBiIp5WWydW5AA",
+      "keyword": "scarlett johansson",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Fri, 25 Dec 2026 17:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROYEnIpzy0zdMw4bbE_RM45_jnigsCMHynYREBJAvlV7zXttxZa8CA5G8vOjM",
       "news": [
         {
-          "title": "‘The Holiday’ Fans Still Flock to UK Town Where Movie Was Set",
-          "url": "https://www.today.com/video/-the-holiday-fans-still-flock-to-uk-town-where-movie-was-set-275834437885",
-          "source": "TODAY.com"
-        },
-        {
-          "title": "Where Is ‘The Holiday’ Cast Now? Inside Their Lives 20 Years Later",
-          "url": "https://people.com/where-is-the-holiday-cast-now-12238649",
+          "title": "Scarlett Johansson Reveals How Her Son’s Home Alone Obsession Almost Led to a Real-Life Injury (Exclusive)",
+          "url": "https://people.com/scarlett-johansson-reveals-sons-home-alone-obsession-almost-led-real-life-injury-exclusive-12402731",
           "source": "People.com"
         },
         {
-          "title": "‘The Holiday’ Romance Hollywood Wouldn’t Make Now, 20 Years On",
-          "url": "https://www.nysun.com/article/the-holiday-romance-hollywood-wouldnt-make-now-20-years-on",
-          "source": "The New York Sun"
+          "title": "Scarlett Johansson Says Her 5-Year-Old Son’s ‘Home Alone’ Obsession Nearly Sent Her to the ER",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/scarlett-johansson-says-her-5-233054381.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Scarlett Johansson Recalls Scary Incident Involving Son's 'Home Alone' Obsession, 'Almost Killed Me'",
+          "url": "https://www.bollywoodshaadis.com/articles/scarlett-johansson-recalls-scary-incident-involving-son-home-alone-obsession-88001",
+          "source": "BollywoodShaadis"
         }
       ]
     },
     {
-      "keyword": "jean smart",
+      "keyword": "myles garrett",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Fri, 25 Dec 2026 17:30:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIuIU-3YHCudJIjcAD4HfRP904AVX8ML_mf59u6ZylvI7hIyzRJyIuSbnctQs",
+      "news": [
+        {
+          "title": "Myles Garrett is active for Rams-Seahawks on Christmas",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-is-active-for-rams-seahawks-on-christmas",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Omar Speights and Larrell Murchison among Rams' inactives for Week 16 at Seahawks",
+          "url": "https://www.therams.com/news/omar-speights-and-larrell-murchison-among-rams-inactives-for-week-16-2026-at-seahawks",
+          "source": "Rams"
+        },
+        {
+          "title": "Myles Garrett Active in Week 16",
+          "url": "https://www.thefantasyfootballers.com/news/655227/-active-in-week-16/",
+          "source": "Fantasy Footballers Podcast"
+        }
+      ]
+    },
+    {
+      "keyword": "jaxon smith njigba",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Fri, 25 Dec 2026 17:30:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnnNY_J37ncTT0yMdM4B2PB79jqYiJTrf9qsHgGqWLyDWeUIhVYsNszG4sNs4",
+      "news": [
+        {
+          "title": "Richard Sherman calls out NFL MVP bias over Jaxon Smith-Njigba’s chances",
+          "url": "https://12thmanrising.com/richard-sherman-calls-out-nfl-mvp-bias-over-jaxon-smith-njigba-chances",
+          "source": "12th Man Rising"
+        },
+        {
+          "title": "Pro Football: 2026-27 AP Offensive Player of the Year Winner Odds and Predictions",
+          "url": "https://mlq.ai/prediction/market/pro-football-2026-27-ap-offensive-player-of-the-year-winner/",
+          "source": "MLQ.ai"
+        },
+        {
+          "title": "Jahmyr Gibbs vs. Jaxon Smith-Njigba: One all-time great season will be snubbed from 2026 NFL awards",
+          "url": "https://www.sportingnews.com/en/nfl/news/jaxon-smith-njigba-jahmyr-gibbs-nfl-offensive-player-year-race/ce0c0e5a64d5aed75a291597",
+          "source": "www.sportingnews.com"
+        }
+      ]
+    },
+    {
+      "keyword": "clima para amanhã",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Fri, 25 Dec 2026 17:40:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVAkbW_S-QIjUgj7Y8fleQ01NHNgeEWvtjz0BtbWhb6A_gtmZJ1JhsYYSLKgQ",
+      "news": [
+        {
+          "title": "Previsão do tempo em Manaus indica máxima de 32 °C",
+          "url": "https://diario.dopovo.com.br/2026/12/25/previsao-do-tempo-manaus-am-2026-12-25/",
+          "source": "Jornal Diário do Povo"
+        },
+        {
+          "title": "Manaus terá domingo de calor intenso, com máxima de 33°C e pancadas de chuva",
+          "url": "https://www.portalmarcossantos.com.br/2026/12/20/previsao-tempo-manaus-domingo-calor-chuva-passageira/",
+          "source": "Portal do Marcos Santos"
+        },
+        {
+          "title": "Previsão do tempo em Manaus hoje: veja como fica o clima nesta sexta-feira",
+          "url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-manaus-hoje-veja-como-fica-o-clima-nesta-sexta-feira,f59f4796b2cc2648906a6634161e60cdevoxn4s8.html",
+          "source": "Terra"
+        }
+      ]
+    },
+    {
+      "keyword": "rudy gobert",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Thu, 24 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmHkfahzH-dodBU1Zkzh4a6ha6f8BCXeJuzk13HsrDPrRkZPmtMLSJWdy_mfg",
+      "pub_date": "Fri, 25 Dec 2026 17:40:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfsam0gS3oY2Qv_loDMkQuGqertq9_Eiiqtor5B6sxuHRX0acVGAW-pi2bxpc",
       "news": [
         {
-          "title": "Jean Smart says Designing Women costar Meshach Taylor helped prolong her late husband’s life",
-          "url": "https://ew.com/jean-smart-meshach-taylor-designing-women-costar-saved-husband-life-12252222",
-          "source": "Entertainment Weekly"
+          "title": "Anthony Davis is an upgrade over Rudy Gobert, but Timberwolves are right to avoid a trade",
+          "url": "https://dunkingwithwolves.com/anthony-davis-is-an-upgrade-over-rudy-gobert-but-timberwolves-are-right-to-avoid-a-trade",
+          "source": "Dunking with Wolves"
         },
         {
-          "title": "75-Year-Old Jean Smart Reveals The ‘Designing Women’ Loss That Ended Up Saving Her Husband",
-          "url": "https://www.newsbreak.com/doyouremember--500253/5083680065721-75-year-old-jean-smart-reveals-the-designing-women-loss-that-ended-up-saving-her-husband",
-          "source": "NewsBreak: Local News & Alerts"
+          "title": "New Rudy Gobert Rumors on Wolves' Contract Stance Ahead of NBA Trade Deadline",
+          "url": "https://bleacherreport.com/articles/25548431-new-rudy-gobert-rumors-wolves-contract-stance-ahead-nba-trade-deadline",
+          "source": "Bleacher Report"
         },
         {
-          "title": "Jean Smart Says ‘Designing Women’ Co-Star’s Death Helped Save Husband’s Life",
-          "url": "https://www.realitytea.com/2026/12/21/jean-smart-husband-richard-gilliland-meshach-taylor-cancer-screening/",
-          "source": "Reality Tea"
+          "title": "Cavaliers Discussed Anthony Davis Trade, but Price Was Too High",
+          "url": "https://bvmsports.com/2026/12/23/cavaliers-discussed-anthony-davis-trade-but-price-was-too-high/",
+          "source": "BVM Sports"
         }
       ]
     },
     {
-      "keyword": "waffle house near me",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Thu, 24 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0705DTvEFzsEwcdDXHS22p2vlLl3WWA2BitzhMY1kWINnuXs6UATnI1G4Tao",
-      "news": [
-        {
-          "title": "Beloved national restaurant chain now adding 20% fee for takeout orders",
-          "url": "https://www.al.com/news/2026/12/beloved-national-restaurant-chain-now-adding-20-fee-for-takeout-orders.html",
-          "source": "AL.com"
-        },
-        {
-          "title": "Waffle House's mandatory 20% takeout fee sparks backlash, debate over restaurant surcharges",
-          "url": "https://www.foxnews.com/food-drink/waffle-houses-mandatory-20-takeout-fee-sparks-backlash-debate-over-restaurant-surcharges",
-          "source": "Fox News"
-        },
-        {
-          "title": "Waffle House adds a fee customers need to know about",
-          "url": "https://finance.yahoo.com/small-business/articles/waffle-house-tacks-disturbing-fee-190300285.html",
-          "source": "Yahoo Finance"
-        }
-      ]
-    },
-    {
-      "keyword": "elijah moore",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Thu, 24 Dec 2026 18:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM3F3BrG7qR2wSUhGLQ9FcNlGqbd6YhJL37ow8jPvyDXNOndmhIhY_ZVFU_I8",
-      "news": [
-        {
-          "title": "Eagles' Elijah Moore: Sees increased snaps in Week 15 loss",
-          "url": "https://www.cbssports.com/fantasy/football/news/eagles-elijah-moore-sees-increased-snaps-in-week-15-loss/",
-          "source": "CBS Sports"
-        },
-        {
-          "title": "Elijah Moore catches two passes in Week 15",
-          "url": "https://www.fantasypros.com/nfl/news/627935/elijah-moore-catches-two-passes-week-15.php",
-          "source": "FantasyPros"
-        },
-        {
-          "title": "Eagles Turn to Elijah Moore Amid Injuries Against Seahawks",
-          "url": "https://www.limapagi.id/en/eagles-elijah-moore-seahawks",
-          "source": "Limapagi"
-        }
-      ]
-    },
-    {
-      "keyword": "mel gibson",
+      "keyword": "pamela anderson",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Thu, 24 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyRM3Xq2x0GqYm2FOR_E2dU86Cde1nq_GqK2WjCQ_iY3BF9kxzO8KK_KYmMDY",
+      "pub_date": "Fri, 25 Dec 2026 17:50:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXtAnJiVJci4g-1xEpt9nGQK7TuD3TudeNHVMdWGJplTwBYiTeHzHOrrBo5aM",
       "news": [
         {
-          "title": "Snopes Finds No Evidence Mel Gibson Made Anti-Muslim Remark",
-          "url": "https://beritajejaring.co.id/en/snopes-gibson-quote-fact-check",
-          "source": "BeritaJejaring.co.id"
+          "title": "Alix Earle References Pamela Anderson With New Wispy Bangs",
+          "url": "https://sg.news.yahoo.com/alix-earle-references-pamela-anderson-153841248.html",
+          "source": "Yahoo News Singapore"
         },
         {
-          "title": "Did Mel Gibson say removing 'Muslim culture' from America is 'survival,' not racism?",
-          "url": "https://www.snopes.com/fact-check/mel-gibson-radical-islam-survival/",
-          "source": "Snopes.com"
+          "title": "Alix Earle’s New Pamela Anderson-Inspired Bangs Are the It-Girl Style of 2027",
+          "url": "https://swimsuit.si.com/beauty/alix-earle-new-pamela-anderson-inspired-bangs",
+          "source": "Sports Illustrated Swimsuit"
         },
         {
-          "title": "Mel Gibson's 127-Minute R-Rated Epic Set A 20-Year Record That Its Sequels Have No Chance Of Beating",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/mel-gibsons-127-minute-r-174519538.html",
-          "source": "Yahoo"
+          "title": "Alix Earle References Pamela Anderson With New Wispy Bangs",
+          "url": "https://wwd.com/pop-culture/celebrity-news/alix-earle-references-pamela-anderson-wispy-bangs-1239510905/",
+          "source": "WWD"
         }
       ]
     },
     {
-      "keyword": "keira knightley",
+      "keyword": "jason statham movies",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Thu, 24 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSb1YYHaN7bsGN_OJQ8FBFLYEWU7GN9NY2GOXDCVFQsd05LfmEr0kiyz2qIrgM",
+      "pub_date": "Fri, 25 Dec 2026 17:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwsuC8iVQo4mqwZDOzb1goXKmAjulknwcS9GULDAZYAYMzeWaBoPTnkVSrPvc",
       "news": [
         {
-          "title": "This Love Actually Parody Eviscerates Andrew Lincoln And Keira Knightley's Famous Scene In Less Than 4 Minutes",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/love-actually-parody-eviscerates-andrew-014500704.html",
+          "title": "Jason Statham Takes on a ‘Tulsa King’ Star in Free Streaming’s Newest Thriller",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/jason-statham-takes-tulsa-king-101512736.html",
           "source": "Yahoo"
         },
         {
-          "title": "This Love Actually Parody Eviscerates Andrew Lincoln And Keira Knightley's Famous Scene In Less Than 4 Minutes",
-          "url": "https://www.cinemablend.com/movies/love-actually-parody-eviscerates-andrew-lincoln-keira-knightley-famous-scene",
-          "source": "Cinemablend"
+          "title": "Jason Statham Meets 'Reacher' in 100-Minute Action Thriller That Shoots Onto Netflix Next Month",
+          "url": "https://www.imdb.com/news/ni66156533/?ref_=int_nwr_4",
+          "source": "IMDb"
         },
         {
-          "title": "Waitrose Brings Keira Knightley Back to Richmond for Christmas Sequel",
-          "url": "https://cwibc.co.id/en/waitrose-richmond-christmas-advert",
-          "source": "cwibc.co.id"
-        }
-      ]
-    },
-    {
-      "keyword": "demi moore",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Thu, 24 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOnVqtvMJTx4U3zmDBd--s6WIAI3jfMhgLE9zUj_DETN5n759cRPv2TYjRWm0",
-      "news": [
-        {
-          "title": "Jessica Lange and ‘Kindred Spirit’ Demi Moore Hunting for ‘New Boyfriends’ Ahead of Awards Season",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/jessica-lange-kindred-spirit-demi-140011741.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Rumer Willis tells court she can no longer afford custody battle for daughter Louetta",
-          "url": "https://www.hola.com/us/celebrities/20261223942835/rumer-willis-custody-battle-daughter-louetta-legal-fees/",
-          "source": "HOLA"
-        },
-        {
-          "title": "Rumer Willis’ Ex Argues She Can Borrow Money From Bruce Willis and Demi Moore For Their Custody Battle. She Claims He Hasn’t Paid a Dime Himself",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/rumer-willis-ex-argues-she-085300910.html",
-          "source": "Yahoo"
-        }
-      ]
-    },
-    {
-      "keyword": "jake dickert michigan coaching overhaul",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Thu, 24 Dec 2026 18:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Ng4APdJ6Ul0rw-72IKk-rUSSQL-XBQjVXCqsn3K7zFUEeFUXSoW-sho-2Pg",
-      "news": [
-        {
-          "title": "Michigan Recruiting Intel: Update on elite kicker commit Ryan Jung",
-          "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-recruiting-intel-update-on-elite-kicker-ryan-jung/",
-          "source": "On3"
-        },
-        {
-          "title": "Freshman K Ryan Jung released from LOI with Michigan Football",
-          "url": "https://www.maizenbrew.com/football/132251/michigan-football-ryan-jung-kicker-cincinnati-kerry-coombs",
-          "source": "Maize n Brew"
-        },
-        {
-          "title": "Michigan kicker signee requests release after coaching change",
-          "url": "https://www.mlive.com/wolverines/football/2026/12/michigan-kicker-signee-requests-release-after-coaching-change.html",
-          "source": "MLive.com"
+          "title": "Jason Statham Takes on a ‘Tulsa King’ Star in Free Streaming’s Newest Thriller",
+          "url": "https://collider.com/jason-statham-homefront-streaming-plex-january-2026/",
+          "source": "Collider"
         }
       ]
     }

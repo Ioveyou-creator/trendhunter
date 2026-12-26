@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-25T02:48:22+00:00",
+  "generated_at": "2026-12-26T02:33:29+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-25T02:37:30+00:00"
+      "fetched_at": "2026-12-26T02:22:06+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 429, r/NintendoSwitch: HTTP 404",
-      "fetched_at": "2026-12-25T02:48:22+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 429, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 429, r/NintendoSwitch: HTTP 404",
+      "fetched_at": "2026-12-26T02:33:29+00:00"
     },
     "events": {
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null,
-      "fetched_at": "2026-12-25T02:48:22+00:00"
+      "fetched_at": "2026-12-26T02:33:29+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 42,
       "reasons": [
-        "이벤트 D-51 (2027-02-14), 준비 예정"
+        "이벤트 D-50 (2027-02-14), 준비 예정"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2027-02-14",
-        "days_left": 51,
+        "days_left": 50,
         "prep_by": "2027-01-24",
         "status": "upcoming"
       },
@@ -56,73 +56,59 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 10
+        "streak": 11
       }
     },
     {
-      "title": "Christmas",
-      "query": "christmas gift",
-      "category": "season",
-      "score": 20,
+      "title": "scarlett johansson",
+      "query": "scarlett johansson",
+      "category": "trend",
+      "score": 42,
       "reasons": [
-        "이벤트 D-0 (2026-12-25), 배송 시간 부족"
+        "미국 검색 급상승 2000+",
+        "상품 신호: 한정판"
       ],
       "sources": [
-        "events"
+        "google_trends"
       ],
       "evidence": [
         {
-          "source": "events",
-          "text": "미국 USPS 국제우편 연말 마감이 빨라서 여유 있게 준비",
+          "source": "google_trends",
+          "text": "scarlett johansson (2000+)",
           "url": ""
+        },
+        {
+          "source": "news",
+          "text": "Scarlett Johansson Reveals How Her Son’s Home Alone Obsession Almost Led to a Real-Life Injury (Exclusive)",
+          "url": "https://people.com/scarlett-johansson-reveals-sons-home-alone-obsession-almost-led-real-life-injury-exclusive-12402731"
+        },
+        {
+          "source": "news",
+          "text": "Scarlett Johansson Says Her 5-Year-Old Son’s ‘Home Alone’ Obsession Nearly Sent Her to the ER",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/scarlett-johansson-says-her-5-233054381.html"
         }
       ],
-      "event": {
-        "date": "2026-12-25",
-        "days_left": 0,
-        "prep_by": "2026-11-25",
-        "status": "too_late"
-      },
-      "id": "90f88a9324",
-      "category_label": "시즌",
+      "id": "98937b42cb",
+      "category_label": "검색 급상승",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=christmas+gift&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=christmas+gift",
-        "naver": "https://search.shopping.naver.com/search/all?query=christmas+gift"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=scarlett+johansson&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=scarlett+johansson",
+        "naver": "https://search.shopping.naver.com/search/all?query=scarlett+johansson"
       },
       "trend": {
-        "status": "same",
-        "prev_rank": 2,
+        "status": "new",
+        "prev_rank": null,
         "rank_change": 0,
-        "streak": 10
+        "streak": 1
       }
     }
   ],
   "events": [
     {
-      "name": "Christmas",
-      "category": "season",
-      "date": "2026-12-25",
-      "days_left": 0,
-      "prep_by": "2026-11-25",
-      "lead_days": 30,
-      "status": "too_late",
-      "keywords": [
-        "christmas gift",
-        "stocking stuffer"
-      ],
-      "match": [
-        "christmas"
-      ],
-      "note": "미국 USPS 국제우편 연말 마감이 빨라서 여유 있게 준비",
-      "source": "",
-      "kind": "yearly"
-    },
-    {
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 51,
+      "days_left": 50,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -139,101 +125,100 @@
   ],
   "other_trends": [
     {
-      "keyword": "mike mcdaniel",
+      "keyword": "aaron donald",
+      "traffic_label": "20000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=aaron+donald&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=aaron+donald",
+        "naver": "https://search.shopping.naver.com/search/all?query=aaron+donald"
+      }
+    },
+    {
+      "keyword": "mixon",
+      "traffic_label": "5000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=mixon&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=mixon",
+        "naver": "https://search.shopping.naver.com/search/all?query=mixon"
+      }
+    },
+    {
+      "keyword": "peso mexicano",
+      "traffic_label": "2000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=peso+mexicano&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=peso+mexicano",
+        "naver": "https://search.shopping.naver.com/search/all?query=peso+mexicano"
+      }
+    },
+    {
+      "keyword": "myles garrett",
+      "traffic_label": "2000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=myles+garrett&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=myles+garrett",
+        "naver": "https://search.shopping.naver.com/search/all?query=myles+garrett"
+      }
+    },
+    {
+      "keyword": "jaxon smith njigba",
+      "traffic_label": "2000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jaxon+smith+njigba&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jaxon+smith+njigba",
+        "naver": "https://search.shopping.naver.com/search/all?query=jaxon+smith+njigba"
+      }
+    },
+    {
+      "keyword": "clima para amanhã",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=mike+mcdaniel&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=mike+mcdaniel",
-        "naver": "https://search.shopping.naver.com/search/all?query=mike+mcdaniel"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=clima+para+amanh%C3%A3&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=clima+para+amanh%C3%A3",
+        "naver": "https://search.shopping.naver.com/search/all?query=clima+para+amanh%C3%A3"
       }
     },
     {
-      "keyword": "narnia",
-      "traffic_label": "1000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=narnia&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=narnia",
-        "naver": "https://search.shopping.naver.com/search/all?query=narnia"
-      }
-    },
-    {
-      "keyword": "kate winslet",
-      "traffic_label": "1000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=kate+winslet&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=kate+winslet",
-        "naver": "https://search.shopping.naver.com/search/all?query=kate+winslet"
-      }
-    },
-    {
-      "keyword": "jean smart",
+      "keyword": "rudy gobert",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jean+smart&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jean+smart",
-        "naver": "https://search.shopping.naver.com/search/all?query=jean+smart"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=rudy+gobert&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=rudy+gobert",
+        "naver": "https://search.shopping.naver.com/search/all?query=rudy+gobert"
       }
     },
     {
-      "keyword": "waffle house near me",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=waffle+house+near+me&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=waffle+house+near+me",
-        "naver": "https://search.shopping.naver.com/search/all?query=waffle+house+near+me"
-      }
-    },
-    {
-      "keyword": "elijah moore",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=elijah+moore&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=elijah+moore",
-        "naver": "https://search.shopping.naver.com/search/all?query=elijah+moore"
-      }
-    },
-    {
-      "keyword": "mel gibson",
+      "keyword": "pamela anderson",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=mel+gibson&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=mel+gibson",
-        "naver": "https://search.shopping.naver.com/search/all?query=mel+gibson"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pamela+anderson&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=pamela+anderson",
+        "naver": "https://search.shopping.naver.com/search/all?query=pamela+anderson"
       }
     },
     {
-      "keyword": "keira knightley",
+      "keyword": "jason statham movies",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=keira+knightley&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=keira+knightley",
-        "naver": "https://search.shopping.naver.com/search/all?query=keira+knightley"
-      }
-    },
-    {
-      "keyword": "demi moore",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=demi+moore&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=demi+moore",
-        "naver": "https://search.shopping.naver.com/search/all?query=demi+moore"
-      }
-    },
-    {
-      "keyword": "jake dickert michigan coaching overhaul",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jake+dickert+michigan+coaching+overhaul&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jake+dickert+michigan+coaching+overhaul",
-        "naver": "https://search.shopping.naver.com/search/all?query=jake+dickert+michigan+coaching+overhaul"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jason+statham+movies&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jason+statham+movies",
+        "naver": "https://search.shopping.naver.com/search/all?query=jason+statham+movies"
       }
     }
   ],
-  "date": "2026-12-25",
-  "dropped": [],
+  "date": "2026-12-26",
+  "dropped": [
+    {
+      "id": "90f88a9324",
+      "title": "Christmas",
+      "query": "christmas gift",
+      "score": 20,
+      "rank": 2
+    }
+  ],
   "history": {
-    "date": "2026-12-25",
-    "previous_date": "2026-12-24",
-    "new_count": 0
+    "date": "2026-12-26",
+    "previous_date": "2026-12-25",
+    "new_count": 1
   }
 }
