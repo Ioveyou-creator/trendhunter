@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-26T02:33:29+00:00",
+  "generated_at": "2026-12-27T01:45:40+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-26T02:22:06+00:00"
+      "fetched_at": "2026-12-27T01:35:16+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 429, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 429, r/NintendoSwitch: HTTP 404",
-      "fetched_at": "2026-12-26T02:33:29+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 429, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 429, r/funkopop: HTTP 404, r/lego: HTTP 404, r/Sneakers: HTTP 429, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
+      "fetched_at": "2026-12-27T01:45:40+00:00"
     },
     "events": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2026-12-26T02:33:29+00:00"
+      "fetched_at": "2026-12-27T01:45:40+00:00"
     }
   },
   "candidates": [
@@ -25,9 +25,9 @@
       "title": "Valentine's Day",
       "query": "valentines gift",
       "category": "season",
-      "score": 42,
+      "score": 43,
       "reasons": [
-        "이벤트 D-50 (2027-02-14), 준비 예정"
+        "이벤트 D-49 (2027-02-14), 준비 예정"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2027-02-14",
-        "days_left": 50,
+        "days_left": 49,
         "prep_by": "2027-01-24",
         "status": "upcoming"
       },
@@ -56,17 +56,17 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 11
+        "streak": 12
       }
     },
     {
-      "title": "scarlett johansson",
-      "query": "scarlett johansson",
+      "title": "brandon aiyuk",
+      "query": "brandon aiyuk",
       "category": "trend",
-      "score": 42,
+      "score": 39,
       "reasons": [
-        "미국 검색 급상승 2000+",
-        "상품 신호: 한정판"
+        "미국 검색 급상승 1000+",
+        "상품 신호: 출시"
       ],
       "sources": [
         "google_trends"
@@ -74,26 +74,69 @@
       "evidence": [
         {
           "source": "google_trends",
-          "text": "scarlett johansson (2000+)",
+          "text": "brandon aiyuk (1000+)",
           "url": ""
         },
         {
           "source": "news",
-          "text": "Scarlett Johansson Reveals How Her Son’s Home Alone Obsession Almost Led to a Real-Life Injury (Exclusive)",
-          "url": "https://people.com/scarlett-johansson-reveals-sons-home-alone-obsession-almost-led-real-life-injury-exclusive-12402731"
+          "text": "Brandon Aiyuk: Not elevated for Week 16",
+          "url": "https://www.cbssports.com/fantasy/football/news/brandon-aiyuk-not-elevated-for-week-16/"
         },
         {
           "source": "news",
-          "text": "Scarlett Johansson Says Her 5-Year-Old Son’s ‘Home Alone’ Obsession Nearly Sent Her to the ER",
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/scarlett-johansson-says-her-5-233054381.html"
+          "text": "Commanders' Brandon Aiyuk experiment risks becoming a wasted exercise",
+          "url": "https://riggosrag.com/washington-commanders-brandon-aiyuk-experiment-risks-becoming-wasted-exercise"
         }
       ],
-      "id": "98937b42cb",
+      "id": "86b4442fdd",
       "category_label": "검색 급상승",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=scarlett+johansson&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=scarlett+johansson",
-        "naver": "https://search.shopping.naver.com/search/all?query=scarlett+johansson"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=brandon+aiyuk&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=brandon+aiyuk",
+        "naver": "https://search.shopping.naver.com/search/all?query=brandon+aiyuk"
+      },
+      "trend": {
+        "status": "new",
+        "prev_rank": null,
+        "rank_change": 0,
+        "streak": 1
+      }
+    },
+    {
+      "title": "jalen green",
+      "query": "jalen green",
+      "category": "trend",
+      "score": 37,
+      "reasons": [
+        "미국 검색 급상승 500+",
+        "브랜드/IP: jordan"
+      ],
+      "sources": [
+        "google_trends"
+      ],
+      "evidence": [
+        {
+          "source": "google_trends",
+          "text": "jalen green (500+)",
+          "url": ""
+        },
+        {
+          "source": "news",
+          "text": "NOR starts Fears, Green, Porter, Zion, Jordan",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/nor-starts-fears-green-porter-zion-jordan"
+        },
+        {
+          "source": "news",
+          "text": "DeAndre Jordan News: Starting vs. Brooklyn",
+          "url": "https://www.rotowire.com/basketball/headlines/deandre-jordan-news-starting-vs-brooklyn-545622"
+        }
+      ],
+      "id": "1b83d58df2",
+      "category_label": "검색 급상승",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jalen+green&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jalen+green",
+        "naver": "https://search.shopping.naver.com/search/all?query=jalen+green"
       },
       "trend": {
         "status": "new",
@@ -108,7 +151,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 50,
+      "days_left": 49,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -125,100 +168,91 @@
   ],
   "other_trends": [
     {
-      "keyword": "aaron donald",
-      "traffic_label": "20000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=aaron+donald&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=aaron+donald",
-        "naver": "https://search.shopping.naver.com/search/all?query=aaron+donald"
-      }
-    },
-    {
-      "keyword": "mixon",
+      "keyword": "pacers vs utah jazz",
       "traffic_label": "5000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=mixon&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=mixon",
-        "naver": "https://search.shopping.naver.com/search/all?query=mixon"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pacers+vs+utah+jazz&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=pacers+vs+utah+jazz",
+        "naver": "https://search.shopping.naver.com/search/all?query=pacers+vs+utah+jazz"
       }
     },
     {
-      "keyword": "peso mexicano",
+      "keyword": "david bailey",
       "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=peso+mexicano&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=peso+mexicano",
-        "naver": "https://search.shopping.naver.com/search/all?query=peso+mexicano"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=david+bailey&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=david+bailey",
+        "naver": "https://search.shopping.naver.com/search/all?query=david+bailey"
       }
     },
     {
-      "keyword": "myles garrett",
+      "keyword": "justin jefferson",
       "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=myles+garrett&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=myles+garrett",
-        "naver": "https://search.shopping.naver.com/search/all?query=myles+garrett"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=justin+jefferson&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=justin+jefferson",
+        "naver": "https://search.shopping.naver.com/search/all?query=justin+jefferson"
       }
     },
     {
-      "keyword": "jaxon smith njigba",
-      "traffic_label": "2000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jaxon+smith+njigba&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jaxon+smith+njigba",
-        "naver": "https://search.shopping.naver.com/search/all?query=jaxon+smith+njigba"
-      }
-    },
-    {
-      "keyword": "clima para amanhã",
+      "keyword": "tj hockenson",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=clima+para+amanh%C3%A3&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=clima+para+amanh%C3%A3",
-        "naver": "https://search.shopping.naver.com/search/all?query=clima+para+amanh%C3%A3"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tj+hockenson&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tj+hockenson",
+        "naver": "https://search.shopping.naver.com/search/all?query=tj+hockenson"
       }
     },
     {
-      "keyword": "rudy gobert",
+      "keyword": "jason kelce",
+      "traffic_label": "1000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jason+kelce&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jason+kelce",
+        "naver": "https://search.shopping.naver.com/search/all?query=jason+kelce"
+      }
+    },
+    {
+      "keyword": "dan quinn",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=rudy+gobert&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=rudy+gobert",
-        "naver": "https://search.shopping.naver.com/search/all?query=rudy+gobert"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=dan+quinn&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=dan+quinn",
+        "naver": "https://search.shopping.naver.com/search/all?query=dan+quinn"
       }
     },
     {
-      "keyword": "pamela anderson",
-      "traffic_label": "200+",
+      "keyword": "amy poehler",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pamela+anderson&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=pamela+anderson",
-        "naver": "https://search.shopping.naver.com/search/all?query=pamela+anderson"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=amy+poehler&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=amy+poehler",
+        "naver": "https://search.shopping.naver.com/search/all?query=amy+poehler"
       }
     },
     {
-      "keyword": "jason statham movies",
+      "keyword": "pistons - bulls",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jason+statham+movies&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jason+statham+movies",
-        "naver": "https://search.shopping.naver.com/search/all?query=jason+statham+movies"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pistons+-+bulls&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=pistons+-+bulls",
+        "naver": "https://search.shopping.naver.com/search/all?query=pistons+-+bulls"
       }
     }
   ],
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "dropped": [
     {
-      "id": "90f88a9324",
-      "title": "Christmas",
-      "query": "christmas gift",
-      "score": 20,
+      "id": "98937b42cb",
+      "title": "scarlett johansson",
+      "query": "scarlett johansson",
+      "score": 42,
       "rank": 2
     }
   ],
   "history": {
-    "date": "2026-12-26",
-    "previous_date": "2026-12-25",
-    "new_count": 1
+    "date": "2026-12-27",
+    "previous_date": "2026-12-26",
+    "new_count": 2
   }
 }

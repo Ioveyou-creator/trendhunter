@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-26T02:22:06+00:00",
+  "fetched_at": "2026-12-27T01:35:16+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "aaron donald",
-      "traffic": 20000,
-      "traffic_label": "20000+",
-      "pub_date": "Fri, 25 Dec 2026 17:30:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNqFgqv6qmvu1GaiwWsJKs5yU4Hp44twsfmdoZvK-IExcIRzgyGjbVrvk3kDM",
+      "keyword": "pacers vs utah jazz",
+      "traffic": 5000,
+      "traffic_label": "5000+",
+      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyFlh01dx0CO6voUCEzaDQ6SUsv4qXjSWXogYek_OU1IQ2B9IxNNgB6XgNh4Q",
       "news": [
         {
-          "title": "Jason Myers' 57-yard FG trims Rams' lead 7-3",
-          "url": "https://www.nfl.com/videos/jason-myers-57-yard-fg-trims-rams-lead-7-3",
-          "source": "NFL.com"
-        },
-        {
-          "title": "NFL playoff picture: How the Vikings can clinch a playoff spot in Week 16",
-          "url": "https://www.sbnation.com/nfl/1140700/minnesota-vikings-playoff-picture-clinching-scenarios-tiebreakers-week-16",
-          "source": "SB Nation"
-        },
-        {
-          "title": "Lions forge into first-place tie in NFC North, complete season sweep of Vikings",
-          "url": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
+          "title": "Pacers 118-114 Jazz (Dec 26, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap?gameId=401910189",
           "source": "ESPN"
+        },
+        {
+          "title": "Game Rewind: Pacers at Jazz",
+          "url": "https://www.nba.com/pacers/news/game-rewind-pacers-118-jazz-114",
+          "source": "NBA.com"
+        },
+        {
+          "title": "Indiana Pacers vs Utah Jazz Prediction, Picks & Odds | NBA Saturday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/indiana-pacers-vs-utah-jazz-prediction-odds-6019995/",
+          "source": "Sportsgambler"
         }
       ]
     },
     {
-      "keyword": "mixon",
-      "traffic": 5000,
-      "traffic_label": "5000+",
-      "pub_date": "Fri, 25 Dec 2026 18:00:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIhag7HK3vvkuuw7WFluQ4wOlyfUaVu_0GrtxEVBvq7NoYn4T3xU5lJoVOzCo",
+      "keyword": "david bailey",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDoJQo_QL-VXvDw-t1dsrTkZfyw8vfWQR1OS1IufJnNzBYHMAwVLJqPLgMebo",
       "news": [
         {
-          "title": "Seahawks elevate RB Joe Mixon off practice squad to play vs. Rams",
-          "url": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
+          "title": "Kearse rooting for Jets' Bailey to break his rookie sack record",
+          "url": "https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record",
           "source": "ESPN"
         },
         {
-          "title": "Source: Seahawks currently plan to start RB Joe Mixon vs. Rams",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/source-seahawks-currently-plan-to-start-rb-joe-mixon-vs-rams",
+          "title": "Jevon Kearse rooting for David Bailey to break his rookie sacks record",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jevon-kearse-rooting-for-david-bailey-to-break-his-rookie-sacks-record",
           "source": "NBC Sports"
         },
         {
-          "title": "“Feels Like an Absolute Set Up,” “This Gotta Be a Joke”: Fans Disappointed as Seahawks Reportedly Turn to Joe Mixon Over Emanuel Wilson for Week 16 Clash vs. Rams",
-          "url": "https://sports.yahoo.com/nfl/articles/feels-absolute-set-gotta-joke-223659703.html",
+          "title": "Jevon Kearse actively rooting for Jets' David Bailey to break NFL rookie sack record",
+          "url": "https://sports.yahoo.com/nfl/article/jevon-kearse-actively-rooting-for-jets-david-bailey-to-break-nfl-rookie-sack-record-231527129.html",
           "source": "Yahoo Sports"
         }
       ]
     },
     {
-      "keyword": "peso mexicano",
+      "keyword": "justin jefferson",
       "traffic": 2000,
       "traffic_label": "2000+",
-      "pub_date": "Fri, 25 Dec 2026 18:00:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOoUObQ51rxlEwCBZWfxT4c96oYSoTycCkgsJy5JdvUBCXWmc41u4EwCwadFY",
+      "pub_date": "Sat, 26 Dec 2026 17:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPsTxqocNL_4Fb1F-43hoHsMxzT1uZapWQsjpYRt5CjyAtmCVUH9XxaipwVZI",
       "news": [
         {
-          "title": "Así está el dólar en México hoy: tipo de cambio y cotizaciones en bancos",
-          "url": "https://www.dallasnews.com/espanol/al-dia/mexico/article/precio-dolar-mexico-hoy-viernes-25-diciembre-2026-22597332.php",
-          "source": "Dallas News"
+          "title": "Vikings' Justin Jefferson can make NFL history twice with just 25 yards vs. Commanders",
+          "url": "https://thevikingage.com/minnesota-vikings-justin-jefferson-nfl-receiving-record-commanders",
+          "source": "The Viking Age"
         },
         {
-          "title": "Precio del dólar HOY viernes 25 de diciembre de 2026: Así cotiza el tipo de cambio en México",
-          "url": "https://www.milenio.com/negocios/precio-del-dolar-hoy-25-diciembre-2026-a-cuanto-cotiza-en-vivo-atm",
-          "source": "Milenio"
+          "title": "NFL Career Receiving Yards Leaders: The All-Time Top 15",
+          "url": "https://1075thefan.com/738602/nfl-career-receiving-yards-leaders/",
+          "source": "93.5 / 107.5 The Fan"
         },
         {
-          "title": "Precio del dólar hoy en México: cotización de apertura del 25 de diciembre",
-          "url": "https://www.infobae.com/mexico/2026/12/25/precio-del-dolar-hoy-en-mexico-cotizacion-de-apertura-del-25-de-diciembre/",
-          "source": "Infobae"
+          "title": "Live updates: Vikings host Commanders with playoff spot at stake",
+          "url": "https://www.fox9.com/live-blog/sports/live-updates-vikings-host-commanders-playoff-spot-stake",
+          "source": "FOX 9 Minneapolis-St. Paul"
         }
       ]
     },
     {
-      "keyword": "scarlett johansson",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Fri, 25 Dec 2026 17:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROYEnIpzy0zdMw4bbE_RM45_jnigsCMHynYREBJAvlV7zXttxZa8CA5G8vOjM",
+      "keyword": "brandon aiyuk",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Sat, 26 Dec 2026 17:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM3F3BrG7qR2wSUhGLQ9FcNlGqbd6YhJL37ow8jPvyDXNOndmhIhY_ZVFU_I8",
       "news": [
         {
-          "title": "Scarlett Johansson Reveals How Her Son’s Home Alone Obsession Almost Led to a Real-Life Injury (Exclusive)",
-          "url": "https://people.com/scarlett-johansson-reveals-sons-home-alone-obsession-almost-led-real-life-injury-exclusive-12402731",
-          "source": "People.com"
+          "title": "Brandon Aiyuk: Not elevated for Week 16",
+          "url": "https://www.cbssports.com/fantasy/football/news/brandon-aiyuk-not-elevated-for-week-16/",
+          "source": "CBS Sports"
         },
         {
-          "title": "Scarlett Johansson Says Her 5-Year-Old Son’s ‘Home Alone’ Obsession Nearly Sent Her to the ER",
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/scarlett-johansson-says-her-5-233054381.html",
-          "source": "Yahoo"
+          "title": "Commanders' Brandon Aiyuk experiment risks becoming a wasted exercise",
+          "url": "https://riggosrag.com/washington-commanders-brandon-aiyuk-experiment-risks-becoming-wasted-exercise",
+          "source": "Riggo's Rag"
         },
         {
-          "title": "Scarlett Johansson Recalls Scary Incident Involving Son's 'Home Alone' Obsession, 'Almost Killed Me'",
-          "url": "https://www.bollywoodshaadis.com/articles/scarlett-johansson-recalls-scary-incident-involving-son-home-alone-obsession-88001",
-          "source": "BollywoodShaadis"
+          "title": "‘Chasing This Guy Like a Dog,’ ‘It Is Embarrassing’ — Analyst Sounds Off at Commanders Over ‘Desperate’ Brandon Aiyuk Signing",
+          "url": "https://www.newsbreak.com/pro-football-sports-network-299253692/5090121783150-chasing-this-guy-like-a-dog-it-is-embarrassing-analyst-sounds-off-at-commanders-over-desperate-brandon-aiyuk-signing",
+          "source": "NewsBreak: Local News & Alerts"
         }
       ]
     },
     {
-      "keyword": "myles garrett",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Fri, 25 Dec 2026 17:30:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIuIU-3YHCudJIjcAD4HfRP904AVX8ML_mf59u6ZylvI7hIyzRJyIuSbnctQs",
+      "keyword": "tj hockenson",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbFhA_GwCO1RDfJn--1zSZWUrnkaZSvj4fnuC5dAMQ3m0SwunRrGgm7vOs89c",
       "news": [
         {
-          "title": "Myles Garrett is active for Rams-Seahawks on Christmas",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-is-active-for-rams-seahawks-on-christmas",
+          "title": "T.J. Hockenson up to full practice, Kyle Van Noy remains out",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-hockenson-up-to-full-practice-kyle-van-noy-remains-out",
           "source": "NBC Sports"
         },
         {
-          "title": "Omar Speights and Larrell Murchison among Rams' inactives for Week 16 at Seahawks",
-          "url": "https://www.therams.com/news/omar-speights-and-larrell-murchison-among-rams-inactives-for-week-16-2026-at-seahawks",
-          "source": "Rams"
+          "title": "Vikings injury update: Is T.J. Hockenson playing in Week 16?",
+          "url": "https://sports.yahoo.com/nfl/articles/vikings-injury-t-j-hockenson-182459099.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Myles Garrett Active in Week 16",
-          "url": "https://www.thefantasyfootballers.com/news/655227/-active-in-week-16/",
-          "source": "Fantasy Footballers Podcast"
+          "title": "T.J. Hockenson Fantasy Football Week 16: Stats and Projections vs. Commanders",
+          "url": "https://www.fanduel.com/research/t-j-hockenson-nfl-fantasy-week-16-vs-commanders-2026",
+          "source": "FanDuel"
         }
       ]
     },
     {
-      "keyword": "jaxon smith njigba",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Fri, 25 Dec 2026 17:30:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnnNY_J37ncTT0yMdM4B2PB79jqYiJTrf9qsHgGqWLyDWeUIhVYsNszG4sNs4",
-      "news": [
-        {
-          "title": "Richard Sherman calls out NFL MVP bias over Jaxon Smith-Njigba’s chances",
-          "url": "https://12thmanrising.com/richard-sherman-calls-out-nfl-mvp-bias-over-jaxon-smith-njigba-chances",
-          "source": "12th Man Rising"
-        },
-        {
-          "title": "Pro Football: 2026-27 AP Offensive Player of the Year Winner Odds and Predictions",
-          "url": "https://mlq.ai/prediction/market/pro-football-2026-27-ap-offensive-player-of-the-year-winner/",
-          "source": "MLQ.ai"
-        },
-        {
-          "title": "Jahmyr Gibbs vs. Jaxon Smith-Njigba: One all-time great season will be snubbed from 2026 NFL awards",
-          "url": "https://www.sportingnews.com/en/nfl/news/jaxon-smith-njigba-jahmyr-gibbs-nfl-offensive-player-year-race/ce0c0e5a64d5aed75a291597",
-          "source": "www.sportingnews.com"
-        }
-      ]
-    },
-    {
-      "keyword": "clima para amanhã",
+      "keyword": "jason kelce",
       "traffic": 1000,
       "traffic_label": "1000+",
-      "pub_date": "Fri, 25 Dec 2026 17:40:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVAkbW_S-QIjUgj7Y8fleQ01NHNgeEWvtjz0BtbWhb6A_gtmZJ1JhsYYSLKgQ",
+      "pub_date": "Sat, 26 Dec 2026 17:00:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHubQzt1NgyhM_Rup6bL9DIevMAIu5BIqqDnyeQyEMQK9xek0iVj8VvbuMLPs",
       "news": [
         {
-          "title": "Previsão do tempo em Manaus indica máxima de 32 °C",
-          "url": "https://diario.dopovo.com.br/2026/12/25/previsao-do-tempo-manaus-am-2026-12-25/",
-          "source": "Jornal Diário do Povo"
+          "title": "Why Jason Kelce is joining an unusual three-man NFL broadcast team Saturday",
+          "url": "https://www.cleveland.com/news/2026/12/why-jason-kelce-is-joining-an-unusual-three-man-nfl-broadcast-team-saturday.html",
+          "source": "Cleveland.com"
         },
         {
-          "title": "Manaus terá domingo de calor intenso, com máxima de 33°C e pancadas de chuva",
-          "url": "https://www.portalmarcossantos.com.br/2026/12/20/previsao-tempo-manaus-domingo-calor-chuva-passageira/",
-          "source": "Portal do Marcos Santos"
+          "title": "Who are the announcers for the Commanders vs Vikings game? NFL Week 16 commentators",
+          "url": "https://en.as.com/nfl/who-are-the-announcers-for-the-commanders-vs-vikings-game-nfl-week-16-commentators-f202612-n/",
+          "source": "Diario AS"
         },
         {
-          "title": "Previsão do tempo em Manaus hoje: veja como fica o clima nesta sexta-feira",
-          "url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-manaus-hoje-veja-como-fica-o-clima-nesta-sexta-feira,f59f4796b2cc2648906a6634161e60cdevoxn4s8.html",
-          "source": "Terra"
+          "title": "Announcers, Referees and Jersey Combination for Vikings' Week 16 Game",
+          "url": "https://www.aol.com/articles/announcers-referees-jersey-combination-vikings-052116000.html",
+          "source": "AOL.com"
         }
       ]
     },
     {
-      "keyword": "rudy gobert",
+      "keyword": "jalen green",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Fri, 25 Dec 2026 17:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfsam0gS3oY2Qv_loDMkQuGqertq9_Eiiqtor5B6sxuHRX0acVGAW-pi2bxpc",
+      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH5DCGIyJNF5T4qChZuAaDLEW_4hb6GTtZ2RzrsBeYl7Sbp99OmwPoo9PV9uk",
       "news": [
         {
-          "title": "Anthony Davis is an upgrade over Rudy Gobert, but Timberwolves are right to avoid a trade",
-          "url": "https://dunkingwithwolves.com/anthony-davis-is-an-upgrade-over-rudy-gobert-but-timberwolves-are-right-to-avoid-a-trade",
-          "source": "Dunking with Wolves"
+          "title": "NOR starts Fears, Green, Porter, Zion, Jordan",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/nor-starts-fears-green-porter-zion-jordan",
+          "source": "NBC Sports"
         },
         {
-          "title": "New Rudy Gobert Rumors on Wolves' Contract Stance Ahead of NBA Trade Deadline",
-          "url": "https://bleacherreport.com/articles/25548431-new-rudy-gobert-rumors-wolves-contract-stance-ahead-nba-trade-deadline",
+          "title": "DeAndre Jordan News: Starting vs. Brooklyn",
+          "url": "https://www.rotowire.com/basketball/headlines/deandre-jordan-news-starting-vs-brooklyn-545622",
+          "source": "RotoWire"
+        },
+        {
+          "title": "Pelicans' DeAndre Jordan: Starting vs. Brooklyn",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/pelicans-deandre-jordan-starting-vs-brooklyn/",
+          "source": "CBS Sports"
+        }
+      ]
+    },
+    {
+      "keyword": "dan quinn",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV-c-0rkq-vKTorkjiIldeX6IKOApwcIMk0uDlM9nHMZcEthBN82JpgQTYJ8E",
+      "news": [
+        {
+          "title": "Commanders risk repeating history if they fire Dan Quinn without a plan",
+          "url": "https://riggosrag.com/washington-commanders-risk-repeating-history-fire-dan-quinn-without-plan",
+          "source": "Riggo's Rag"
+        },
+        {
+          "title": "Dan Quinn's Commanders' Hot Seat Updated in New NFL Rumors After Loss to Andy Dalton, Falcons",
+          "url": "https://bleacherreport.com/articles/25548461-dan-quinns-commanders-hot-seat-updated-new-nfl-rumors-after-loss-andy-dalton-falcons",
           "source": "Bleacher Report"
         },
         {
-          "title": "Cavaliers Discussed Anthony Davis Trade, but Price Was Too High",
-          "url": "https://bvmsports.com/2026/12/23/cavaliers-discussed-anthony-davis-trade-but-price-was-too-high/",
-          "source": "BVM Sports"
+          "title": "Commanders Likely To Overhaul Coaching Staff",
+          "url": "https://www.profootballrumors.com/2026/12/commanders-likely-to-overhaul-coaching-staff",
+          "source": "ProFootballRumors.com"
         }
       ]
     },
     {
-      "keyword": "pamela anderson",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Fri, 25 Dec 2026 17:50:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXtAnJiVJci4g-1xEpt9nGQK7TuD3TudeNHVMdWGJplTwBYiTeHzHOrrBo5aM",
+      "keyword": "amy poehler",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvJOqNQrdWHnDNFiEobXGcbYyI1LYxxNSIWgiYyTD2SildWWA-xF6nZLTlUCo",
       "news": [
         {
-          "title": "Alix Earle References Pamela Anderson With New Wispy Bangs",
-          "url": "https://sg.news.yahoo.com/alix-earle-references-pamela-anderson-153841248.html",
-          "source": "Yahoo News Singapore"
+          "title": "‘Parks and Rec’ costars Amy Poehler and Aubrey Plaza reunite at Knicks game on Christmas Day",
+          "url": "https://ew.com/parks-and-rec-costars-amy-poehler-aubrey-plaza-reunite-12415980",
+          "source": "Entertainment Weekly"
         },
         {
-          "title": "Alix Earle’s New Pamela Anderson-Inspired Bangs Are the It-Girl Style of 2027",
-          "url": "https://swimsuit.si.com/beauty/alix-earle-new-pamela-anderson-inspired-bangs",
-          "source": "Sports Illustrated Swimsuit"
+          "title": "Celebrities show their Christmas spirit at the Knicks game: Ben Stiller, Meg Ryan, Amy Poehler and more",
+          "url": "https://pagesix.com/2026/12/25/photos/all-the-celebrities-at-the-knicks-christmas-game-at-madison-square-garden/",
+          "source": "Page Six"
         },
         {
-          "title": "Alix Earle References Pamela Anderson With New Wispy Bangs",
-          "url": "https://wwd.com/pop-culture/celebrity-news/alix-earle-references-pamela-anderson-wispy-bangs-1239510905/",
-          "source": "WWD"
+          "title": "Every Celebrity Spotted at the NBA’s 2026 Christmas Day Games",
+          "url": "https://www.si.com/nba/every-celebrity-spotted-at-nba-2026-christmas-day-games",
+          "source": "Sports Illustrated"
         }
       ]
     },
     {
-      "keyword": "jason statham movies",
+      "keyword": "pistons - bulls",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Fri, 25 Dec 2026 17:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwsuC8iVQo4mqwZDOzb1goXKmAjulknwcS9GULDAZYAYMzeWaBoPTnkVSrPvc",
+      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOICuZ34AT_t30YOXeIgnfz1Q6pnZdK95iFuk4QecTQOn-uKLOIGKIHHQ8TxU",
       "news": [
         {
-          "title": "Jason Statham Takes on a ‘Tulsa King’ Star in Free Streaming’s Newest Thriller",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/jason-statham-takes-tulsa-king-101512736.html",
-          "source": "Yahoo"
+          "title": "Detroit Pistons vs Chicago Bulls Prediction, Picks & Odds | NBA Saturday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/detroit-pistons-vs-chicago-bulls-prediction-odds-6019999/",
+          "source": "Sportsgambler"
         },
         {
-          "title": "Jason Statham Meets 'Reacher' in 100-Minute Action Thriller That Shoots Onto Netflix Next Month",
-          "url": "https://www.imdb.com/news/ni66156533/?ref_=int_nwr_4",
-          "source": "IMDb"
+          "title": "Bulls vs. Pistons Preview: How to Watch, Injury Report & Odds",
+          "url": "https://sports.yahoo.com/nba/articles/bulls-vs-pistons-preview-watch-220030749.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Jason Statham Takes on a ‘Tulsa King’ Star in Free Streaming’s Newest Thriller",
-          "url": "https://collider.com/jason-statham-homefront-streaming-plex-january-2026/",
-          "source": "Collider"
+          "title": "Pistons vs Bulls Prediction, Picks & Best Bet for Tonight’s NBA Game",
+          "url": "https://www.covers.com/nba/pistons-vs-bulls-prediction-picks-dec-26-2026",
+          "source": "Covers.com"
         }
       ]
     }

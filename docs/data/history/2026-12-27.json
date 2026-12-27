@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-27",
+ "candidates": [
+  {
+   "id": "1555f360f0",
+   "title": "Valentine's Day",
+   "query": "valentines gift",
+   "score": 43,
+   "rank": 1
+  },
+  {
+   "id": "86b4442fdd",
+   "title": "brandon aiyuk",
+   "query": "brandon aiyuk",
+   "score": 39,
+   "rank": 2
+  },
+  {
+   "id": "1b83d58df2",
+   "title": "jalen green",
+   "query": "jalen green",
+   "score": 37,
+   "rank": 3
+  }
+ ]
+}
