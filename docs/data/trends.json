@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-27T01:35:16+00:00",
+  "fetched_at": "2026-12-28T02:11:23+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "pacers vs utah jazz",
-      "traffic": 5000,
-      "traffic_label": "5000+",
-      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyFlh01dx0CO6voUCEzaDQ6SUsv4qXjSWXogYek_OU1IQ2B9IxNNgB6XgNh4Q",
-      "news": [
-        {
-          "title": "Pacers 118-114 Jazz (Dec 26, 2026) Game Recap",
-          "url": "https://www.espn.com/nba/recap?gameId=401910189",
-          "source": "ESPN"
-        },
-        {
-          "title": "Game Rewind: Pacers at Jazz",
-          "url": "https://www.nba.com/pacers/news/game-rewind-pacers-118-jazz-114",
-          "source": "NBA.com"
-        },
-        {
-          "title": "Indiana Pacers vs Utah Jazz Prediction, Picks & Odds | NBA Saturday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/indiana-pacers-vs-utah-jazz-prediction-odds-6019995/",
-          "source": "Sportsgambler"
-        }
-      ]
-    },
-    {
-      "keyword": "david bailey",
+      "keyword": "jk dobbins",
       "traffic": 2000,
       "traffic_label": "2000+",
-      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDoJQo_QL-VXvDw-t1dsrTkZfyw8vfWQR1OS1IufJnNzBYHMAwVLJqPLgMebo",
+      "pub_date": "Sun, 27 Dec 2026 17:40:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTefAM9lIGH9lWFJz1YPl2qW4GBDyJsHQsTyJFhupLs0KzDZhkEAv0Q9DuiB0s",
       "news": [
         {
-          "title": "Kearse rooting for Jets' Bailey to break his rookie sack record",
-          "url": "https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record",
-          "source": "ESPN"
+          "title": "Ex-Broncos running back named among biggest free agent busts of 2026",
+          "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/27/nfl-jk-dobbins-among-biggest-free-agency-busts/93318362007/",
+          "source": "Broncos Wire"
         },
         {
-          "title": "Jevon Kearse rooting for David Bailey to break his rookie sacks record",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jevon-kearse-rooting-for-david-bailey-to-break-his-rookie-sacks-record",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "Jevon Kearse actively rooting for Jets' David Bailey to break NFL rookie sack record",
-          "url": "https://sports.yahoo.com/nfl/article/jevon-kearse-actively-rooting-for-jets-david-bailey-to-break-nfl-rookie-sack-record-231527129.html",
-          "source": "Yahoo Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "justin jefferson",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Sat, 26 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPsTxqocNL_4Fb1F-43hoHsMxzT1uZapWQsjpYRt5CjyAtmCVUH9XxaipwVZI",
-      "news": [
-        {
-          "title": "Vikings' Justin Jefferson can make NFL history twice with just 25 yards vs. Commanders",
-          "url": "https://thevikingage.com/minnesota-vikings-justin-jefferson-nfl-receiving-record-commanders",
-          "source": "The Viking Age"
-        },
-        {
-          "title": "NFL Career Receiving Yards Leaders: The All-Time Top 15",
-          "url": "https://1075thefan.com/738602/nfl-career-receiving-yards-leaders/",
-          "source": "93.5 / 107.5 The Fan"
-        },
-        {
-          "title": "Live updates: Vikings host Commanders with playoff spot at stake",
-          "url": "https://www.fox9.com/live-blog/sports/live-updates-vikings-host-commanders-playoff-spot-stake",
-          "source": "FOX 9 Minneapolis-St. Paul"
-        }
-      ]
-    },
-    {
-      "keyword": "brandon aiyuk",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Sat, 26 Dec 2026 17:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM3F3BrG7qR2wSUhGLQ9FcNlGqbd6YhJL37ow8jPvyDXNOndmhIhY_ZVFU_I8",
-      "news": [
-        {
-          "title": "Brandon Aiyuk: Not elevated for Week 16",
-          "url": "https://www.cbssports.com/fantasy/football/news/brandon-aiyuk-not-elevated-for-week-16/",
-          "source": "CBS Sports"
-        },
-        {
-          "title": "Commanders' Brandon Aiyuk experiment risks becoming a wasted exercise",
-          "url": "https://riggosrag.com/washington-commanders-brandon-aiyuk-experiment-risks-becoming-wasted-exercise",
-          "source": "Riggo's Rag"
-        },
-        {
-          "title": "‘Chasing This Guy Like a Dog,’ ‘It Is Embarrassing’ — Analyst Sounds Off at Commanders Over ‘Desperate’ Brandon Aiyuk Signing",
-          "url": "https://www.newsbreak.com/pro-football-sports-network-299253692/5090121783150-chasing-this-guy-like-a-dog-it-is-embarrassing-analyst-sounds-off-at-commanders-over-desperate-brandon-aiyuk-signing",
+          "title": "Ex-Eagles Starter Called NFL’s Biggest Free Agent Bust",
+          "url": "https://www.newsbreak.com/news/5091315248479-ex-eagles-starter-called-nfl-s-biggest-free-agent-bust",
           "source": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Ex-Broncos Starter Called NFL’s Biggest Free Agent Bust",
+          "url": "https://sports.yahoo.com/nfl/articles/ex-broncos-starter-called-nfl-233434665.html",
+          "source": "Yahoo Sports"
         }
       ]
     },
     {
-      "keyword": "tj hockenson",
+      "keyword": "rob lowe",
       "traffic": 1000,
       "traffic_label": "1000+",
-      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbFhA_GwCO1RDfJn--1zSZWUrnkaZSvj4fnuC5dAMQ3m0SwunRrGgm7vOs89c",
+      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHkEfyJlkU2znyNsZAYNjf550ctIJ6QQGXyCVGAXOw3eEl9xeTGPgnrOmC_nM",
       "news": [
         {
-          "title": "T.J. Hockenson up to full practice, Kyle Van Noy remains out",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-hockenson-up-to-full-practice-kyle-van-noy-remains-out",
-          "source": "NBC Sports"
+          "title": "Rob Lowe Recalls Getting Kicked in the Crotch by His Son After Dressing Up as Bigfoot to Scare His Kids (Exclusive)",
+          "url": "https://people.com/rob-lowe-kicked-in-the-crotch-by-his-son-exclusive-12411101",
+          "source": "People.com"
         },
         {
-          "title": "Vikings injury update: Is T.J. Hockenson playing in Week 16?",
-          "url": "https://sports.yahoo.com/nfl/articles/vikings-injury-t-j-hockenson-182459099.html",
+          "title": "Chad Lowe Details His Search for Meaning 2 Months After Daughter Fiona’s Death",
+          "url": "https://www.eonline.com/news/1439072/chad-lowe-details-search-for-meaning-after-daughter-fionas-death",
+          "source": "E! News"
+        },
+        {
+          "title": "Chad Lowe's new message for late daughter Fiona, 13, is beyond heartbreaking",
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/chad-lowes-message-daughter-fiona-194411486.html",
+          "source": "Yahoo"
+        }
+      ]
+    },
+    {
+      "keyword": "montaric brown",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Sun, 27 Dec 2026 17:40:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUbW6ZR63mJ-7TTAYDKUs7NBExFmWs-NQl1bazJc-tWlaT116WlUF48GXeWqw",
+      "news": [
+        {
+          "title": "Jaguars 16-10 Texans (Dec 20, 2026) Game Recap",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873132",
+          "source": "ESPN"
+        },
+        {
+          "title": "O-Zone: Back-to-Back",
+          "url": "https://www.jaguars.com/news/o-zone-back-to-back",
+          "source": "Jacksonville Jaguars"
+        },
+        {
+          "title": "Jaguars clinch division with win over Texans, are back-to-back AFC South champs for first time",
+          "url": "https://www.nfl.com/news/jaguars-clinch-afc-south-win-texans",
+          "source": "NFL.com"
+        }
+      ]
+    },
+    {
+      "keyword": "lucy guo",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Sun, 27 Dec 2026 17:40:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpW2IAtymvsEDSAPHw7av3wi967NxYVi7HGrjk0Kkob12OB6PlGKVLF1g0ENs",
+      "news": [
+        {
+          "title": "Billionaire Lucy Guo Pledges a Wish a Day Until Christmas. ‘We’re in a Position to Help, So Why Not?’",
+          "url": "https://finance.yahoo.com/small-business/articles/billionaire-lucy-guo-pledges-wish-174718615.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Billionaire Lucy Guo is paying for strangers' Christmas wishes, from rent money to Botox",
+          "url": "https://fortune.com/2026/12/19/billionaire-lucy-guo-granting-strangers-christmas-wishes-from-rent-botox-designer-shoes-givespree/",
+          "source": "Fortune"
+        },
+        {
+          "title": "Billionaire Lucy Guo’s Christmas Giveaway Reveals What Americans Truly Want",
+          "url": "https://www.newsweek.com/lucy-guo-givespree-christmas-wish-giveaway-app-scale-ai-12857574",
+          "source": "Newsweek"
+        }
+      ]
+    },
+    {
+      "keyword": "anthony campanile",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKA7xF2eIOT405M_5r7n5CV9KvVlUFbDuQ7hLFUaV0TqEAjLrWXCChLgVnk2s",
+      "news": [
+        {
+          "title": "Jaguars defense has been unyielding on fourth down in recent games",
+          "url": "https://www.miamiherald.com/sports/article318720193.html",
+          "source": "Miami Herald"
+        },
+        {
+          "title": "Jaguars’ Travon Walker Doesn’t Hold Back On Fourth-Down Stops",
+          "url": "https://www.newsbreak.com/dallas-sports-journal-325793972/5089698023130-jaguars-travon-walker-doesn-t-hold-back-on-fourth-down-stops",
+          "source": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Jaguars defensive coordinator Anthony Campanile praises Dallas offense",
+          "url": "https://www.jacksonville.com/videos/sports/nfl/jaguars/2026/12/24/jacksonville-jaguars-dallas-cowboys-nfl-football-anthony-campanile-dak-prescott/93371715007/",
+          "source": "The Florida Times-Union"
+        }
+      ]
+    },
+    {
+      "keyword": "jake ferguson",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaxcoDeLlbs19KioNYPTdji-udr4iWBM-S3HisDAhvq-KPd7qU4DFM5upNIY0",
+      "news": [
+        {
+          "title": "Cowboys’ next solution at TE may still be playing meaningful football",
+          "url": "https://sports.yahoo.com/nfl/articles/cowboys-next-solution-te-may-160027374.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "T.J. Hockenson Fantasy Football Week 16: Stats and Projections vs. Commanders",
-          "url": "https://www.fanduel.com/research/t-j-hockenson-nfl-fantasy-week-16-vs-commanders-2026",
-          "source": "FanDuel"
-        }
-      ]
-    },
-    {
-      "keyword": "jason kelce",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Sat, 26 Dec 2026 17:00:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHubQzt1NgyhM_Rup6bL9DIevMAIu5BIqqDnyeQyEMQK9xek0iVj8VvbuMLPs",
-      "news": [
-        {
-          "title": "Why Jason Kelce is joining an unusual three-man NFL broadcast team Saturday",
-          "url": "https://www.cleveland.com/news/2026/12/why-jason-kelce-is-joining-an-unusual-three-man-nfl-broadcast-team-saturday.html",
-          "source": "Cleveland.com"
-        },
-        {
-          "title": "Who are the announcers for the Commanders vs Vikings game? NFL Week 16 commentators",
-          "url": "https://en.as.com/nfl/who-are-the-announcers-for-the-commanders-vs-vikings-game-nfl-week-16-commentators-f202612-n/",
-          "source": "Diario AS"
-        },
-        {
-          "title": "Announcers, Referees and Jersey Combination for Vikings' Week 16 Game",
-          "url": "https://www.aol.com/articles/announcers-referees-jersey-combination-vikings-052116000.html",
+          "title": "Young Cowboys backup getting audition for starting role in 2027",
+          "url": "https://www.aol.com/articles/young-cowboys-backup-getting-audition-133212000.html",
           "source": "AOL.com"
+        },
+        {
+          "title": "Cowboys TE Jake Ferguson has season-ending surgery",
+          "url": "https://www.espn.com/nfl/story/_/id/50867378/cowboys-te-jake-ferguson-season-ending-surgery",
+          "source": "ESPN"
         }
       ]
     },
     {
-      "keyword": "jalen green",
+      "keyword": "afc south",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH5DCGIyJNF5T4qChZuAaDLEW_4hb6GTtZ2RzrsBeYl7Sbp99OmwPoo9PV9uk",
+      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTU_JtP1CyKwzRylfJtt2OZkKP2lAaMmjFJsOLJALtLHdIzsXG6647BNCs45pE",
       "news": [
         {
-          "title": "NOR starts Fears, Green, Porter, Zion, Jordan",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/nor-starts-fears-green-porter-zion-jordan",
+          "title": "We aren’t talking enough about how Travis Hunter is making history",
+          "url": "https://www.bigcatcountry.com/jacksonville-jaguars-analysis/93062/travis-hunter-is-quietly-making-history-for-the-jaguars",
+          "source": "Big Cat Country"
+        },
+        {
+          "title": "Year 2 Redo: Travis Hunter Is Now A Defensive Star Who Could Get Jaguars Over The Hump",
+          "url": "https://www.foxsports.com/stories/nfl/travis-hunter-jaguars-cornerback",
+          "source": "FOX Sports"
+        },
+        {
+          "title": "Travis Hunter named the AFC defensive player of the week",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-named-the-afc-defensive-player-of-the-week",
           "source": "NBC Sports"
-        },
-        {
-          "title": "DeAndre Jordan News: Starting vs. Brooklyn",
-          "url": "https://www.rotowire.com/basketball/headlines/deandre-jordan-news-starting-vs-brooklyn-545622",
-          "source": "RotoWire"
-        },
-        {
-          "title": "Pelicans' DeAndre Jordan: Starting vs. Brooklyn",
-          "url": "https://www.cbssports.com/fantasy/basketball/news/pelicans-deandre-jordan-starting-vs-brooklyn/",
-          "source": "CBS Sports"
         }
       ]
     },
     {
-      "keyword": "dan quinn",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV-c-0rkq-vKTorkjiIldeX6IKOApwcIMk0uDlM9nHMZcEthBN82JpgQTYJ8E",
-      "news": [
-        {
-          "title": "Commanders risk repeating history if they fire Dan Quinn without a plan",
-          "url": "https://riggosrag.com/washington-commanders-risk-repeating-history-fire-dan-quinn-without-plan",
-          "source": "Riggo's Rag"
-        },
-        {
-          "title": "Dan Quinn's Commanders' Hot Seat Updated in New NFL Rumors After Loss to Andy Dalton, Falcons",
-          "url": "https://bleacherreport.com/articles/25548461-dan-quinns-commanders-hot-seat-updated-new-nfl-rumors-after-loss-andy-dalton-falcons",
-          "source": "Bleacher Report"
-        },
-        {
-          "title": "Commanders Likely To Overhaul Coaching Staff",
-          "url": "https://www.profootballrumors.com/2026/12/commanders-likely-to-overhaul-coaching-staff",
-          "source": "ProFootballRumors.com"
-        }
-      ]
-    },
-    {
-      "keyword": "amy poehler",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvJOqNQrdWHnDNFiEobXGcbYyI1LYxxNSIWgiYyTD2SildWWA-xF6nZLTlUCo",
-      "news": [
-        {
-          "title": "‘Parks and Rec’ costars Amy Poehler and Aubrey Plaza reunite at Knicks game on Christmas Day",
-          "url": "https://ew.com/parks-and-rec-costars-amy-poehler-aubrey-plaza-reunite-12415980",
-          "source": "Entertainment Weekly"
-        },
-        {
-          "title": "Celebrities show their Christmas spirit at the Knicks game: Ben Stiller, Meg Ryan, Amy Poehler and more",
-          "url": "https://pagesix.com/2026/12/25/photos/all-the-celebrities-at-the-knicks-christmas-game-at-madison-square-garden/",
-          "source": "Page Six"
-        },
-        {
-          "title": "Every Celebrity Spotted at the NBA’s 2026 Christmas Day Games",
-          "url": "https://www.si.com/nba/every-celebrity-spotted-at-nba-2026-christmas-day-games",
-          "source": "Sports Illustrated"
-        }
-      ]
-    },
-    {
-      "keyword": "pistons - bulls",
+      "keyword": "tesla cybercab first sale price",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Sat, 26 Dec 2026 17:10:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOICuZ34AT_t30YOXeIgnfz1Q6pnZdK95iFuk4QecTQOn-uKLOIGKIHHQ8TxU",
+      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKdK9ifSEtGPNXZt9y6nC5aB8ERPjKOCay09sgv8fSUdDyzJ97QLdTcQY2X9E",
       "news": [
         {
-          "title": "Detroit Pistons vs Chicago Bulls Prediction, Picks & Odds | NBA Saturday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/detroit-pistons-vs-chicago-bulls-prediction-odds-6019999/",
-          "source": "Sportsgambler"
+          "title": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-got-cybercab-regular-person-180648994.html",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Bulls vs. Pistons Preview: How to Watch, Injury Report & Odds",
-          "url": "https://sports.yahoo.com/nba/articles/bulls-vs-pistons-preview-watch-220030749.html",
+          "title": "Austin man becomes first private owner of Tesla Cybercab",
+          "url": "https://www.kxan.com/news/local/austin/austin-man-becomes-first-private-owner-of-tesla-cybercab/",
+          "source": "KXAN Austin"
+        },
+        {
+          "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
+          "url": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
+          "source": "Teslarati"
+        }
+      ]
+    },
+    {
+      "keyword": "lakers vs grizzlies",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIcPJvhcoj8nyMSxxxK2E8l1VyZ5sAQ4H7zCVSHGMsCUTQIAkTkEkuxbgwBd4",
+      "news": [
+        {
+          "title": "Lakers Notes: Doncic, Reaves, Rotation, James",
+          "url": "https://www.hoopsrumors.com/2026/12/lakers-notes-doncic-reaves-rotation-james.html",
+          "source": "Hoops Rumors"
+        },
+        {
+          "title": "Is Luka Doncic playing tonight? Lakers vs. Grizzlies injury report",
+          "url": "https://sports.yahoo.com/nba/articles/luka-doncic-playing-tonight-lakers-163836358.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Pistons vs Bulls Prediction, Picks & Best Bet for Tonight’s NBA Game",
-          "url": "https://www.covers.com/nba/pistons-vs-bulls-prediction-picks-dec-26-2026",
-          "source": "Covers.com"
+          "title": "Luka Dončić out for Christmas Day game against Sixers",
+          "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers",
+          "source": "NBA.com"
+        }
+      ]
+    },
+    {
+      "keyword": "harry potter episode 3",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT10Yq8-D-jTr4R7b3IcN5Oe9swKf-rE9d201vSTVQ8DpVrXatCbsIpvBbIGQ",
+      "news": [
+        {
+          "title": "Is ‘Harry Potter and the Philosopher’s Stone’ airing a new episode tonight on HBO?",
+          "url": "https://decider.com/2026/12/27/harry-potter-series-new-episode-hbo-tonight-episode-3-release-date/",
+          "source": "Decider"
+        },
+        {
+          "title": "HBO Officially Confirms Release Date for ‘Harry Potter’ Episode 3",
+          "url": "https://collider.com/harry-potter-hbo-release-schedule-episode-3-sunday/",
+          "source": "Collider"
+        },
+        {
+          "title": "Harry Potter Episode 3 is Officially Introducing J.K. Rowling’s Biggest Hogwarts Mystery",
+          "url": "https://www.imdb.com/news/ni66168631/?ref_=int_nwr_1",
+          "source": "IMDb"
         }
       ]
     }
