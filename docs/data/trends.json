@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-28T02:11:23+00:00",
+  "fetched_at": "2026-12-29T04:14:06+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "jk dobbins",
+      "keyword": "jevon holland",
       "traffic": 2000,
       "traffic_label": "2000+",
-      "pub_date": "Sun, 27 Dec 2026 17:40:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTefAM9lIGH9lWFJz1YPl2qW4GBDyJsHQsTyJFhupLs0KzDZhkEAv0Q9DuiB0s",
+      "pub_date": "Mon, 28 Dec 2026 19:40:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmwN9gzCJLdNjCf6zRQ-q9DMk2qo9Q939zm45nPljbRci31NHfs1JF9TOzwBQ",
       "news": [
         {
-          "title": "Ex-Broncos running back named among biggest free agent busts of 2026",
-          "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/27/nfl-jk-dobbins-among-biggest-free-agency-busts/93318362007/",
+          "title": "Inactives: Who's in, who's out for Giants vs. Lions on Monday Night Football",
+          "url": "https://www.giants.com/news/monday-night-football-injury-report-detroit-lions-amon-ra-st-brown-status-deonte-banks-paulson-adebo",
+          "source": "Giants.com"
+        },
+        {
+          "title": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions",
+          "url": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
+          "source": "ESPN"
+        },
+        {
+          "title": "Von Miller Active for Giants vs. Lions; Isaac TeSlaa Inactive",
+          "url": "https://sports.yahoo.com/nfl/articles/von-miller-active-giants-vs-003603392.html",
+          "source": "Yahoo Sports"
+        }
+      ]
+    },
+    {
+      "keyword": "warren buffett",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Mon, 28 Dec 2026 20:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnCdIRh39VI28f6GrYWUObxspY0xN58t7Jn86MPvUyfpAdpuHyOZ0PDiRaHi0",
+      "news": [
+        {
+          "title": "Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-called-bank-america-003710594.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "In 2005, an Indiana RV Maker Went to Omaha to Sell His Company. Warren Buffett Told Him to Name His Own Salary. He Asked for $100,000, Saying, \"I Wouldn't Want to Make More Than My Boss\"",
+          "url": "https://247wallst.com/investing/2026/12/28/in-2005-an-indiana-rv-maker-went-to-omaha-to-sell-his-company-warren-buffett-told-him-to-name-his-own-salary-he-asked-for-100000-saying-i-wouldnt-want-to-make-more-than-my-boss/",
+          "source": "24/7 Wall St."
+        },
+        {
+          "title": "Forest River founder Pete Liegl set a $100,000 ...",
+          "url": "https://pluang.com/en/news-feed/warren-buffett-akuisisi-forest-river-pete-liegl",
+          "source": "Pluang"
+        }
+      ]
+    },
+    {
+      "keyword": "isiah pacheco",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Mon, 28 Dec 2026 19:50:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQp1pm0ayn3I9KdXSoYcP-_lwPHk2OnLl3JH4vXW1-d051Xqfoj9dKlOp94Suo",
+      "news": [
+        {
+          "title": "Lions' Isiah Pacheco: Inactive again",
+          "url": "https://www.cbssports.com/fantasy/football/news/lions-isiah-pacheco-inactive-again/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "Sione Vaki or Tay Martin: Who Should I Start in Week 16? Fantasy Football",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-sione-vaki-tay-martin",
+          "source": "RotoBaller"
+        },
+        {
+          "title": "Injury updates on Isiah Pacheco’s, Sione Vaki’s status vs. Giants",
+          "url": "https://www.prideofdetroit.com/detroit-lions-injuries/186313/detroit-lions-injury-updates-isiah-pachecos-sione-vakis-status-vs-giants",
+          "source": "Pride Of Detroit"
+        }
+      ]
+    },
+    {
+      "keyword": "unicornio negro",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Mon, 28 Dec 2026 19:40:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSudh-n0NtUzOqiv5noZ6jvrfskQxyDN-x8ePL09OjqI2N8tdmUGyYDlzF_d2Q",
+      "news": [
+        {
+          "title": "Mueren el Brujo Mayor «Unicornio Negro» y su esposa tras ataque en Catemaco",
+          "url": "https://avcnoticias.com.mx/atacan-a-balazos-al-unicornio-negro-y-a-su-esposa-en-catemaco/",
+          "source": "AVC Noticias"
+        },
+        {
+          "title": "Brujo “Unicornio Negro” es atacado a balazos en Catemaco; reportan estado grave",
+          "url": "https://diariodelistmo.com/policiaca/atacan-al-unicornio-negro-en-catemaco-esto-se-sabe-sobre-la-agresion-armada-20261228-0079.html",
+          "source": "Diario del Istmo"
+        },
+        {
+          "title": "Doble homicidio de Unicornio Negro y su esposa se registró en medio de la polémica en redes sociales por denuncias de presuntas estafas",
+          "url": "https://www.gobernantes.com/vernota.php?id=539058",
+          "source": "Gobernantes.com"
+        }
+      ]
+    },
+    {
+      "keyword": "peyton manning",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Mon, 28 Dec 2026 20:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0lcJ1Ve9AMYElsTRQJnSOlqo3oRUorEDySEWARK7iOEjKLtYsqdNjAerxrFY",
+      "news": [
+        {
+          "title": "Monday Night Football schedule: Is there a 'ManningCast' tonight?",
+          "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/28/monday-night-football-schedule-is-there-a-manningcast-tonight/93390227007/",
           "source": "Broncos Wire"
         },
         {
-          "title": "Ex-Eagles Starter Called NFL’s Biggest Free Agent Bust",
-          "url": "https://www.newsbreak.com/news/5091315248479-ex-eagles-starter-called-nfl-s-biggest-free-agent-bust",
-          "source": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "Ex-Broncos Starter Called NFL’s Biggest Free Agent Bust",
-          "url": "https://sports.yahoo.com/nfl/articles/ex-broncos-starter-called-nfl-233434665.html",
-          "source": "Yahoo Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "rob lowe",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHkEfyJlkU2znyNsZAYNjf550ctIJ6QQGXyCVGAXOw3eEl9xeTGPgnrOmC_nM",
-      "news": [
-        {
-          "title": "Rob Lowe Recalls Getting Kicked in the Crotch by His Son After Dressing Up as Bigfoot to Scare His Kids (Exclusive)",
-          "url": "https://people.com/rob-lowe-kicked-in-the-crotch-by-his-son-exclusive-12411101",
-          "source": "People.com"
-        },
-        {
-          "title": "Chad Lowe Details His Search for Meaning 2 Months After Daughter Fiona’s Death",
-          "url": "https://www.eonline.com/news/1439072/chad-lowe-details-search-for-meaning-after-daughter-fionas-death",
-          "source": "E! News"
-        },
-        {
-          "title": "Chad Lowe's new message for late daughter Fiona, 13, is beyond heartbreaking",
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/chad-lowes-message-daughter-fiona-194411486.html",
-          "source": "Yahoo"
-        }
-      ]
-    },
-    {
-      "keyword": "montaric brown",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Sun, 27 Dec 2026 17:40:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUbW6ZR63mJ-7TTAYDKUs7NBExFmWs-NQl1bazJc-tWlaT116WlUF48GXeWqw",
-      "news": [
-        {
-          "title": "Jaguars 16-10 Texans (Dec 20, 2026) Game Recap",
-          "url": "https://www.espn.com/nfl/recap/_/gameId/401873132",
-          "source": "ESPN"
-        },
-        {
-          "title": "O-Zone: Back-to-Back",
-          "url": "https://www.jaguars.com/news/o-zone-back-to-back",
-          "source": "Jacksonville Jaguars"
-        },
-        {
-          "title": "Jaguars clinch division with win over Texans, are back-to-back AFC South champs for first time",
-          "url": "https://www.nfl.com/news/jaguars-clinch-afc-south-win-texans",
-          "source": "NFL.com"
-        }
-      ]
-    },
-    {
-      "keyword": "lucy guo",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Sun, 27 Dec 2026 17:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpW2IAtymvsEDSAPHw7av3wi967NxYVi7HGrjk0Kkob12OB6PlGKVLF1g0ENs",
-      "news": [
-        {
-          "title": "Billionaire Lucy Guo Pledges a Wish a Day Until Christmas. ‘We’re in a Position to Help, So Why Not?’",
-          "url": "https://finance.yahoo.com/small-business/articles/billionaire-lucy-guo-pledges-wish-174718615.html",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Billionaire Lucy Guo is paying for strangers' Christmas wishes, from rent money to Botox",
-          "url": "https://fortune.com/2026/12/19/billionaire-lucy-guo-granting-strangers-christmas-wishes-from-rent-botox-designer-shoes-givespree/",
-          "source": "Fortune"
-        },
-        {
-          "title": "Billionaire Lucy Guo’s Christmas Giveaway Reveals What Americans Truly Want",
-          "url": "https://www.newsweek.com/lucy-guo-givespree-christmas-wish-giveaway-app-scale-ai-12857574",
-          "source": "Newsweek"
-        }
-      ]
-    },
-    {
-      "keyword": "anthony campanile",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKA7xF2eIOT405M_5r7n5CV9KvVlUFbDuQ7hLFUaV0TqEAjLrWXCChLgVnk2s",
-      "news": [
-        {
-          "title": "Jaguars defense has been unyielding on fourth down in recent games",
-          "url": "https://www.miamiherald.com/sports/article318720193.html",
-          "source": "Miami Herald"
-        },
-        {
-          "title": "Jaguars’ Travon Walker Doesn’t Hold Back On Fourth-Down Stops",
-          "url": "https://www.newsbreak.com/dallas-sports-journal-325793972/5089698023130-jaguars-travon-walker-doesn-t-hold-back-on-fourth-down-stops",
-          "source": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "Jaguars defensive coordinator Anthony Campanile praises Dallas offense",
-          "url": "https://www.jacksonville.com/videos/sports/nfl/jaguars/2026/12/24/jacksonville-jaguars-dallas-cowboys-nfl-football-anthony-campanile-dak-prescott/93371715007/",
-          "source": "The Florida Times-Union"
-        }
-      ]
-    },
-    {
-      "keyword": "jake ferguson",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaxcoDeLlbs19KioNYPTdji-udr4iWBM-S3HisDAhvq-KPd7qU4DFM5upNIY0",
-      "news": [
-        {
-          "title": "Cowboys’ next solution at TE may still be playing meaningful football",
-          "url": "https://sports.yahoo.com/nfl/articles/cowboys-next-solution-te-may-160027374.html",
+          "title": "Colts’ Anthony Richardson draws Jalen Hurts comparison from ex-Peyton Manning weapon who was part of record-breaking season",
+          "url": "https://sports.yahoo.com/nfl/articles/colts-anthony-richardson-draws-jalen-230753286.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Young Cowboys backup getting audition for starting role in 2027",
-          "url": "https://www.aol.com/articles/young-cowboys-backup-getting-audition-133212000.html",
-          "source": "AOL.com"
-        },
-        {
-          "title": "Cowboys TE Jake Ferguson has season-ending surgery",
-          "url": "https://www.espn.com/nfl/story/_/id/50867378/cowboys-te-jake-ferguson-season-ending-surgery",
-          "source": "ESPN"
+          "title": "Colts news: Anthony Richardson draws Jalen Hurts comparison",
+          "url": "https://clutchpoints.com/nfl/indianapolis-colts/colts-news-anthony-richardson-draws-jalen-hurts-comparison",
+          "source": "ClutchPoints"
         }
       ]
     },
     {
-      "keyword": "afc south",
+      "keyword": "brian burns",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTU_JtP1CyKwzRylfJtt2OZkKP2lAaMmjFJsOLJALtLHdIzsXG6647BNCs45pE",
+      "pub_date": "Mon, 28 Dec 2026 19:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCDtsl6NTJmz7TG-L2htI5fitsf1IAIk7puk4AT2YDNUns7PIw8-UOJAC08W8",
       "news": [
         {
-          "title": "We aren’t talking enough about how Travis Hunter is making history",
-          "url": "https://www.bigcatcountry.com/jacksonville-jaguars-analysis/93062/travis-hunter-is-quietly-making-history-for-the-jaguars",
-          "source": "Big Cat Country"
+          "title": "NY Giants’ top 10 stories of 2026: No. 5 — Abdul Carter rises with Brian Burns out",
+          "url": "https://www.bigblueview.com/new-york-giants-discussion/185263/ny-giants-top-10-stories-of-2026-no-5-abdul-carter-rises-with-brian-burns-out",
+          "source": "Big Blue View"
         },
         {
-          "title": "Year 2 Redo: Travis Hunter Is Now A Defensive Star Who Could Get Jaguars Over The Hump",
-          "url": "https://www.foxsports.com/stories/nfl/travis-hunter-jaguars-cornerback",
-          "source": "FOX Sports"
+          "title": "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026",
+          "url": "https://www.si.com/nfl/giants/onsi/giants-week-1-cowboys-win-blueprint-2026-season-01mase84h4yn",
+          "source": "Sports Illustrated"
         },
         {
-          "title": "Travis Hunter named the AFC defensive player of the week",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-named-the-afc-defensive-player-of-the-week",
+          "title": "Is Abdul Carter the Giants’ most important player? | NYG411",
+          "url": "https://bvmsports.com/2026/12/25/is-abdul-carter-the-giants-most-important-player-nyg411/",
+          "source": "BVM Sports"
+        }
+      ]
+    },
+    {
+      "keyword": "cody williams",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Mon, 28 Dec 2026 20:00:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRiD7Svis4QsXyxvR0g-5YeQ0xp9zCRsmbFPuZ_E3Ladx_UcRcoX0n5rYTZeE",
+      "news": [
+        {
+          "title": "Cody Williams to start with Jonathan Kuminga out",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-28/cody-williams-to-start-with-jonathan-kuminga-out",
           "source": "NBC Sports"
+        },
+        {
+          "title": "Cody Williams News: Starting Monday",
+          "url": "https://www.rotowire.com/basketball/headlines/cody-williams-news-starting-monday-546027",
+          "source": "RotoWire"
+        },
+        {
+          "title": "Timberwolves' Cody Williams: Starting Monday",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/timberwolves-cody-williams-starting-monday-546027/",
+          "source": "CBS Sports"
         }
       ]
     },
     {
-      "keyword": "tesla cybercab first sale price",
+      "keyword": "eli manning",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKdK9ifSEtGPNXZt9y6nC5aB8ERPjKOCay09sgv8fSUdDyzJ97QLdTcQY2X9E",
+      "pub_date": "Mon, 28 Dec 2026 20:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyKfF6TMJ7arDG7g3KKlw1w2Co559TSEp_lYkMi1OIwkEsOhBEApHksUFG3hM",
       "news": [
         {
-          "title": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-got-cybercab-regular-person-180648994.html",
-          "source": "Yahoo Finance"
+          "title": "Chiefs’ Spagnuolo plans to call Eli Manning after identifying blitz vs. Patriots",
+          "url": "https://www.kansascity.com/sports/nfl/kansas-city-chiefs/article318723340.html",
+          "source": "Kansas City Star"
         },
         {
-          "title": "Austin man becomes first private owner of Tesla Cybercab",
-          "url": "https://www.kxan.com/news/local/austin/austin-man-becomes-first-private-owner-of-tesla-cybercab/",
-          "source": "KXAN Austin"
+          "title": "Steve Spagnuolo responds to Eli Manning's analysis of Chiefs' defense on ManningCast",
+          "url": "https://www.kmbc.com/article/chiefs-steve-spagnuolo-eli-manning-manningcast-defense/74791580",
+          "source": "KMBC"
         },
         {
-          "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
-          "url": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
-          "source": "Teslarati"
+          "title": "NFL: Peyton Manning had a perfect reaction to Patriots beating Chiefs",
+          "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/22/nfl-peyton-manning-perfect-reaction-patriots-beat-chiefs/93343488007/",
+          "source": "Broncos Wire"
         }
       ]
     },
     {
-      "keyword": "lakers vs grizzlies",
+      "keyword": "kenny minchey",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIcPJvhcoj8nyMSxxxK2E8l1VyZ5sAQ4H7zCVSHGMsCUTQIAkTkEkuxbgwBd4",
+      "pub_date": "Mon, 28 Dec 2026 20:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc-qrYQyUPLRP3eElkZ1EPiPiQi-Zv-tNNroWMQSr2F5yyOCqvjeCTuR2UH68",
       "news": [
         {
-          "title": "Lakers Notes: Doncic, Reaves, Rotation, James",
-          "url": "https://www.hoopsrumors.com/2026/12/lakers-notes-doncic-reaves-rotation-james.html",
-          "source": "Hoops Rumors"
+          "title": "No. 24 Kentucky, Penn State square off in Music City Bowl",
+          "url": "https://www.cbssports.com/college-football/news/no-24-kentucky-penn-state-square-off-in-music-city-bowl/",
+          "source": "CBS Sports"
         },
         {
-          "title": "Is Luka Doncic playing tonight? Lakers vs. Grizzlies injury report",
-          "url": "https://sports.yahoo.com/nba/articles/luka-doncic-playing-tonight-lakers-163836358.html",
-          "source": "Yahoo Sports"
+          "title": "PREVIEW: No. 24 Kentucky taking on Penn State in Music City Bowl",
+          "url": "https://www.wlky.com/article/kentucky-penn-state-music-city-bowl-preview-football/74807144",
+          "source": "WLKY"
         },
         {
-          "title": "Luka Dončić out for Christmas Day game against Sixers",
-          "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers",
-          "source": "NBA.com"
+          "title": "PHOTOS: Penn State's Music City Bowl practice in Nashville",
+          "url": "https://247sports.com/college/penn-state/contentgallery/photos-penn-states-music-city-bowl-practice-in-nashville-294924685/",
+          "source": "247Sports"
         }
       ]
     },
     {
-      "keyword": "harry potter episode 3",
+      "keyword": "samsung s27 ultra release timeline",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Sun, 27 Dec 2026 17:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT10Yq8-D-jTr4R7b3IcN5Oe9swKf-rE9d201vSTVQ8DpVrXatCbsIpvBbIGQ",
+      "pub_date": "Mon, 28 Dec 2026 20:00:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcrHrYhz5CsdGqONubd9au8I7S3o4qpIn0k8EYhJ9FFevpDQ_IWC5jTnrCFVw",
       "news": [
         {
-          "title": "Is ‘Harry Potter and the Philosopher’s Stone’ airing a new episode tonight on HBO?",
-          "url": "https://decider.com/2026/12/27/harry-potter-series-new-episode-hbo-tonight-episode-3-release-date/",
-          "source": "Decider"
+          "title": "Samsung Galaxy S27 Ultra colors leak - GSMArena.com news",
+          "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php",
+          "source": "GSMArena.com"
         },
         {
-          "title": "HBO Officially Confirms Release Date for ‘Harry Potter’ Episode 3",
-          "url": "https://collider.com/harry-potter-hbo-release-schedule-episode-3-sunday/",
-          "source": "Collider"
+          "title": "Galaxy S27, S27+, S27 Pro, and S27 Ultra surface in new regulatory filings",
+          "url": "https://www.gizmochina.com/2026/12/28/galaxy-s27-s27-s27-pro-and-s27-ultra-surface-in-new-regulatory-filings/",
+          "source": "Gizmochina"
         },
         {
-          "title": "Harry Potter Episode 3 is Officially Introducing J.K. Rowling’s Biggest Hogwarts Mystery",
-          "url": "https://www.imdb.com/news/ni66168631/?ref_=int_nwr_1",
-          "source": "IMDb"
+          "title": "Galaxy S27 Ultra Colors and Launch Date",
+          "url": "https://www.droid-life.com/2026/12/27/galaxy-s27-ultra-colors-and-launch-date/",
+          "source": "Droid Life"
         }
       ]
     }
