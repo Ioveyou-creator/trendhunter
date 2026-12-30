@@ -1,247 +1,242 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-29T04:14:06+00:00",
+  "fetched_at": "2026-12-30T02:44:19+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "jevon holland",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Mon, 28 Dec 2026 19:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmwN9gzCJLdNjCf6zRQ-q9DMk2qo9Q939zm45nPljbRci31NHfs1JF9TOzwBQ",
+      "keyword": "charles david costanza",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Tue, 29 Dec 2026 18:20:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNCo04y0GrKsYfBFGnS_6p-Wj9vAPhFWS9u_mTrQkRLf8NTG9j0RWCSJPK5Ho",
       "news": [
         {
-          "title": "Inactives: Who's in, who's out for Giants vs. Lions on Monday Night Football",
-          "url": "https://www.giants.com/news/monday-night-football-injury-report-detroit-lions-amon-ra-st-brown-status-deonte-banks-paulson-adebo",
-          "source": "Giants.com"
+          "title": "Ousted Army V Corps commander arrested, charged with DWI",
+          "url": "https://www.militarytimes.com/news/2026/12/29/ousted-army-v-corps-commander-arrested-charged-with-dwi/",
+          "source": "Military Times"
         },
         {
-          "title": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions",
-          "url": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
-          "source": "ESPN"
+          "title": "Former V Corps commander arrested on DWI charge after vehicle crash in Texas",
+          "url": "https://www.stripes.com/branches/army/2026-12-29/army-general-arrested-crash-dui-23896858.html",
+          "source": "Stars and Stripes"
+        }
+      ]
+    },
+    {
+      "keyword": "jon bernthal",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Tue, 29 Dec 2026 18:30:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvgaA3vD_yHued0roRxausd2HatUne8BW3apKIy1yndbwa-QZfKCatzhIAzbA",
+      "news": [
+        {
+          "title": "Jon Bernthal's Near-Perfect Action Epic Is Officially One of the Biggest Movies of the Year",
+          "url": "https://www.imdb.com/news/ni66168998/?ref_=nm_nwr_2",
+          "source": "IMDb"
         },
         {
-          "title": "Von Miller Active for Giants vs. Lions; Isaac TeSlaa Inactive",
-          "url": "https://sports.yahoo.com/nfl/articles/von-miller-active-giants-vs-003603392.html",
+          "title": "Jon Bernthal & Florence Pugh's 145-Minute Action Sequel Is Crowned One of the Year's Biggest Films",
+          "url": "https://movieweb.com/spider-man-brand-new-day-imdb-most-popular-2026/",
+          "source": "MovieWeb"
+        },
+        {
+          "title": "Christopher Nolan’s The Odyssey Loses #1 Most Popular Movie to Biggest 2026 Hit",
+          "url": "https://fandomwire.com/christopher-nolan-the-odyssey-loses-imdb-most-popular-2026-obsession/",
+          "source": "FandomWire"
+        }
+      ]
+    },
+    {
+      "keyword": "baba miller",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Tue, 29 Dec 2026 18:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKepRDPAvoS_lSB2WC-q4OuycaNy5EGqiDEWwdfqH7J4YMLeT1o9c1hyPuPGo",
+      "news": [
+        {
+          "title": "Dynasty Basketball Stock Watch: Baba Miller rises, Michael Porter Jr. falls",
+          "url": "https://sports.yahoo.com/fantasy/articles/dynasty-basketball-stock-watch-baba-003809764.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Anthony Davis traded to Warriors",
+          "url": "https://www.fantasypros.com/nba/news/629998/anthony-davis-traded-to-warriors.php",
+          "source": "FantasyPros"
+        },
+        {
+          "title": "Former Raiders CB Signs Contract With Ravens",
+          "url": "https://sports.yahoo.com/nfl/articles/former-raiders-cb-signs-contract-040614161.html",
           "source": "Yahoo Sports"
         }
       ]
     },
     {
-      "keyword": "warren buffett",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Mon, 28 Dec 2026 20:00:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnCdIRh39VI28f6GrYWUObxspY0xN58t7Jn86MPvUyfpAdpuHyOZ0PDiRaHi0",
-      "news": [
-        {
-          "title": "Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-called-bank-america-003710594.html",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "In 2005, an Indiana RV Maker Went to Omaha to Sell His Company. Warren Buffett Told Him to Name His Own Salary. He Asked for $100,000, Saying, \"I Wouldn't Want to Make More Than My Boss\"",
-          "url": "https://247wallst.com/investing/2026/12/28/in-2005-an-indiana-rv-maker-went-to-omaha-to-sell-his-company-warren-buffett-told-him-to-name-his-own-salary-he-asked-for-100000-saying-i-wouldnt-want-to-make-more-than-my-boss/",
-          "source": "24/7 Wall St."
-        },
-        {
-          "title": "Forest River founder Pete Liegl set a $100,000 ...",
-          "url": "https://pluang.com/en/news-feed/warren-buffett-akuisisi-forest-river-pete-liegl",
-          "source": "Pluang"
-        }
-      ]
-    },
-    {
-      "keyword": "isiah pacheco",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Mon, 28 Dec 2026 19:50:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQp1pm0ayn3I9KdXSoYcP-_lwPHk2OnLl3JH4vXW1-d051Xqfoj9dKlOp94Suo",
-      "news": [
-        {
-          "title": "Lions' Isiah Pacheco: Inactive again",
-          "url": "https://www.cbssports.com/fantasy/football/news/lions-isiah-pacheco-inactive-again/",
-          "source": "CBS Sports"
-        },
-        {
-          "title": "Sione Vaki or Tay Martin: Who Should I Start in Week 16? Fantasy Football",
-          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-sione-vaki-tay-martin",
-          "source": "RotoBaller"
-        },
-        {
-          "title": "Injury updates on Isiah Pacheco’s, Sione Vaki’s status vs. Giants",
-          "url": "https://www.prideofdetroit.com/detroit-lions-injuries/186313/detroit-lions-injury-updates-isiah-pachecos-sione-vakis-status-vs-giants",
-          "source": "Pride Of Detroit"
-        }
-      ]
-    },
-    {
-      "keyword": "unicornio negro",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Mon, 28 Dec 2026 19:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSudh-n0NtUzOqiv5noZ6jvrfskQxyDN-x8ePL09OjqI2N8tdmUGyYDlzF_d2Q",
-      "news": [
-        {
-          "title": "Mueren el Brujo Mayor «Unicornio Negro» y su esposa tras ataque en Catemaco",
-          "url": "https://avcnoticias.com.mx/atacan-a-balazos-al-unicornio-negro-y-a-su-esposa-en-catemaco/",
-          "source": "AVC Noticias"
-        },
-        {
-          "title": "Brujo “Unicornio Negro” es atacado a balazos en Catemaco; reportan estado grave",
-          "url": "https://diariodelistmo.com/policiaca/atacan-al-unicornio-negro-en-catemaco-esto-se-sabe-sobre-la-agresion-armada-20261228-0079.html",
-          "source": "Diario del Istmo"
-        },
-        {
-          "title": "Doble homicidio de Unicornio Negro y su esposa se registró en medio de la polémica en redes sociales por denuncias de presuntas estafas",
-          "url": "https://www.gobernantes.com/vernota.php?id=539058",
-          "source": "Gobernantes.com"
-        }
-      ]
-    },
-    {
-      "keyword": "peyton manning",
+      "keyword": "lidom",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Mon, 28 Dec 2026 20:00:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0lcJ1Ve9AMYElsTRQJnSOlqo3oRUorEDySEWARK7iOEjKLtYsqdNjAerxrFY",
+      "pub_date": "Tue, 29 Dec 2026 18:20:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyZxOep_zdozxxfBDSU4DJ1Mb__Qpd6NaDgKsakZHphbJoxV40I4KeRV3ImV0",
       "news": [
         {
-          "title": "Monday Night Football schedule: Is there a 'ManningCast' tonight?",
-          "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/28/monday-night-football-schedule-is-there-a-manningcast-tonight/93390227007/",
-          "source": "Broncos Wire"
+          "title": "Erik González repite como Caballero del Año de Lidom",
+          "url": "https://listindiario.com/el-deporte/beisbol/20261229/erik-gonzalez-repite-caballero-ano-lidom_935451.html",
+          "source": "Listín Diario"
         },
         {
-          "title": "Colts’ Anthony Richardson draws Jalen Hurts comparison from ex-Peyton Manning weapon who was part of record-breaking season",
-          "url": "https://sports.yahoo.com/nfl/articles/colts-anthony-richardson-draws-jalen-230753286.html",
-          "source": "Yahoo Sports"
+          "title": "Erik González hace historia al repetir como Caballero del Año en la LIDOM",
+          "url": "https://elseis.do/noticias/erik-gonzalez-hace-historia-al-repetir-como-caballero-del-ano-en-la-lidom",
+          "source": "El Seis - Canal 6"
         },
         {
-          "title": "Colts news: Anthony Richardson draws Jalen Hurts comparison",
-          "url": "https://clutchpoints.com/nfl/indianapolis-colts/colts-news-anthony-richardson-draws-jalen-hurts-comparison",
-          "source": "ClutchPoints"
+          "title": "Erik González hace historia al repetir como Caballero del Año de la Lidom",
+          "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/29/lidom-erik-gonzalez-hace-historia-al-repetir-como-caballero-del-ano/3761700",
+          "source": "Diario Libre"
         }
       ]
     },
     {
-      "keyword": "brian burns",
+      "keyword": "maple leafs vs ducks",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Mon, 28 Dec 2026 19:50:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCDtsl6NTJmz7TG-L2htI5fitsf1IAIk7puk4AT2YDNUns7PIw8-UOJAC08W8",
+      "pub_date": "Tue, 29 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfiiBAHwdLy1tCEARzpejr67_ro4GE90bbENVsNjghYLtcsBVr38uabobntCA",
       "news": [
         {
-          "title": "NY Giants’ top 10 stories of 2026: No. 5 — Abdul Carter rises with Brian Burns out",
-          "url": "https://www.bigblueview.com/new-york-giants-discussion/185263/ny-giants-top-10-stories-of-2026-no-5-abdul-carter-rises-with-brian-burns-out",
-          "source": "Big Blue View"
+          "title": "Gerard Gallant | Pre Game at Anaheim Ducks |",
+          "url": "https://www.nhl.com/mapleleafs/video/gerard-gallant-pre-game-at-anaheim-ducks-6410296554112",
+          "source": "NHL.com"
         },
         {
-          "title": "Giants' Top 2026 Storylines: How Giants' Week 1 Win Set the Tone for 2026",
-          "url": "https://www.si.com/nfl/giants/onsi/giants-week-1-cowboys-win-blueprint-2026-season-01mase84h4yn",
-          "source": "Sports Illustrated"
+          "title": "Maple Leafs vs Ducks Prediction, Picks & Odds for Tonight’s NHL Game",
+          "url": "https://www.covers.com/nhl/maple-leafs-vs-ducks-prediction-picks-dec-29-2026",
+          "source": "Covers.com"
         },
         {
-          "title": "Is Abdul Carter the Giants’ most important player? | NYG411",
-          "url": "https://bvmsports.com/2026/12/25/is-abdul-carter-the-giants-most-important-player-nyg411/",
-          "source": "BVM Sports"
+          "title": "How to watch Maple Leafs vs. Ducks: TV channel and streaming options for December 29",
+          "url": "https://www.nytimes.com/athletic/7896885/2026/12/29/maple-leafs-vs-ducks-stream-how-to-watch-dec-29/",
+          "source": "The New York Times"
         }
       ]
     },
     {
-      "keyword": "cody williams",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Mon, 28 Dec 2026 20:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRiD7Svis4QsXyxvR0g-5YeQ0xp9zCRsmbFPuZ_E3Ladx_UcRcoX0n5rYTZeE",
+      "keyword": "dakorien moore",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Tue, 29 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShx7hxq_--snfnWeanwW6tB6fmwgr-KMzNxkc8uVTm4ZgGBVf5BB4OVGwPmk0",
       "news": [
         {
-          "title": "Cody Williams to start with Jonathan Kuminga out",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-28/cody-williams-to-start-with-jonathan-kuminga-out",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "Cody Williams News: Starting Monday",
-          "url": "https://www.rotowire.com/basketball/headlines/cody-williams-news-starting-monday-546027",
-          "source": "RotoWire"
-        },
-        {
-          "title": "Timberwolves' Cody Williams: Starting Monday",
-          "url": "https://www.cbssports.com/fantasy/basketball/news/timberwolves-cody-williams-starting-monday-546027/",
-          "source": "CBS Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "eli manning",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Mon, 28 Dec 2026 20:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyKfF6TMJ7arDG7g3KKlw1w2Co559TSEp_lYkMi1OIwkEsOhBEApHksUFG3hM",
-      "news": [
-        {
-          "title": "Chiefs’ Spagnuolo plans to call Eli Manning after identifying blitz vs. Patriots",
-          "url": "https://www.kansascity.com/sports/nfl/kansas-city-chiefs/article318723340.html",
-          "source": "Kansas City Star"
-        },
-        {
-          "title": "Steve Spagnuolo responds to Eli Manning's analysis of Chiefs' defense on ManningCast",
-          "url": "https://www.kmbc.com/article/chiefs-steve-spagnuolo-eli-manning-manningcast-defense/74791580",
-          "source": "KMBC"
-        },
-        {
-          "title": "NFL: Peyton Manning had a perfect reaction to Patriots beating Chiefs",
-          "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/22/nfl-peyton-manning-perfect-reaction-patriots-beat-chiefs/93343488007/",
-          "source": "Broncos Wire"
-        }
-      ]
-    },
-    {
-      "keyword": "kenny minchey",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Mon, 28 Dec 2026 20:00:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc-qrYQyUPLRP3eElkZ1EPiPiQi-Zv-tNNroWMQSr2F5yyOCqvjeCTuR2UH68",
-      "news": [
-        {
-          "title": "No. 24 Kentucky, Penn State square off in Music City Bowl",
-          "url": "https://www.cbssports.com/college-football/news/no-24-kentucky-penn-state-square-off-in-music-city-bowl/",
-          "source": "CBS Sports"
-        },
-        {
-          "title": "PREVIEW: No. 24 Kentucky taking on Penn State in Music City Bowl",
-          "url": "https://www.wlky.com/article/kentucky-penn-state-music-city-bowl-preview-football/74807144",
-          "source": "WLKY"
-        },
-        {
-          "title": "PHOTOS: Penn State's Music City Bowl practice in Nashville",
-          "url": "https://247sports.com/college/penn-state/contentgallery/photos-penn-states-music-city-bowl-practice-in-nashville-294924685/",
+          "title": "What three notebooks revealed to Dan Lanning about Dakorien Moore’s growth at Oregon",
+          "url": "https://247sports.com/college/oregon/article/what-three-notebooks-revealed-to-dan-lanning-about-dakorien-moores-growth-at-oregon-294922196/",
           "source": "247Sports"
+        },
+        {
+          "title": "Oregon star promises UH a 'long ass night' at Alamo Bowl",
+          "url": "https://www.chron.com/sports/college/article/oregon-houston-cougars-mascot-fight-22599995.php",
+          "source": "Chron"
+        },
+        {
+          "title": "Oregon Ducks Coach Dan Lanning Makes One Thing Clear About Dakorien Moore",
+          "url": "https://www.si.com/college/oregon/football/oregon-ducks-coach-dan-lanning-dakorien-moore-makes-one-thing-clear",
+          "source": "Sports Illustrated"
         }
       ]
     },
     {
-      "keyword": "samsung s27 ultra release timeline",
+      "keyword": "cooper flagg age",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Mon, 28 Dec 2026 20:00:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcrHrYhz5CsdGqONubd9au8I7S3o4qpIn0k8EYhJ9FFevpDQ_IWC5jTnrCFVw",
+      "pub_date": "Tue, 29 Dec 2026 18:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCXu_GsBSXykbKiaVitlD9G5w4agTtiUhTi5RLmSUADYktI-Mk1OM3E4MPLdE",
       "news": [
         {
-          "title": "Samsung Galaxy S27 Ultra colors leak - GSMArena.com news",
-          "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php",
-          "source": "GSMArena.com"
+          "title": "Cooper Flagg becomes youngest player in NBA history with at least 40 points, 15 assists in a game to lead Mavericks past Suns",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-becomes-youngest-player-in-nba-history-with-at-least-40-points-15-assists-in-a-game-to-lead-mavericks-past-suns-041344266.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Galaxy S27, S27+, S27 Pro, and S27 Ultra surface in new regulatory filings",
-          "url": "https://www.gizmochina.com/2026/12/28/galaxy-s27-s27-s27-pro-and-s27-ultra-surface-in-new-regulatory-filings/",
-          "source": "Gizmochina"
+          "title": "Cooper Flagg's Minutes Addressed by Dusty May as Mavs Star Makes NBA History and Breaks Records",
+          "url": "https://bleacherreport.com/articles/25549465-cooper-flaggs-minutes-addressed-dusty-may-mavs-star-makes-nba-history-and-breaks-records",
+          "source": "Bleacher Report"
         },
         {
-          "title": "Galaxy S27 Ultra Colors and Launch Date",
-          "url": "https://www.droid-life.com/2026/12/27/galaxy-s27-ultra-colors-and-launch-date/",
-          "source": "Droid Life"
+          "title": "Final Five: Breaking down the Mavericks’ clutch 117-109 win over the Phoenix Suns",
+          "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64978/mavericks-clutch-117-109-win-over-suns-cooper-flagg-history-caleb-martin",
+          "source": "Mavs Moneyball"
+        }
+      ]
+    },
+    {
+      "keyword": "rose parade 2027",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Tue, 29 Dec 2026 18:20:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4lvfrQTo-wTBQxRwdu4zoY9FLyN6OGR0RwI9AEy-7izrrby42OXC-ZKjbAHA",
+      "news": [
+        {
+          "title": "The Rose Parade faces a ‘life-threatening’ storm, but organizers don’t plan to postpone",
+          "url": "https://www.latimes.com/california/story/2026-12-29/la-me-rain-rose-parade",
+          "source": "Los Angeles Times"
+        },
+        {
+          "title": "Public invited to watch Rose Parade floats take shape in Pasadena",
+          "url": "https://www.nbclosangeles.com/news/local/public-invited-to-watch-rose-parade-floats-take-shape-in-pasadena/3986807/",
+          "source": "NBC Los Angeles"
+        },
+        {
+          "title": "Rose Parade float preparations continue with powerful storm posing threat to New Year's Day parade",
+          "url": "https://www.cbsnews.com/losangeles/video/rose-parade-float-preparations-continue-with-powerful-storm-posing-threat-to-new-years-day-parade/",
+          "source": "CBS News"
+        }
+      ]
+    },
+    {
+      "keyword": "ucla basketball",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Tue, 29 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZXAwgTtK4-lUGpMu0WkxL1aK0t0d5s1hMY36GXD674zo4orzcXx7OA9w55lU",
+      "news": [
+        {
+          "title": "San Diego State vs UCLA Prediction, Picks & Odds | 29 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/san-diego-state-aztecs-vs-ucla-bruins-prediction-odds-2026-12-29/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "UCLA Basketball v. San Diego State Preview",
+          "url": "https://www.on3.com/sites/bruin-report-online/news/ucla-basketball-v-san-diego-state-preview/",
+          "source": "On3"
+        },
+        {
+          "title": "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+          "url": "https://www.cbssports.com/prediction/news/ucla-san-diego-state-picks-odds-prediction-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
+          "source": "CBS Sports"
+        }
+      ]
+    },
+    {
+      "keyword": "stick season 2",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Tue, 29 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6eLf0-gJoP2JbPv1KmJQaxQwfRRNDnMh0ZQOOSwjtNzTkqM9anMRcMi11lds",
+      "news": [
+        {
+          "title": "Apple TV's ‘Ted Lasso’ Replacement Has 1 Episode Left Before Its Hiatus",
+          "url": "https://collider.com/stick-renewed-season-3-owen-wilson-season-2-finale-december-30/",
+          "source": "Collider"
+        },
+        {
+          "title": "Owen Wilson’s ‘Stick’ Finale Sets Up a US Open Showdown Nobody Expected",
+          "url": "https://www.mensjournal.com/entertainment/exclusive-stick-season-2-finale-preview-owen-wislon-us-open",
+          "source": "Men's Journal"
+        },
+        {
+          "title": "Stick Season 2, Episode 9 Review: ‘Let ’er Rip’ Tests Pryce and Santi at the US Open",
+          "url": "https://fangirlish.com/2026/12/23/stick-season-2-episode-9-review-let-er-rip-tests-pryce-and-santi-at-the-us-open/",
+          "source": "Fangirlish"
         }
       ]
     }

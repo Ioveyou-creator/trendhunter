@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-29T04:25:01+00:00",
+  "generated_at": "2026-12-30T02:54:40+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-29T04:14:06+00:00"
+      "fetched_at": "2026-12-30T02:44:19+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 429, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 429, r/lego: HTTP 404, r/Sneakers: HTTP 404, r/kpop: HTTP 404, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 429, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 404",
-      "fetched_at": "2026-12-29T04:25:01+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 429, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 429, r/funkopop: HTTP 404, r/lego: HTTP 404, r/Sneakers: HTTP 429, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
+      "fetched_at": "2026-12-30T02:54:40+00:00"
     },
     "events": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2026-12-29T04:25:01+00:00"
+      "fetched_at": "2026-12-30T02:54:40+00:00"
     }
   },
   "candidates": [
@@ -25,9 +25,9 @@
       "title": "Valentine's Day",
       "query": "valentines gift",
       "category": "season",
-      "score": 43,
+      "score": 44,
       "reasons": [
-        "이벤트 D-47 (2027-02-14), 준비 예정"
+        "이벤트 D-46 (2027-02-14), 준비 예정"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2027-02-14",
-        "days_left": 47,
+        "days_left": 46,
         "prep_by": "2027-01-24",
         "status": "upcoming"
       },
@@ -56,7 +56,7 @@
         "status": "same",
         "prev_rank": 1,
         "rank_change": 0,
-        "streak": 14
+        "streak": 15
       }
     }
   ],
@@ -65,7 +65,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 47,
+      "days_left": 46,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -82,109 +82,101 @@
   ],
   "other_trends": [
     {
-      "keyword": "jevon holland",
-      "traffic_label": "2000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jevon+holland&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jevon+holland",
-        "naver": "https://search.shopping.naver.com/search/all?query=jevon+holland"
-      }
-    },
-    {
-      "keyword": "warren buffett",
+      "keyword": "charles david costanza",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=warren+buffett&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=warren+buffett",
-        "naver": "https://search.shopping.naver.com/search/all?query=warren+buffett"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=charles+david+costanza&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=charles+david+costanza",
+        "naver": "https://search.shopping.naver.com/search/all?query=charles+david+costanza"
       }
     },
     {
-      "keyword": "isiah pacheco",
-      "traffic_label": "1000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=isiah+pacheco&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=isiah+pacheco",
-        "naver": "https://search.shopping.naver.com/search/all?query=isiah+pacheco"
-      }
-    },
-    {
-      "keyword": "unicornio negro",
-      "traffic_label": "1000+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=unicornio+negro&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=unicornio+negro",
-        "naver": "https://search.shopping.naver.com/search/all?query=unicornio+negro"
-      }
-    },
-    {
-      "keyword": "peyton manning",
+      "keyword": "jon bernthal",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=peyton+manning&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=peyton+manning",
-        "naver": "https://search.shopping.naver.com/search/all?query=peyton+manning"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jon+bernthal&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jon+bernthal",
+        "naver": "https://search.shopping.naver.com/search/all?query=jon+bernthal"
       }
     },
     {
-      "keyword": "brian burns",
+      "keyword": "baba miller",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=brian+burns&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=brian+burns",
-        "naver": "https://search.shopping.naver.com/search/all?query=brian+burns"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=baba+miller&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=baba+miller",
+        "naver": "https://search.shopping.naver.com/search/all?query=baba+miller"
       }
     },
     {
-      "keyword": "cody williams",
-      "traffic_label": "200+",
+      "keyword": "lidom",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=cody+williams&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=cody+williams",
-        "naver": "https://search.shopping.naver.com/search/all?query=cody+williams"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=lidom&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=lidom",
+        "naver": "https://search.shopping.naver.com/search/all?query=lidom"
       }
     },
     {
-      "keyword": "eli manning",
-      "traffic_label": "200+",
+      "keyword": "maple leafs vs ducks",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=eli+manning&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=eli+manning",
-        "naver": "https://search.shopping.naver.com/search/all?query=eli+manning"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=maple+leafs+vs+ducks&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=maple+leafs+vs+ducks",
+        "naver": "https://search.shopping.naver.com/search/all?query=maple+leafs+vs+ducks"
       }
     },
     {
-      "keyword": "kenny minchey",
-      "traffic_label": "200+",
+      "keyword": "dakorien moore",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=kenny+minchey&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=kenny+minchey",
-        "naver": "https://search.shopping.naver.com/search/all?query=kenny+minchey"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=dakorien+moore&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=dakorien+moore",
+        "naver": "https://search.shopping.naver.com/search/all?query=dakorien+moore"
       }
     },
     {
-      "keyword": "samsung s27 ultra release timeline",
+      "keyword": "cooper flagg age",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=samsung+s27+ultra+release+timeline&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=samsung+s27+ultra+release+timeline",
-        "naver": "https://search.shopping.naver.com/search/all?query=samsung+s27+ultra+release+timeline"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=cooper+flagg+age&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=cooper+flagg+age",
+        "naver": "https://search.shopping.naver.com/search/all?query=cooper+flagg+age"
+      }
+    },
+    {
+      "keyword": "rose parade 2027",
+      "traffic_label": "200+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=rose+parade+2027&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=rose+parade+2027",
+        "naver": "https://search.shopping.naver.com/search/all?query=rose+parade+2027"
+      }
+    },
+    {
+      "keyword": "ucla basketball",
+      "traffic_label": "200+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ucla+basketball&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ucla+basketball",
+        "naver": "https://search.shopping.naver.com/search/all?query=ucla+basketball"
+      }
+    },
+    {
+      "keyword": "stick season 2",
+      "traffic_label": "200+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=stick+season+2&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=stick+season+2",
+        "naver": "https://search.shopping.naver.com/search/all?query=stick+season+2"
       }
     }
   ],
-  "date": "2026-12-29",
-  "dropped": [
-    {
-      "id": "7490d8a67f",
-      "title": "rob lowe",
-      "query": "rob lowe",
-      "score": 39,
-      "rank": 2
-    }
-  ],
+  "date": "2026-12-30",
+  "dropped": [],
   "history": {
-    "date": "2026-12-29",
-    "previous_date": "2026-12-28",
+    "date": "2026-12-30",
+    "previous_date": "2026-12-29",
     "new_count": 0
   }
 }
