@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-30T02:54:40+00:00",
+  "generated_at": "2026-12-31T02:58:43+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-30T02:44:19+00:00"
+      "fetched_at": "2026-12-31T02:47:20+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 429, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 429, r/funkopop: HTTP 404, r/lego: HTTP 404, r/Sneakers: HTTP 429, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
-      "fetched_at": "2026-12-30T02:54:40+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
+      "fetched_at": "2026-12-31T02:58:43+00:00"
     },
     "events": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2026-12-30T02:54:40+00:00"
+      "fetched_at": "2026-12-31T02:58:43+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 44,
       "reasons": [
-        "이벤트 D-46 (2027-02-14), 준비 예정"
+        "이벤트 D-45 (2027-02-14), 준비 예정"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2027-02-14",
-        "days_left": 46,
+        "days_left": 45,
         "prep_by": "2027-01-24",
         "status": "upcoming"
       },
@@ -58,6 +58,92 @@
         "rank_change": 0,
         "streak": 15
       }
+    },
+    {
+      "title": "2027 movies",
+      "query": "2027 movies",
+      "category": "trend",
+      "score": 37,
+      "reasons": [
+        "미국 검색 급상승 500+",
+        "상품 신호: 출시"
+      ],
+      "sources": [
+        "google_trends"
+      ],
+      "evidence": [
+        {
+          "source": "google_trends",
+          "text": "2027 movies (500+)",
+          "url": ""
+        },
+        {
+          "source": "news",
+          "text": "The 40 Most Anticipated Movies of 2027",
+          "url": "https://time.com/article/2026/12/28/the-most-anticipated-movies-of-2027/"
+        },
+        {
+          "source": "news",
+          "text": "2027's Most Anticipated Movie Release Dates In Theaters And On Streaming",
+          "url": "https://deadline.com/lists/2027-movies-most-anticipated-release-dates/"
+        }
+      ],
+      "id": "d42dd92cfb",
+      "category_label": "검색 급상승",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=2027+movies&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=2027+movies",
+        "naver": "https://search.shopping.naver.com/search/all?query=2027+movies"
+      },
+      "trend": {
+        "status": "new",
+        "prev_rank": null,
+        "rank_change": 0,
+        "streak": 1
+      }
+    },
+    {
+      "title": "xavier restrepo",
+      "query": "xavier restrepo",
+      "category": "trend",
+      "score": 37,
+      "reasons": [
+        "미국 검색 급상승 500+",
+        "상품 신호: 출시"
+      ],
+      "sources": [
+        "google_trends"
+      ],
+      "evidence": [
+        {
+          "source": "google_trends",
+          "text": "xavier restrepo (500+)",
+          "url": ""
+        },
+        {
+          "source": "news",
+          "text": "Fantasy Football Week 16 Start ‘Em, Sit ‘Em: Xavier Restrepo vs. Elic Ayomanor",
+          "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-16-start-em-sit-em-xavier-restrepo-vs-elic-ayomanor"
+        },
+        {
+          "source": "news",
+          "text": "Xavier Restrepo snags four passes in loss",
+          "url": "https://www.fantasypros.com/nfl/news/629561/xavier-restrepo-snags-four-passes-loss.php"
+        }
+      ],
+      "id": "450a5246a4",
+      "category_label": "검색 급상승",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=xavier+restrepo&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=xavier+restrepo",
+        "naver": "https://search.shopping.naver.com/search/all?query=xavier+restrepo"
+      },
+      "trend": {
+        "status": "new",
+        "prev_rank": null,
+        "rank_change": 0,
+        "streak": 1
+      }
     }
   ],
   "events": [
@@ -65,7 +151,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 46,
+      "days_left": 45,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -82,101 +168,83 @@
   ],
   "other_trends": [
     {
-      "keyword": "charles david costanza",
-      "traffic_label": "1000+",
+      "keyword": "jack nicklaus",
+      "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=charles+david+costanza&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=charles+david+costanza",
-        "naver": "https://search.shopping.naver.com/search/all?query=charles+david+costanza"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jack+nicklaus&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jack+nicklaus",
+        "naver": "https://search.shopping.naver.com/search/all?query=jack+nicklaus"
       }
     },
     {
-      "keyword": "jon bernthal",
+      "keyword": "maple leafs vs kings",
+      "traffic_label": "2000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=maple+leafs+vs+kings&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=maple+leafs+vs+kings",
+        "naver": "https://search.shopping.naver.com/search/all?query=maple+leafs+vs+kings"
+      }
+    },
+    {
+      "keyword": "best movies of 2026",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jon+bernthal&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jon+bernthal",
-        "naver": "https://search.shopping.naver.com/search/all?query=jon+bernthal"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=best+movies+of+2026&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=best+movies+of+2026",
+        "naver": "https://search.shopping.naver.com/search/all?query=best+movies+of+2026"
       }
     },
     {
-      "keyword": "baba miller",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=baba+miller&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=baba+miller",
-        "naver": "https://search.shopping.naver.com/search/all?query=baba+miller"
-      }
-    },
-    {
-      "keyword": "lidom",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=lidom&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=lidom",
-        "naver": "https://search.shopping.naver.com/search/all?query=lidom"
-      }
-    },
-    {
-      "keyword": "maple leafs vs ducks",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=maple+leafs+vs+ducks&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=maple+leafs+vs+ducks",
-        "naver": "https://search.shopping.naver.com/search/all?query=maple+leafs+vs+ducks"
-      }
-    },
-    {
-      "keyword": "dakorien moore",
-      "traffic_label": "500+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=dakorien+moore&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=dakorien+moore",
-        "naver": "https://search.shopping.naver.com/search/all?query=dakorien+moore"
-      }
-    },
-    {
-      "keyword": "cooper flagg age",
+      "keyword": "jesse jackson",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=cooper+flagg+age&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=cooper+flagg+age",
-        "naver": "https://search.shopping.naver.com/search/all?query=cooper+flagg+age"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jesse+jackson&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jesse+jackson",
+        "naver": "https://search.shopping.naver.com/search/all?query=jesse+jackson"
       }
     },
     {
-      "keyword": "rose parade 2027",
+      "keyword": "norman powell",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=rose+parade+2027&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=rose+parade+2027",
-        "naver": "https://search.shopping.naver.com/search/all?query=rose+parade+2027"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=norman+powell&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=norman+powell",
+        "naver": "https://search.shopping.naver.com/search/all?query=norman+powell"
       }
     },
     {
-      "keyword": "ucla basketball",
+      "keyword": "france",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ucla+basketball&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ucla+basketball",
-        "naver": "https://search.shopping.naver.com/search/all?query=ucla+basketball"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=france&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=france",
+        "naver": "https://search.shopping.naver.com/search/all?query=france"
       }
     },
     {
-      "keyword": "stick season 2",
+      "keyword": "uab basketball",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=stick+season+2&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=stick+season+2",
-        "naver": "https://search.shopping.naver.com/search/all?query=stick+season+2"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=uab+basketball&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=uab+basketball",
+        "naver": "https://search.shopping.naver.com/search/all?query=uab+basketball"
+      }
+    },
+    {
+      "keyword": "arizona vs oklahoma st",
+      "traffic_label": "200+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=arizona+vs+oklahoma+st&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=arizona+vs+oklahoma+st",
+        "naver": "https://search.shopping.naver.com/search/all?query=arizona+vs+oklahoma+st"
       }
     }
   ],
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "dropped": [],
   "history": {
-    "date": "2026-12-30",
-    "previous_date": "2026-12-29",
-    "new_count": 0
+    "date": "2026-12-31",
+    "previous_date": "2026-12-30",
+    "new_count": 2
   }
 }

@@ -1,242 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-30T02:44:19+00:00",
+  "fetched_at": "2026-12-31T02:47:20+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "charles david costanza",
-      "traffic": 1000,
-      "traffic_label": "1000+",
-      "pub_date": "Tue, 29 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNCo04y0GrKsYfBFGnS_6p-Wj9vAPhFWS9u_mTrQkRLf8NTG9j0RWCSJPK5Ho",
+      "keyword": "jack nicklaus",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Wed, 30 Dec 2026 18:20:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-Iu8_lxsMVuBDITOFZxu4UzwZ-4xCaF7ujOnnl2wDc5jSmpk9WOzS7v7NGm4",
       "news": [
         {
-          "title": "Ousted Army V Corps commander arrested, charged with DWI",
-          "url": "https://www.militarytimes.com/news/2026/12/29/ousted-army-v-corps-commander-arrested-charged-with-dwi/",
-          "source": "Military Times"
+          "title": "Jack Nicklaus, 86, announces birth of 11th great-grandchild: \"Look who showed up under the tree\"",
+          "url": "https://www.golfmagic.com/tour/pga-tour/jack-nicklaus-86-announces-birth-11th-great-grandchild-look-who-showed-under-tree",
+          "source": "Golfmagic"
         },
         {
-          "title": "Former V Corps commander arrested on DWI charge after vehicle crash in Texas",
-          "url": "https://www.stripes.com/branches/army/2026-12-29/army-general-arrested-crash-dui-23896858.html",
-          "source": "Stars and Stripes"
+          "title": "Nicklaus Welcomes 11th Great-Grandchild as Ridley Earns Golf Honor",
+          "url": "https://www.limapagi.id/en/nicklaus-ridley-golf-family-honor",
+          "source": "Limapagi"
+        },
+        {
+          "title": "Jack Nicklaus Welcomes His 11th Great Grandchild at Christmas",
+          "url": "https://cwibc.co.id/en/jack-nicklaus-eleventh-great-grandchild",
+          "source": "cwibc.co.id"
         }
       ]
     },
     {
-      "keyword": "jon bernthal",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Tue, 29 Dec 2026 18:30:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvgaA3vD_yHued0roRxausd2HatUne8BW3apKIy1yndbwa-QZfKCatzhIAzbA",
+      "keyword": "maple leafs vs kings",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Wed, 30 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQ83id705BZdGiRPNfoM2x0ar4f8XZ9JVQs8vOWydvuZa7lRJ4JL6Wty7cye0",
       "news": [
         {
-          "title": "Jon Bernthal's Near-Perfect Action Epic Is Officially One of the Biggest Movies of the Year",
-          "url": "https://www.imdb.com/news/ni66168998/?ref_=nm_nwr_2",
-          "source": "IMDb"
+          "title": "12/30 Preview - Important Homestand Ahead + Gustafsson's Streak, Faceoff Impact, Focus on Kings, Not Leafs",
+          "url": "https://lakingsinsider.com/2026/12/30/12-30-preview-important-homestand-ahead-gustafssons-streak-faceoff-impact-focus-on-kings-not-leafs/",
+          "source": "LA Kings Insider"
         },
         {
-          "title": "Jon Bernthal & Florence Pugh's 145-Minute Action Sequel Is Crowned One of the Year's Biggest Films",
-          "url": "https://movieweb.com/spider-man-brand-new-day-imdb-most-popular-2026/",
-          "source": "MovieWeb"
-        },
-        {
-          "title": "Christopher Nolan’s The Odyssey Loses #1 Most Popular Movie to Biggest 2026 Hit",
-          "url": "https://fandomwire.com/christopher-nolan-the-odyssey-loses-imdb-most-popular-2026-obsession/",
-          "source": "FandomWire"
-        }
-      ]
-    },
-    {
-      "keyword": "baba miller",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Tue, 29 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKepRDPAvoS_lSB2WC-q4OuycaNy5EGqiDEWwdfqH7J4YMLeT1o9c1hyPuPGo",
-      "news": [
-        {
-          "title": "Dynasty Basketball Stock Watch: Baba Miller rises, Michael Porter Jr. falls",
-          "url": "https://sports.yahoo.com/fantasy/articles/dynasty-basketball-stock-watch-baba-003809764.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Anthony Davis traded to Warriors",
-          "url": "https://www.fantasypros.com/nba/news/629998/anthony-davis-traded-to-warriors.php",
-          "source": "FantasyPros"
-        },
-        {
-          "title": "Former Raiders CB Signs Contract With Ravens",
-          "url": "https://sports.yahoo.com/nfl/articles/former-raiders-cb-signs-contract-040614161.html",
-          "source": "Yahoo Sports"
-        }
-      ]
-    },
-    {
-      "keyword": "lidom",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Tue, 29 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyZxOep_zdozxxfBDSU4DJ1Mb__Qpd6NaDgKsakZHphbJoxV40I4KeRV3ImV0",
-      "news": [
-        {
-          "title": "Erik González repite como Caballero del Año de Lidom",
-          "url": "https://listindiario.com/el-deporte/beisbol/20261229/erik-gonzalez-repite-caballero-ano-lidom_935451.html",
-          "source": "Listín Diario"
-        },
-        {
-          "title": "Erik González hace historia al repetir como Caballero del Año en la LIDOM",
-          "url": "https://elseis.do/noticias/erik-gonzalez-hace-historia-al-repetir-como-caballero-del-ano-en-la-lidom",
-          "source": "El Seis - Canal 6"
-        },
-        {
-          "title": "Erik González hace historia al repetir como Caballero del Año de la Lidom",
-          "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/29/lidom-erik-gonzalez-hace-historia-al-repetir-como-caballero-del-ano/3761700",
-          "source": "Diario Libre"
-        }
-      ]
-    },
-    {
-      "keyword": "maple leafs vs ducks",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Tue, 29 Dec 2026 18:10:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfiiBAHwdLy1tCEARzpejr67_ro4GE90bbENVsNjghYLtcsBVr38uabobntCA",
-      "news": [
-        {
-          "title": "Gerard Gallant | Pre Game at Anaheim Ducks |",
-          "url": "https://www.nhl.com/mapleleafs/video/gerard-gallant-pre-game-at-anaheim-ducks-6410296554112",
+          "title": "Gerard Gallant | Pre Game at Los Angeles Kings | December 30, 2026",
+          "url": "https://www.nhl.com/mapleleafs/video/gerard-gallant-pre-game-at-los-angeles-kings-6410338078112",
           "source": "NHL.com"
         },
         {
-          "title": "Maple Leafs vs Ducks Prediction, Picks & Odds for Tonight’s NHL Game",
-          "url": "https://www.covers.com/nhl/maple-leafs-vs-ducks-prediction-picks-dec-29-2026",
-          "source": "Covers.com"
-        },
-        {
-          "title": "How to watch Maple Leafs vs. Ducks: TV channel and streaming options for December 29",
-          "url": "https://www.nytimes.com/athletic/7896885/2026/12/29/maple-leafs-vs-ducks-stream-how-to-watch-dec-29/",
-          "source": "The New York Times"
+          "title": "Betr Promo Code YAHOOBONUS: 50% Match Up to $100 in Betr Bucks + Wednesday Kings vs. Maple Leafs Picks",
+          "url": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-50-match-up-to-100-in-betr-bucks--wednesday-kings-vs-maple-leafs-picks-000000814.html",
+          "source": "Yahoo Sports"
         }
       ]
     },
     {
-      "keyword": "dakorien moore",
+      "keyword": "2027 movies",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Tue, 29 Dec 2026 18:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShx7hxq_--snfnWeanwW6tB6fmwgr-KMzNxkc8uVTm4ZgGBVf5BB4OVGwPmk0",
+      "pub_date": "Wed, 30 Dec 2026 18:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-W1CH2J0pADzdBmis_0i6tOr1JMesnRTlWlsGF5wIoEpzSNmLzPLYMzfNhOQ",
       "news": [
         {
-          "title": "What three notebooks revealed to Dan Lanning about Dakorien Moore’s growth at Oregon",
-          "url": "https://247sports.com/college/oregon/article/what-three-notebooks-revealed-to-dan-lanning-about-dakorien-moores-growth-at-oregon-294922196/",
-          "source": "247Sports"
+          "title": "The 40 Most Anticipated Movies of 2027",
+          "url": "https://time.com/article/2026/12/28/the-most-anticipated-movies-of-2027/",
+          "source": "Time Magazine"
         },
         {
-          "title": "Oregon star promises UH a 'long ass night' at Alamo Bowl",
-          "url": "https://www.chron.com/sports/college/article/oregon-houston-cougars-mascot-fight-22599995.php",
-          "source": "Chron"
+          "title": "2027's Most Anticipated Movie Release Dates In Theaters And On Streaming",
+          "url": "https://deadline.com/lists/2027-movies-most-anticipated-release-dates/",
+          "source": "Deadline"
         },
         {
-          "title": "Oregon Ducks Coach Dan Lanning Makes One Thing Clear About Dakorien Moore",
-          "url": "https://www.si.com/college/oregon/football/oregon-ducks-coach-dan-lanning-dakorien-moore-makes-one-thing-clear",
+          "title": "From ‘Narnia’ to ‘Spaceballs,’ here are 32 of the most anticipated movies of 2027",
+          "url": "https://apnews.com/article/most-anticipated-movies-2027-fd077e64a5659d9ed366eaf1bf3ea035",
+          "source": "AP News"
+        }
+      ]
+    },
+    {
+      "keyword": "xavier restrepo",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Wed, 30 Dec 2026 18:20:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFKx5UHdtUwGYtgICPE1Vb1NtReKWkDJhKMFzC89EoUKqKnSdCB9ojmrxN0xA",
+      "news": [
+        {
+          "title": "Fantasy Football Week 16 Start ‘Em, Sit ‘Em: Xavier Restrepo vs. Elic Ayomanor",
+          "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-16-start-em-sit-em-xavier-restrepo-vs-elic-ayomanor",
           "source": "Sports Illustrated"
-        }
-      ]
-    },
-    {
-      "keyword": "cooper flagg age",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Tue, 29 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCXu_GsBSXykbKiaVitlD9G5w4agTtiUhTi5RLmSUADYktI-Mk1OM3E4MPLdE",
-      "news": [
-        {
-          "title": "Cooper Flagg becomes youngest player in NBA history with at least 40 points, 15 assists in a game to lead Mavericks past Suns",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-becomes-youngest-player-in-nba-history-with-at-least-40-points-15-assists-in-a-game-to-lead-mavericks-past-suns-041344266.html",
-          "source": "Yahoo Sports"
         },
         {
-          "title": "Cooper Flagg's Minutes Addressed by Dusty May as Mavs Star Makes NBA History and Breaks Records",
-          "url": "https://bleacherreport.com/articles/25549465-cooper-flaggs-minutes-addressed-dusty-may-mavs-star-makes-nba-history-and-breaks-records",
-          "source": "Bleacher Report"
+          "title": "Xavier Restrepo snags four passes in loss",
+          "url": "https://www.fantasypros.com/nfl/news/629561/xavier-restrepo-snags-four-passes-loss.php",
+          "source": "FantasyPros"
         },
         {
-          "title": "Final Five: Breaking down the Mavericks’ clutch 117-109 win over the Phoenix Suns",
-          "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64978/mavericks-clutch-117-109-win-over-suns-cooper-flagg-history-caleb-martin",
-          "source": "Mavs Moneyball"
-        }
-      ]
-    },
-    {
-      "keyword": "rose parade 2027",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Tue, 29 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4lvfrQTo-wTBQxRwdu4zoY9FLyN6OGR0RwI9AEy-7izrrby42OXC-ZKjbAHA",
-      "news": [
-        {
-          "title": "The Rose Parade faces a ‘life-threatening’ storm, but organizers don’t plan to postpone",
-          "url": "https://www.latimes.com/california/story/2026-12-29/la-me-rain-rose-parade",
-          "source": "Los Angeles Times"
-        },
-        {
-          "title": "Public invited to watch Rose Parade floats take shape in Pasadena",
-          "url": "https://www.nbclosangeles.com/news/local/public-invited-to-watch-rose-parade-floats-take-shape-in-pasadena/3986807/",
-          "source": "NBC Los Angeles"
-        },
-        {
-          "title": "Rose Parade float preparations continue with powerful storm posing threat to New Year's Day parade",
-          "url": "https://www.cbsnews.com/losangeles/video/rose-parade-float-preparations-continue-with-powerful-storm-posing-threat-to-new-years-day-parade/",
-          "source": "CBS News"
-        }
-      ]
-    },
-    {
-      "keyword": "ucla basketball",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Tue, 29 Dec 2026 18:10:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZXAwgTtK4-lUGpMu0WkxL1aK0t0d5s1hMY36GXD674zo4orzcXx7OA9w55lU",
-      "news": [
-        {
-          "title": "San Diego State vs UCLA Prediction, Picks & Odds | 29 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/san-diego-state-aztecs-vs-ucla-bruins-prediction-odds-2026-12-29/",
-          "source": "Sportsgambler"
-        },
-        {
-          "title": "UCLA Basketball v. San Diego State Preview",
-          "url": "https://www.on3.com/sites/bruin-report-online/news/ucla-basketball-v-san-diego-state-preview/",
-          "source": "On3"
-        },
-        {
-          "title": "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-          "url": "https://www.cbssports.com/prediction/news/ucla-san-diego-state-picks-odds-prediction-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
+          "title": "Titans' Xavier Restrepo: Drops TD pass in Week 16 loss",
+          "url": "https://www.cbssports.com/fantasy/football/news/titans-xavier-restrepo-drops-td-pass-in-week-16-loss/",
           "source": "CBS Sports"
         }
       ]
     },
     {
-      "keyword": "stick season 2",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Tue, 29 Dec 2026 18:10:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6eLf0-gJoP2JbPv1KmJQaxQwfRRNDnMh0ZQOOSwjtNzTkqM9anMRcMi11lds",
+      "keyword": "best movies of 2026",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Wed, 30 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNClGyyU3GaP-NCEEH73K4qadE0XU85HPJPdnsN__9V-xK9wXMpcImPqrjPJM",
       "news": [
         {
-          "title": "Apple TV's ‘Ted Lasso’ Replacement Has 1 Episode Left Before Its Hiatus",
-          "url": "https://collider.com/stick-renewed-season-3-owen-wilson-season-2-finale-december-30/",
-          "source": "Collider"
+          "title": "‘The movie I needed most’: The best films of 2026",
+          "url": "https://www.washingtonpost.com/opinions/2026/12/30/six-writers-pick-best-films-2026/",
+          "source": "The Washington Post"
         },
         {
-          "title": "Owen Wilson’s ‘Stick’ Finale Sets Up a US Open Showdown Nobody Expected",
-          "url": "https://www.mensjournal.com/entertainment/exclusive-stick-season-2-finale-preview-owen-wislon-us-open",
-          "source": "Men's Journal"
+          "title": "10 best movies of 2026: What to watch as you ring in the New Year",
+          "url": "https://www.nbcchicago.com/news/local/10-best-movies-of-2026-what-to-watch-as-you-ring-in-the-new-year/4034451/",
+          "source": "NBC 5 Chicago"
         },
         {
-          "title": "Stick Season 2, Episode 9 Review: ‘Let ’er Rip’ Tests Pryce and Santi at the US Open",
-          "url": "https://fangirlish.com/2026/12/23/stick-season-2-episode-9-review-let-er-rip-tests-pryce-and-santi-at-the-us-open/",
-          "source": "Fangirlish"
+          "title": "Film Technica: Our top picks for the best films of 2026",
+          "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+          "source": "Ars Technica"
+        }
+      ]
+    },
+    {
+      "keyword": "jesse jackson",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Wed, 30 Dec 2026 18:30:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtBRtMZgIR4UPzETG6VHQ-zjsh1dDmRKSJO0O-yqxRi-LKxsjeZYSJmHia0Sg",
+      "news": [
+        {
+          "title": "A look back at the notable figures Chicago lost in 2026",
+          "url": "https://wgntv.com/news/chicago-news/a-look-back-at-the-notable-figures-chicago-lost-in-2026/",
+          "source": "WGN-TV"
+        },
+        {
+          "title": "Remembering notable Chicagoans who died in 2026",
+          "url": "https://www.chicagotribune.com/2026/12/28/notable-chicagoans-who-died-in-2026/",
+          "source": "Chicago Tribune"
+        },
+        {
+          "title": "Notable suburbanites and leaders from Illinois who died in 2026",
+          "url": "https://www.dailyherald.com/2026/12/29/notable-suburbanites-and-leaders-from-illinois-who-died-in-2026/",
+          "source": "Daily Herald"
+        }
+      ]
+    },
+    {
+      "keyword": "norman powell",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Wed, 30 Dec 2026 18:30:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uEDVVKn-aLROD9uRYzSQMTa328887_Mfem80-R_gLXNISo_aoNR1jZfFLo8",
+      "news": [
+        {
+          "title": "Norman Powell Nearly Had His Tracy McGrady Moment in Bulls' Crazy Finish with Hawks",
+          "url": "https://sports.yahoo.com/nba/articles/norman-powell-nearly-had-tracy-211456940.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Bulls’ Norman Powell nearly recreated Tracy McGrady’s GOAT heat check in loss to Hawks",
+          "url": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-norman-powell-tracy-mcgrady-rally",
+          "source": "ClutchPoints"
+        },
+        {
+          "title": "Norman Powell scores the first bucket of the game",
+          "url": "https://www.nba.com/watch/video/norman-powell-scores-the-first-bucket-of-the-game-11",
+          "source": "NBA.com"
+        }
+      ]
+    },
+    {
+      "keyword": "france",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Wed, 30 Dec 2026 18:30:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO6vCO54TC7fMH8Z5gpQMBE6w8r0ZWfaXk8S6mDaJKADGBqZ_Ksjwb10wQDHI",
+      "news": [
+        {
+          "title": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
+          "source": "Le Monde.fr"
+        },
+        {
+          "title": "CNEWS grand reportage : résumé",
+          "url": "https://programmetv.ouest-france.fr/documentaire/societe/cnews-grand-reportage-m434956395/cnews-grand-reportage-c459177953/",
+          "source": "Programme TV Ouest-France"
+        },
+        {
+          "title": "France : la désindustrialisation et le coût de la dette nourrissent la crainte du déclassement",
+          "url": "https://tradersunion.com/fr/news/economic-data/show/4878214-france-deindustrialization-debt-cost-decline-fears/",
+          "source": "Traders Union"
+        }
+      ]
+    },
+    {
+      "keyword": "uab basketball",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Wed, 30 Dec 2026 18:30:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnTK4eFdPE1SvYEbvFwOHkLfEeQvcYAIDIiLh2O-A13r6dm0UAfdFBTQX-81M",
+      "news": [
+        {
+          "title": "Tulane vs UAB Prediction, Picks & Odds | 30 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/tulane-green-wave-vs-uab-blazers-prediction-odds-2026-12-30/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Tulane vs UAB Prediction 12/30/2026 Today’s College Basketball Picks",
+          "url": "https://pickdawgz.com/college-basketball-picks/tulane-vs-uab-prediction-12-30-2026-todays-college-basketball-picks/",
+          "source": "PickDawgz"
+        },
+        {
+          "title": "Tulane men's hoops looking to turn it on in American Conference play",
+          "url": "https://www.nola.com/sports/tulane/tulane-men-s-hoops-looking-to-turn-it-on-in-american-play/article_2274e1ad-00f7-475d-817c-b45816066499.html",
+          "source": "NOLA.com"
+        }
+      ]
+    },
+    {
+      "keyword": "arizona vs oklahoma st",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Wed, 30 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMh8-DOS0DdPZu54BoIeqXkKjSQxn3u1VqUReBatfgBBm4U_SgNCDByapsqwA",
+      "news": [
+        {
+          "title": "How to Watch Oklahoma State Cowgirls Basketball vs. Arizona: Time, TV Channel, Projected Lineup",
+          "url": "https://www.si.com/college/oklahomastate/basketball/how-to-watch-oklahoma-state-cowgirls-basketball-vs-arizona-time-tv-channel-projected-lineup",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Arizona Falls at Oklahoma State, 89-74",
+          "url": "https://arizonawildcats.com/news/2026/12/30/womens-basketball-arizona-falls-at-oklahoma-state-89-74",
+          "source": "University of Arizona Athletics"
+        },
+        {
+          "title": "Oklahoma St women's Basketball",
+          "url": "https://www.corsicanadailysun.com/sports/national_sports/oklahoma-st-womens-basketball/image_0cd0fc2f-5e7a-5d12-a1dd-8322cf694db5.html",
+          "source": "Corsicana Daily Sun"
         }
       ]
     }

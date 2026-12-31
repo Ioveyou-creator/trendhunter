@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-31",
+ "candidates": [
+  {
+   "id": "1555f360f0",
+   "title": "Valentine's Day",
+   "query": "valentines gift",
+   "score": 44,
+   "rank": 1
+  },
+  {
+   "id": "d42dd92cfb",
+   "title": "2027 movies",
+   "query": "2027 movies",
+   "score": 37,
+   "rank": 2
+  },
+  {
+   "id": "450a5246a4",
+   "title": "xavier restrepo",
+   "query": "xavier restrepo",
+   "score": 37,
+   "rank": 3
+  }
+ ]
+}
