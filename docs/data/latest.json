@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-31T02:58:43+00:00",
+  "generated_at": "2027-01-01T02:57:50+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2026-12-31T02:47:20+00:00"
+      "fetched_at": "2027-01-01T02:46:25+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
       "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
-      "fetched_at": "2026-12-31T02:58:43+00:00"
+      "fetched_at": "2027-01-01T02:57:50+00:00"
     },
     "events": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2026-12-31T02:58:43+00:00"
+      "fetched_at": "2027-01-01T02:57:50+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 44,
       "reasons": [
-        "이벤트 D-45 (2027-02-14), 준비 예정"
+        "이벤트 D-44 (2027-02-14), 준비 예정"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2027-02-14",
-        "days_left": 45,
+        "days_left": 44,
         "prep_by": "2027-01-24",
         "status": "upcoming"
       },
@@ -60,12 +60,12 @@
       }
     },
     {
-      "title": "2027 movies",
-      "query": "2027 movies",
+      "title": "tom holland",
+      "query": "tom holland",
       "category": "trend",
-      "score": 37,
+      "score": 42,
       "reasons": [
-        "미국 검색 급상승 500+",
+        "미국 검색 급상승 2000+",
         "상품 신호: 출시"
       ],
       "sources": [
@@ -74,26 +74,26 @@
       "evidence": [
         {
           "source": "google_trends",
-          "text": "2027 movies (500+)",
+          "text": "tom holland (2000+)",
           "url": ""
         },
         {
           "source": "news",
-          "text": "The 40 Most Anticipated Movies of 2027",
-          "url": "https://time.com/article/2026/12/28/the-most-anticipated-movies-of-2027/"
+          "text": "Tom Holland Drops His Towel in Steamy Bathhouse Scene as Spider-Man Extended Cut Hits Netflix",
+          "url": "https://people.com/tom-holland-drops-towel-in-spider-man-brand-new-day-extended-cut-12434401"
         },
         {
           "source": "news",
-          "text": "2027's Most Anticipated Movie Release Dates In Theaters And On Streaming",
-          "url": "https://deadline.com/lists/2027-movies-most-anticipated-release-dates/"
+          "text": "Everything New In The ‘Spider-Man: Brand New Day’ Extended Cut On Netflix",
+          "url": "https://www.forbes.com/sites/monicamercuri/2026/12/29/everything-new-in-the-spider-man-brand-new-day-extended-cut-on-netflix/"
         }
       ],
-      "id": "d42dd92cfb",
+      "id": "11df01f11a",
       "category_label": "검색 급상승",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=2027+movies&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=2027+movies",
-        "naver": "https://search.shopping.naver.com/search/all?query=2027+movies"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tom+holland&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tom+holland",
+        "naver": "https://search.shopping.naver.com/search/all?query=tom+holland"
       },
       "trend": {
         "status": "new",
@@ -103,12 +103,12 @@
       }
     },
     {
-      "title": "xavier restrepo",
-      "query": "xavier restrepo",
+      "title": "emily blunt",
+      "query": "emily blunt",
       "category": "trend",
-      "score": 37,
+      "score": 39,
       "reasons": [
-        "미국 검색 급상승 500+",
+        "미국 검색 급상승 1000+",
         "상품 신호: 출시"
       ],
       "sources": [
@@ -117,26 +117,26 @@
       "evidence": [
         {
           "source": "google_trends",
-          "text": "xavier restrepo (500+)",
+          "text": "emily blunt (1000+)",
           "url": ""
         },
         {
           "source": "news",
-          "text": "Fantasy Football Week 16 Start ‘Em, Sit ‘Em: Xavier Restrepo vs. Elic Ayomanor",
-          "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-16-start-em-sit-em-xavier-restrepo-vs-elic-ayomanor"
+          "text": "Emily Blunt’s Sci-Fi Epic Defies Mixed Reviews To Become One of 2026’s Most Popular Movies",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/emily-blunt-sci-fi-epic-140021571.html"
         },
         {
           "source": "news",
-          "text": "Xavier Restrepo snags four passes in loss",
-          "url": "https://www.fantasypros.com/nfl/news/629561/xavier-restrepo-snags-four-passes-loss.php"
+          "text": "Digital Domain Releases 'Disclosure Day' Visualization Reel",
+          "url": "https://www.awn.com/news/digital-domain-releases-disclosure-day-visualization-reel"
         }
       ],
-      "id": "450a5246a4",
+      "id": "ad5335af58",
       "category_label": "검색 급상승",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=xavier+restrepo&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=xavier+restrepo",
-        "naver": "https://search.shopping.naver.com/search/all?query=xavier+restrepo"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=emily+blunt&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=emily+blunt",
+        "naver": "https://search.shopping.naver.com/search/all?query=emily+blunt"
       },
       "trend": {
         "status": "new",
@@ -151,7 +151,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 45,
+      "days_left": 44,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -168,83 +168,98 @@
   ],
   "other_trends": [
     {
-      "keyword": "jack nicklaus",
-      "traffic_label": "2000+",
+      "keyword": "colman domingo",
+      "traffic_label": "10000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jack+nicklaus&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jack+nicklaus",
-        "naver": "https://search.shopping.naver.com/search/all?query=jack+nicklaus"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=colman+domingo&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=colman+domingo",
+        "naver": "https://search.shopping.naver.com/search/all?query=colman+domingo"
       }
     },
     {
-      "keyword": "maple leafs vs kings",
+      "keyword": "tee higgins",
       "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=maple+leafs+vs+kings&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=maple+leafs+vs+kings",
-        "naver": "https://search.shopping.naver.com/search/all?query=maple+leafs+vs+kings"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tee+higgins&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tee+higgins",
+        "naver": "https://search.shopping.naver.com/search/all?query=tee+higgins"
       }
     },
     {
-      "keyword": "best movies of 2026",
+      "keyword": "new york times",
+      "traffic_label": "1000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=new+york+times&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=new+york+times",
+        "naver": "https://search.shopping.naver.com/search/all?query=new+york+times"
+      }
+    },
+    {
+      "keyword": "pacome dadiet",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=best+movies+of+2026&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=best+movies+of+2026",
-        "naver": "https://search.shopping.naver.com/search/all?query=best+movies+of+2026"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pacome+dadiet&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=pacome+dadiet",
+        "naver": "https://search.shopping.naver.com/search/all?query=pacome+dadiet"
       }
     },
     {
-      "keyword": "jesse jackson",
-      "traffic_label": "200+",
+      "keyword": "galaxy s27 ultra leaked cost",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=jesse+jackson&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=jesse+jackson",
-        "naver": "https://search.shopping.naver.com/search/all?query=jesse+jackson"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=galaxy+s27+ultra+leaked+cost&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=galaxy+s27+ultra+leaked+cost",
+        "naver": "https://search.shopping.naver.com/search/all?query=galaxy+s27+ultra+leaked+cost"
       }
     },
     {
-      "keyword": "norman powell",
+      "keyword": "his and hers",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=norman+powell&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=norman+powell",
-        "naver": "https://search.shopping.naver.com/search/all?query=norman+powell"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=his+and+hers&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=his+and+hers",
+        "naver": "https://search.shopping.naver.com/search/all?query=his+and+hers"
       }
     },
     {
-      "keyword": "france",
+      "keyword": "bryan cook",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=france&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=france",
-        "naver": "https://search.shopping.naver.com/search/all?query=france"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=bryan+cook&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=bryan+cook",
+        "naver": "https://search.shopping.naver.com/search/all?query=bryan+cook"
       }
     },
     {
-      "keyword": "uab basketball",
+      "keyword": "miami vice",
       "traffic_label": "200+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=uab+basketball&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=uab+basketball",
-        "naver": "https://search.shopping.naver.com/search/all?query=uab+basketball"
-      }
-    },
-    {
-      "keyword": "arizona vs oklahoma st",
-      "traffic_label": "200+",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=arizona+vs+oklahoma+st&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=arizona+vs+oklahoma+st",
-        "naver": "https://search.shopping.naver.com/search/all?query=arizona+vs+oklahoma+st"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=miami+vice&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=miami+vice",
+        "naver": "https://search.shopping.naver.com/search/all?query=miami+vice"
       }
     }
   ],
-  "date": "2026-12-31",
-  "dropped": [],
+  "date": "2027-01-01",
+  "dropped": [
+    {
+      "id": "d42dd92cfb",
+      "title": "2027 movies",
+      "query": "2027 movies",
+      "score": 37,
+      "rank": 2
+    },
+    {
+      "id": "450a5246a4",
+      "title": "xavier restrepo",
+      "query": "xavier restrepo",
+      "score": 37,
+      "rank": 3
+    }
+  ],
   "history": {
-    "date": "2026-12-31",
-    "previous_date": "2026-12-30",
+    "date": "2027-01-01",
+    "previous_date": "2026-12-31",
     "new_count": 2
   }
 }

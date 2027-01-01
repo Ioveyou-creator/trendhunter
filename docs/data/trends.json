@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2026-12-31T02:47:20+00:00",
+  "fetched_at": "2027-01-01T02:46:25+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "jack nicklaus",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Wed, 30 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-Iu8_lxsMVuBDITOFZxu4UzwZ-4xCaF7ujOnnl2wDc5jSmpk9WOzS7v7NGm4",
+      "keyword": "colman domingo",
+      "traffic": 10000,
+      "traffic_label": "10000+",
+      "pub_date": "Thu, 31 Dec 2026 18:20:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJdAkukV6j7Q_QG02LXzn_guN_Bob-WrI6Nh5ZyAptZZA7bFE7pr6d6zM9pzE",
       "news": [
         {
-          "title": "Jack Nicklaus, 86, announces birth of 11th great-grandchild: \"Look who showed up under the tree\"",
-          "url": "https://www.golfmagic.com/tour/pga-tour/jack-nicklaus-86-announces-birth-11th-great-grandchild-look-who-showed-under-tree",
-          "source": "Golfmagic"
+          "title": "Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died",
+          "url": "https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html",
+          "source": "The New York Times"
         },
         {
-          "title": "Nicklaus Welcomes 11th Great-Grandchild as Ridley Earns Golf Honor",
-          "url": "https://www.limapagi.id/en/nicklaus-ridley-golf-family-honor",
-          "source": "Limapagi"
+          "title": "Actor Terri White Has Died at 78",
+          "url": "https://playbill.com/article/actor-terri-white-has-died-at-78",
+          "source": "Playbill"
         },
         {
-          "title": "Jack Nicklaus Welcomes His 11th Great Grandchild at Christmas",
-          "url": "https://cwibc.co.id/en/jack-nicklaus-eleventh-great-grandchild",
-          "source": "cwibc.co.id"
+          "title": "Terri White, the Follies star who married on a Broadway stage, dies at 78",
+          "url": "https://www.flickermagazine.art/post/terri-white-follies-broadway-star-dies-78",
+          "source": "Flicker Magazine"
         }
       ]
     },
     {
-      "keyword": "maple leafs vs kings",
+      "keyword": "tom holland",
       "traffic": 2000,
       "traffic_label": "2000+",
-      "pub_date": "Wed, 30 Dec 2026 18:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQ83id705BZdGiRPNfoM2x0ar4f8XZ9JVQs8vOWydvuZa7lRJ4JL6Wty7cye0",
+      "pub_date": "Thu, 31 Dec 2026 18:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKCs4K-L3BqUzkU4ySX9IHi37u2XyOl6ZLs5J3qMqvlBIOp6IpufEn2dHcQ1E",
       "news": [
         {
-          "title": "12/30 Preview - Important Homestand Ahead + Gustafsson's Streak, Faceoff Impact, Focus on Kings, Not Leafs",
-          "url": "https://lakingsinsider.com/2026/12/30/12-30-preview-important-homestand-ahead-gustafssons-streak-faceoff-impact-focus-on-kings-not-leafs/",
-          "source": "LA Kings Insider"
+          "title": "Tom Holland Drops His Towel in Steamy Bathhouse Scene as Spider-Man Extended Cut Hits Netflix",
+          "url": "https://people.com/tom-holland-drops-towel-in-spider-man-brand-new-day-extended-cut-12434401",
+          "source": "People.com"
         },
         {
-          "title": "Gerard Gallant | Pre Game at Los Angeles Kings | December 30, 2026",
-          "url": "https://www.nhl.com/mapleleafs/video/gerard-gallant-pre-game-at-los-angeles-kings-6410338078112",
-          "source": "NHL.com"
+          "title": "Everything New In The ‘Spider-Man: Brand New Day’ Extended Cut On Netflix",
+          "url": "https://www.forbes.com/sites/monicamercuri/2026/12/29/everything-new-in-the-spider-man-brand-new-day-extended-cut-on-netflix/",
+          "source": "Forbes"
         },
         {
-          "title": "Betr Promo Code YAHOOBONUS: 50% Match Up to $100 in Betr Bucks + Wednesday Kings vs. Maple Leafs Picks",
-          "url": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-50-match-up-to-100-in-betr-bucks--wednesday-kings-vs-maple-leafs-picks-000000814.html",
+          "title": "Tom Holland wears tight black briefs in leaked 'Spider-Man' video",
+          "url": "https://www.out.com/celebs/tom-holland-spider-man-bathhouse",
+          "source": "Out Magazine"
+        }
+      ]
+    },
+    {
+      "keyword": "tee higgins",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Thu, 31 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFPVhpTzhFwFnnWTAcYjHZWfeDjwT-Kd4F7x3jaOaH51Ql2yIwxzYjYKJfdr4",
+      "news": [
+        {
+          "title": "12 Numbers Of Note From Seahawks’ Week 16 Win Over Rams",
+          "url": "https://www.seahawks.com/news/12-numbers-of-note-from-the-seahawks-week-16-win-over-the-rams-x2246",
+          "source": "Seattle Seahawks"
+        },
+        {
+          "title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+          "source": "ESPN"
+        },
+        {
+          "title": "Seahawks all-pro says team felt ‘disrespected’ by controversial Sean McVay call in Rams loss",
+          "url": "https://sports.yahoo.com/nfl/articles/seahawks-pro-says-team-felt-002316166.html",
           "source": "Yahoo Sports"
         }
       ]
     },
     {
-      "keyword": "2027 movies",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Wed, 30 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-W1CH2J0pADzdBmis_0i6tOr1JMesnRTlWlsGF5wIoEpzSNmLzPLYMzfNhOQ",
+      "keyword": "new york times",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Thu, 31 Dec 2026 18:30:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6E0DYruKdUp-9mNDN3KHs_SZuHNZfTiH1PayyuXg9-tLv7DaG5HtfmehJpRc",
       "news": [
         {
-          "title": "The 40 Most Anticipated Movies of 2027",
-          "url": "https://time.com/article/2026/12/28/the-most-anticipated-movies-of-2027/",
-          "source": "Time Magazine"
+          "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+          "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+          "source": "The New York Times"
         },
         {
-          "title": "2027's Most Anticipated Movie Release Dates In Theaters And On Streaming",
-          "url": "https://deadline.com/lists/2027-movies-most-anticipated-release-dates/",
-          "source": "Deadline"
+          "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike",
+          "url": "https://www.freep.com/story/money/cars/2026/12/31/trump-canada-auto-tariff-hike-draws-industry-democrat-criticism/93443121007/",
+          "source": "Detroit Free Press"
         },
         {
-          "title": "From ‘Narnia’ to ‘Spaceballs,’ here are 32 of the most anticipated movies of 2027",
-          "url": "https://apnews.com/article/most-anticipated-movies-2027-fd077e64a5659d9ed366eaf1bf3ea035",
-          "source": "AP News"
+          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "source": "NPR"
         }
       ]
     },
     {
-      "keyword": "xavier restrepo",
-      "traffic": 500,
-      "traffic_label": "500+",
-      "pub_date": "Wed, 30 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFKx5UHdtUwGYtgICPE1Vb1NtReKWkDJhKMFzC89EoUKqKnSdCB9ojmrxN0xA",
+      "keyword": "emily blunt",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Thu, 31 Dec 2026 18:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9rf0TjVEL1TIhV2zmnqB12BrB3u9LfIq40DZmW3VxRht8Cj1a9ytgb5EuHOc",
       "news": [
         {
-          "title": "Fantasy Football Week 16 Start ‘Em, Sit ‘Em: Xavier Restrepo vs. Elic Ayomanor",
-          "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-16-start-em-sit-em-xavier-restrepo-vs-elic-ayomanor",
-          "source": "Sports Illustrated"
+          "title": "Emily Blunt’s Sci-Fi Epic Defies Mixed Reviews To Become One of 2026’s Most Popular Movies",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/emily-blunt-sci-fi-epic-140021571.html",
+          "source": "Yahoo"
         },
         {
-          "title": "Xavier Restrepo snags four passes in loss",
-          "url": "https://www.fantasypros.com/nfl/news/629561/xavier-restrepo-snags-four-passes-loss.php",
-          "source": "FantasyPros"
+          "title": "Digital Domain Releases 'Disclosure Day' Visualization Reel",
+          "url": "https://www.awn.com/news/digital-domain-releases-disclosure-day-visualization-reel",
+          "source": "Animation World Network"
         },
         {
-          "title": "Titans' Xavier Restrepo: Drops TD pass in Week 16 loss",
-          "url": "https://www.cbssports.com/fantasy/football/news/titans-xavier-restrepo-drops-td-pass-in-week-16-loss/",
+          "title": "On the run",
+          "url": "https://beforesandafters.com/2026/12/28/on-the-run/",
+          "source": "befores & afters"
+        }
+      ]
+    },
+    {
+      "keyword": "pacome dadiet",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Thu, 31 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT34uAvUYtxTUqwWLHRjzR71gG_S4jS6C-V1-OGC-dEbpTrpKUvu7IVceG5ZOg",
+      "news": [
+        {
+          "title": "Knicks' Pacome Dadiet: Gets starting nod Thursday",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/knicks-pacome-dadiet-gets-starting-nod-thursday/",
           "source": "CBS Sports"
+        },
+        {
+          "title": "Pacome Dadiet News: Gets starting nod Thursday",
+          "url": "https://www.rotowire.com/basketball/headlines/pacome-dadiet-news-gets-starting-nod-thursday-546564",
+          "source": "RotoWire"
+        },
+        {
+          "title": "Lakers vs. Pelicans Preview: Last game of the year",
+          "url": "https://www.silverscreenandroll.com/lakers-game-previews/130879/lakers-vs-pelicans-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-zion-williamson",
+          "source": "Silver Screen and Roll"
         }
       ]
     },
     {
-      "keyword": "best movies of 2026",
+      "keyword": "galaxy s27 ultra leaked cost",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Wed, 30 Dec 2026 18:10:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNClGyyU3GaP-NCEEH73K4qadE0XU85HPJPdnsN__9V-xK9wXMpcImPqrjPJM",
+      "pub_date": "Thu, 31 Dec 2026 18:10:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjsjrx_gCk0DA59MSebpxxFH1T_wnWHJPmKHEOxmqOadhqxMrTo5N_KL8Atew",
       "news": [
         {
-          "title": "‘The movie I needed most’: The best films of 2026",
-          "url": "https://www.washingtonpost.com/opinions/2026/12/30/six-writers-pick-best-films-2026/",
-          "source": "The Washington Post"
+          "title": "Galaxy S27 Ultra price leak reflects Samsung's willingness to sacrifice market share",
+          "url": "https://www.phonearena.com/news/samsung-galaxy-s27-plus-ultra-price_id185873",
+          "source": "PhoneArena"
         },
         {
-          "title": "10 best movies of 2026: What to watch as you ring in the New Year",
-          "url": "https://www.nbcchicago.com/news/local/10-best-movies-of-2026-what-to-watch-as-you-ring-in-the-new-year/4034451/",
-          "source": "NBC 5 Chicago"
+          "title": "Report: Samsung will unveil the Galaxy S27 series on February 17 - GSMArena.com news",
+          "url": "https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php",
+          "source": "GSMArena.com"
         },
         {
-          "title": "Film Technica: Our top picks for the best films of 2026",
-          "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-          "source": "Ars Technica"
+          "title": "Galaxy Unpacked date for Galaxy S27 series announcement leaks",
+          "url": "https://www.sammobile.com/news/galaxy-s27-unpacked-announcement-date-leaks/",
+          "source": "SamMobile"
         }
       ]
     },
     {
-      "keyword": "jesse jackson",
+      "keyword": "his and hers",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Wed, 30 Dec 2026 18:30:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtBRtMZgIR4UPzETG6VHQ-zjsh1dDmRKSJO0O-yqxRi-LKxsjeZYSJmHia0Sg",
+      "pub_date": "Thu, 31 Dec 2026 18:30:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxVdFys6hEo0ympBAyf6sBSBIPb4WOePJROoX8hoYO2b81hXK8gUoR40ZVvaI",
       "news": [
         {
-          "title": "A look back at the notable figures Chicago lost in 2026",
-          "url": "https://wgntv.com/news/chicago-news/a-look-back-at-the-notable-figures-chicago-lost-in-2026/",
-          "source": "WGN-TV"
+          "title": "Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials",
+          "url": "https://variety.com/2026/tv/news/netflix-his-hers-most-watched-tv-series-2026-1236986410/",
+          "source": "Variety"
         },
         {
-          "title": "Remembering notable Chicagoans who died in 2026",
-          "url": "https://www.chicagotribune.com/2026/12/28/notable-chicagoans-who-died-in-2026/",
-          "source": "Chicago Tribune"
+          "title": "Jon Bernthal's 6-Part Netflix Thriller Is Officially the Most-Watched TV Show of 2026",
+          "url": "https://www.cbr.com/his-hers-netflix-most-watched-tv-show-2026/",
+          "source": "Comic Book Resources"
         },
         {
-          "title": "Notable suburbanites and leaders from Illinois who died in 2026",
-          "url": "https://www.dailyherald.com/2026/12/29/notable-suburbanites-and-leaders-from-illinois-who-died-in-2026/",
-          "source": "Daily Herald"
+          "title": "The Most-Watched TV Shows Of 2026: Which Are Returning In 2027?",
+          "url": "https://geekvibesnation.com/most-watched-tv-shows-2026-returning-2027/",
+          "source": "Geek Vibes Nation"
         }
       ]
     },
     {
-      "keyword": "norman powell",
+      "keyword": "bryan cook",
       "traffic": 200,
       "traffic_label": "200+",
-      "pub_date": "Wed, 30 Dec 2026 18:30:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uEDVVKn-aLROD9uRYzSQMTa328887_Mfem80-R_gLXNISo_aoNR1jZfFLo8",
+      "pub_date": "Thu, 31 Dec 2026 18:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5YSBhjrOAgM5ehlfzxIxoSg2pt6YrGQVXoZjdohwObLNHR_L9HFRb_0mASE4",
       "news": [
         {
-          "title": "Norman Powell Nearly Had His Tracy McGrady Moment in Bulls' Crazy Finish with Hawks",
-          "url": "https://sports.yahoo.com/nba/articles/norman-powell-nearly-had-tracy-211456940.html",
+          "title": "Bengals' safety Cook being evaluated for concussion, questionable to return vs. Ravens",
+          "url": "https://www.wlwt.com/article/bengals-ravens-bryan-cook-injury-concussion/74825715",
+          "source": "WLWT"
+        },
+        {
+          "title": "Bengals DB Bryan Cook injured vs Ravens in NFL Week 17",
+          "url": "https://sports.yahoo.com/nfl/articles/bengals-db-bryan-cook-injured-015648081.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Bulls’ Norman Powell nearly recreated Tracy McGrady’s GOAT heat check in loss to Hawks",
-          "url": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-norman-powell-tracy-mcgrady-rally",
-          "source": "ClutchPoints"
-        },
-        {
-          "title": "Norman Powell scores the first bucket of the game",
-          "url": "https://www.nba.com/watch/video/norman-powell-scores-the-first-bucket-of-the-game-11",
-          "source": "NBA.com"
-        }
-      ]
-    },
-    {
-      "keyword": "france",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Wed, 30 Dec 2026 18:30:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO6vCO54TC7fMH8Z5gpQMBE6w8r0ZWfaXk8S6mDaJKADGBqZ_Ksjwb10wQDHI",
-      "news": [
-        {
-          "title": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
-          "source": "Le Monde.fr"
-        },
-        {
-          "title": "CNEWS grand reportage : résumé",
-          "url": "https://programmetv.ouest-france.fr/documentaire/societe/cnews-grand-reportage-m434956395/cnews-grand-reportage-c459177953/",
-          "source": "Programme TV Ouest-France"
-        },
-        {
-          "title": "France : la désindustrialisation et le coût de la dette nourrissent la crainte du déclassement",
-          "url": "https://tradersunion.com/fr/news/economic-data/show/4878214-france-deindustrialization-debt-cost-decline-fears/",
-          "source": "Traders Union"
-        }
-      ]
-    },
-    {
-      "keyword": "uab basketball",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Wed, 30 Dec 2026 18:30:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnTK4eFdPE1SvYEbvFwOHkLfEeQvcYAIDIiLh2O-A13r6dm0UAfdFBTQX-81M",
-      "news": [
-        {
-          "title": "Tulane vs UAB Prediction, Picks & Odds | 30 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/tulane-green-wave-vs-uab-blazers-prediction-odds-2026-12-30/",
-          "source": "Sportsgambler"
-        },
-        {
-          "title": "Tulane vs UAB Prediction 12/30/2026 Today’s College Basketball Picks",
-          "url": "https://pickdawgz.com/college-basketball-picks/tulane-vs-uab-prediction-12-30-2026-todays-college-basketball-picks/",
-          "source": "PickDawgz"
-        },
-        {
-          "title": "Tulane men's hoops looking to turn it on in American Conference play",
-          "url": "https://www.nola.com/sports/tulane/tulane-men-s-hoops-looking-to-turn-it-on-in-american-play/article_2274e1ad-00f7-475d-817c-b45816066499.html",
-          "source": "NOLA.com"
-        }
-      ]
-    },
-    {
-      "keyword": "arizona vs oklahoma st",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Wed, 30 Dec 2026 18:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMh8-DOS0DdPZu54BoIeqXkKjSQxn3u1VqUReBatfgBBm4U_SgNCDByapsqwA",
-      "news": [
-        {
-          "title": "How to Watch Oklahoma State Cowgirls Basketball vs. Arizona: Time, TV Channel, Projected Lineup",
-          "url": "https://www.si.com/college/oklahomastate/basketball/how-to-watch-oklahoma-state-cowgirls-basketball-vs-arizona-time-tv-channel-projected-lineup",
+          "title": "Bengals Star Defender Dealing With New Injury, Questionable to Come Back in Raven's Game",
+          "url": "https://www.si.com/nfl/bengals/onsi/bengals-star-defender-dealing-with-new-injury-questionable-to-come-back-in-raven-s-game-01mb7gfjrmdf",
           "source": "Sports Illustrated"
+        }
+      ]
+    },
+    {
+      "keyword": "miami vice",
+      "traffic": 200,
+      "traffic_label": "200+",
+      "pub_date": "Thu, 31 Dec 2026 18:20:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKqUrBfzauRFjX7q5c_S5f8_NcKKrELt3WxIiZoywjq1gg0jTtA8Mg6kBkz04",
+      "news": [
+        {
+          "title": "Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set",
+          "url": "https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html",
+          "source": "The New York Times"
         },
         {
-          "title": "Arizona Falls at Oklahoma State, 89-74",
-          "url": "https://arizonawildcats.com/news/2026/12/30/womens-basketball-arizona-falls-at-oklahoma-state-89-74",
-          "source": "University of Arizona Athletics"
+          "title": "‘Like royalty’: Key feature of best-ever holiday",
+          "url": "https://www.news.com.au/technology/motoring/on-the-road/driving-ferraris-new-849-testarossa/news-story/d325ce356c0eb9e36a4cb6f4e41fef07",
+          "source": "News.com.au"
         },
         {
-          "title": "Oklahoma St women's Basketball",
-          "url": "https://www.corsicanadailysun.com/sports/national_sports/oklahoma-st-womens-basketball/image_0cd0fc2f-5e7a-5d12-a1dd-8322cf694db5.html",
-          "source": "Corsicana Daily Sun"
+          "title": "Miami Vice: The Director’s Final Cut (4K UHD Review)",
+          "url": "https://thedigitalbits.com/reviews/item/miami-vice-the-director-s-final-cut-4k-uhd-review",
+          "source": "The Digital Bits"
         }
       ]
     }

@@ -1,0 +1,26 @@
+{
+ "date": "2027-01-01",
+ "candidates": [
+  {
+   "id": "1555f360f0",
+   "title": "Valentine's Day",
+   "query": "valentines gift",
+   "score": 44,
+   "rank": 1
+  },
+  {
+   "id": "11df01f11a",
+   "title": "tom holland",
+   "query": "tom holland",
+   "score": 42,
+   "rank": 2
+  },
+  {
+   "id": "ad5335af58",
+   "title": "emily blunt",
+   "query": "emily blunt",
+   "score": 39,
+   "rank": 3
+  }
+ ]
+}

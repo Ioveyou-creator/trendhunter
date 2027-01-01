@@ -1,6 +1,6 @@
 {
   "source": "events",
-  "fetched_at": "2026-12-31T02:58:43+00:00",
+  "fetched_at": "2027-01-01T02:57:50+00:00",
   "ok": true,
   "error": null,
   "count": 1,
@@ -9,7 +9,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 45,
+      "days_left": 44,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -24,5 +24,5 @@
       "kind": "yearly"
     }
   ],
-  "today": "2026-12-31"
+  "today": "2027-01-01"
 }
