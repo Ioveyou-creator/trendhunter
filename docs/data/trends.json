@@ -1,247 +1,247 @@
 {
   "source": "google_trends",
-  "fetched_at": "2027-01-01T02:46:25+00:00",
+  "fetched_at": "2027-01-02T02:42:45+00:00",
   "ok": true,
   "error": null,
   "count": 10,
   "items": [
     {
-      "keyword": "colman domingo",
-      "traffic": 10000,
-      "traffic_label": "10000+",
-      "pub_date": "Thu, 31 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJdAkukV6j7Q_QG02LXzn_guN_Bob-WrI6Nh5ZyAptZZA7bFE7pr6d6zM9pzE",
+      "keyword": "rockets",
+      "traffic": 5000,
+      "traffic_label": "5000+",
+      "pub_date": "Fri, 1 Jan 2027 18:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7eIs-Qq4Mj6oHFisqn-uuKwYThT4-o7ln9hsRrE2Q-af5HH2XqpCOlvUj-iM",
       "news": [
         {
-          "title": "Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died",
-          "url": "https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Actor Terri White Has Died at 78",
-          "url": "https://playbill.com/article/actor-terri-white-has-died-at-78",
-          "source": "Playbill"
-        },
-        {
-          "title": "Terri White, the Follies star who married on a Broadway stage, dies at 78",
-          "url": "https://www.flickermagazine.art/post/terri-white-follies-broadway-star-dies-78",
-          "source": "Flicker Magazine"
-        }
-      ]
-    },
-    {
-      "keyword": "tom holland",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Thu, 31 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKCs4K-L3BqUzkU4ySX9IHi37u2XyOl6ZLs5J3qMqvlBIOp6IpufEn2dHcQ1E",
-      "news": [
-        {
-          "title": "Tom Holland Drops His Towel in Steamy Bathhouse Scene as Spider-Man Extended Cut Hits Netflix",
-          "url": "https://people.com/tom-holland-drops-towel-in-spider-man-brand-new-day-extended-cut-12434401",
-          "source": "People.com"
-        },
-        {
-          "title": "Everything New In The ‘Spider-Man: Brand New Day’ Extended Cut On Netflix",
-          "url": "https://www.forbes.com/sites/monicamercuri/2026/12/29/everything-new-in-the-spider-man-brand-new-day-extended-cut-on-netflix/",
-          "source": "Forbes"
-        },
-        {
-          "title": "Tom Holland wears tight black briefs in leaked 'Spider-Man' video",
-          "url": "https://www.out.com/celebs/tom-holland-spider-man-bathhouse",
-          "source": "Out Magazine"
-        }
-      ]
-    },
-    {
-      "keyword": "tee higgins",
-      "traffic": 2000,
-      "traffic_label": "2000+",
-      "pub_date": "Thu, 31 Dec 2026 18:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFPVhpTzhFwFnnWTAcYjHZWfeDjwT-Kd4F7x3jaOaH51Ql2yIwxzYjYKJfdr4",
-      "news": [
-        {
-          "title": "12 Numbers Of Note From Seahawks’ Week 16 Win Over Rams",
-          "url": "https://www.seahawks.com/news/12-numbers-of-note-from-the-seahawks-week-16-win-over-the-rams-x2246",
-          "source": "Seattle Seahawks"
-        },
-        {
-          "title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
-          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
-          "source": "ESPN"
-        },
-        {
-          "title": "Seahawks all-pro says team felt ‘disrespected’ by controversial Sean McVay call in Rams loss",
-          "url": "https://sports.yahoo.com/nfl/articles/seahawks-pro-says-team-felt-002316166.html",
+          "title": "Rockets bring in New Year versus Mavericks",
+          "url": "https://sports.yahoo.com/nba/articles/rockets-bring-versus-mavericks-230000365.html",
           "source": "Yahoo Sports"
+        },
+        {
+          "title": "Mavericks vs Rockets Preview and Injury Update: You, yes you, are suiting up versus Houston",
+          "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/65161/mavericks-vs-rockets-preview-start-time-tv-stream-injury-report-how-to-watch",
+          "source": "Mavs Moneyball"
+        },
+        {
+          "title": "Mavericks vs Rockets Prediction, Pick, NBA Odds for Friday, January 1",
+          "url": "https://www.actionnetwork.com/nba/dallas-mavericks-vs-houston-rockets-prediction-pick-odds-nba-friday-january-1",
+          "source": "Action Network"
         }
       ]
     },
     {
-      "keyword": "new york times",
+      "keyword": "the hunger games",
+      "traffic": 2000,
+      "traffic_label": "2000+",
+      "pub_date": "Fri, 1 Jan 2027 18:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDFGL7RGCOvvYhHOCN1DBY1B73eEEyERUQH8UsqdU0ep4klol4kadE_39esBU",
+      "news": [
+        {
+          "title": "The Hunger Games: Sunrise on the Reaping 4K Blu-ray",
+          "url": "https://www.blu-ray.com/news/?id=39520",
+          "source": "Blu-ray.com"
+        },
+        {
+          "title": "‘The Hunger Games: Sunrise on the Reaping’ Says Goodbye to 2K Theaters",
+          "url": "https://www.imdb.com/news/ni66172208/?ref_=nmnw_art_perm",
+          "source": "IMDb"
+        },
+        {
+          "title": "‘The Hunger Games: Sunrise on the Reaping’ Comes to Streaming",
+          "url": "https://www.mensjournal.com/news/the-hunger-games-sunrise-on-the-reaping-comes-to-streaming",
+          "source": "Men's Journal"
+        }
+      ]
+    },
+    {
+      "keyword": "bradley cooper",
       "traffic": 1000,
       "traffic_label": "1000+",
-      "pub_date": "Thu, 31 Dec 2026 18:30:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6E0DYruKdUp-9mNDN3KHs_SZuHNZfTiH1PayyuXg9-tLv7DaG5HtfmehJpRc",
+      "pub_date": "Fri, 1 Jan 2027 18:20:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi1ja3niuQ93F_81ijhSl0dER6Y1CbVUvZHqMSl-Voi27mrPS8Z7WFCm2yEs8",
       "news": [
         {
-          "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-          "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-          "source": "The New York Times"
+          "title": "Danny McBride’s G.I. Joe Reboot Villain Seemingly Confirmed In New Casting Report",
+          "url": "https://screenrant.com/danny-mcbride-gi-joe-reboot-villain-cobra-casting-report/",
+          "source": "ScreenRant"
         },
         {
-          "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike",
-          "url": "https://www.freep.com/story/money/cars/2026/12/31/trump-canada-auto-tariff-hike-draws-industry-democrat-criticism/93443121007/",
-          "source": "Detroit Free Press"
+          "title": "Bradley Cooper's G.I. Joe Reboot Will Bring Back An Iconic Franchise Villain",
+          "url": "https://www.slashfilm.com/2360757/bradley-cooper-gi-joe-reboot-villain-cobra/",
+          "source": "SlashFilm"
         },
         {
-          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-          "source": "NPR"
+          "title": "Danny McBride’s G.I. JOE Movie Eyes More Big-Name Stars and a New Cobra Commander",
+          "url": "https://geektyrant.com/news/danny-mcbrides-gi-joe-movie-eyes-more-big-name-stars-and-a-new-cobra-commander",
+          "source": "GeekTyrant"
         }
       ]
     },
     {
-      "keyword": "emily blunt",
+      "keyword": "bad monkey season 2",
       "traffic": 1000,
       "traffic_label": "1000+",
-      "pub_date": "Thu, 31 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9rf0TjVEL1TIhV2zmnqB12BrB3u9LfIq40DZmW3VxRht8Cj1a9ytgb5EuHOc",
+      "pub_date": "Fri, 1 Jan 2027 18:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_XQFI-wFQvuMjgY-pfyE0xYS1BxuE6QUfCfR0RAZ2Mi1xYlRjFm5lpItC1Cs",
       "news": [
         {
-          "title": "Emily Blunt’s Sci-Fi Epic Defies Mixed Reviews To Become One of 2026’s Most Popular Movies",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/emily-blunt-sci-fi-epic-140021571.html",
-          "source": "Yahoo"
+          "title": "Bad Monkey Star Vince Vaughn And EP Break Down How This Week's Heartbreaking Twist Will Affect Yancy",
+          "url": "https://www.tvline.com/2360363/bad-monkey-season-2-episode-5-jim-death-vince-vaughn-interview/",
+          "source": "TVLine"
         },
         {
-          "title": "Digital Domain Releases 'Disclosure Day' Visualization Reel",
-          "url": "https://www.awn.com/news/digital-domain-releases-disclosure-day-visualization-reel",
-          "source": "Animation World Network"
+          "title": "‘Bad Monkey’ Season 2 Episode 5 Recap & Ending Explained: Who Did Ya-Ya Warn Yancy About?",
+          "url": "https://www.imdb.com/news/ni66172692/?ref_=int_nwr_1",
+          "source": "IMDb"
         },
         {
-          "title": "On the run",
-          "url": "https://beforesandafters.com/2026/12/28/on-the-run/",
-          "source": "befores & afters"
+          "title": "Bad Monkey season 2 on Apple TV: Episode release schedule and times by country",
+          "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/362530-bad-monkey-season-2-on-apple-tv-episode-release-schedule-and-times-by-country",
+          "source": "Sortir à Paris"
         }
       ]
     },
     {
-      "keyword": "pacome dadiet",
+      "keyword": "shiloh hill",
+      "traffic": 1000,
+      "traffic_label": "1000+",
+      "pub_date": "Fri, 1 Jan 2027 17:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRztCgXTWZv_5MJlaq9F4bgiwsEEimX4MPw4gf8KsYdnYlJjscWe60hAT_CZ5U",
+      "news": [
+        {
+          "title": "Shiloh Hill makes his SmackDown debut against Kit Wilson",
+          "url": "https://www.wwe.com/shows/smackdown/2027-01-01/shiloh-hill-kit-wilson",
+          "source": "WWE"
+        },
+        {
+          "title": "WWE SmackDown Live Updates, Results and Highlights From 2027 Debut",
+          "url": "https://bleacherreport.com/liveblogs/25551956-wwe-smackdown-live-updates-results-and-highlights-2027-debut",
+          "source": "Bleacher Report"
+        },
+        {
+          "title": "WWE's Breakout Star of 2027",
+          "url": "https://www.thesportster.com/wwe-shiloh-hill-breakout-star-2027/",
+          "source": "TheSportster"
+        }
+      ]
+    },
+    {
+      "keyword": "scarlett johansson thriller streaming free",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Thu, 31 Dec 2026 18:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT34uAvUYtxTUqwWLHRjzR71gG_S4jS6C-V1-OGC-dEbpTrpKUvu7IVceG5ZOg",
+      "pub_date": "Fri, 1 Jan 2027 18:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUJRHMTAVEcSzntkVEwjjriCl6RUsqxHfn3HvVZaRa4osStRUd0InvOKCINQk",
       "news": [
         {
-          "title": "Knicks' Pacome Dadiet: Gets starting nod Thursday",
-          "url": "https://www.cbssports.com/fantasy/basketball/news/knicks-pacome-dadiet-gets-starting-nod-thursday/",
-          "source": "CBS Sports"
+          "title": "Scarlett Johansson's (Very) R-Rated 108-Minute Sci-Fi Thriller Is Officially Streaming Free",
+          "url": "https://movieweb.com/under-the-skin-scarlett-johansson-stream-free-january-2027/",
+          "source": "MovieWeb"
         },
         {
-          "title": "Pacome Dadiet News: Gets starting nod Thursday",
-          "url": "https://www.rotowire.com/basketball/headlines/pacome-dadiet-news-gets-starting-nod-thursday-546564",
-          "source": "RotoWire"
+          "title": "Scarlett Johansson's Hard R-Rated 108-Minute Sci-Fi Thriller Is Free To Stream Again",
+          "url": "https://screenrant.com/scarlett-johansson-under-the-skin-movie-stream-free/",
+          "source": "ScreenRant"
         },
         {
-          "title": "Lakers vs. Pelicans Preview: Last game of the year",
-          "url": "https://www.silverscreenandroll.com/lakers-game-previews/130879/lakers-vs-pelicans-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-zion-williamson",
-          "source": "Silver Screen and Roll"
+          "title": "Scarlett Johansson’s (Very) R-Rated Sci-Fi Thriller Officially Hits Free Streaming",
+          "url": "https://collider.com/scarlett-johansson-under-the-skin-streaming-tubi-december-2026/",
+          "source": "Collider"
         }
       ]
     },
     {
-      "keyword": "galaxy s27 ultra leaked cost",
+      "keyword": "ben stiller",
       "traffic": 500,
       "traffic_label": "500+",
-      "pub_date": "Thu, 31 Dec 2026 18:10:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjsjrx_gCk0DA59MSebpxxFH1T_wnWHJPmKHEOxmqOadhqxMrTo5N_KL8Atew",
+      "pub_date": "Fri, 1 Jan 2027 18:00:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUVLjvU-NlDnkQi6H7U4fcQ8gY0bmIGt78IY2FQ_fGEWaZ7C1M2BRhOJmhILQ",
       "news": [
         {
-          "title": "Galaxy S27 Ultra price leak reflects Samsung's willingness to sacrifice market share",
-          "url": "https://www.phonearena.com/news/samsung-galaxy-s27-plus-ultra-price_id185873",
-          "source": "PhoneArena"
+          "title": "Ben Stiller to ‘forget’ Knicks’ ugly Suns loss in reflective New Year’s post",
+          "url": "https://sports.yahoo.com/nba/articles/ben-stiller-forget-knicks-ugly-125225053.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Report: Samsung will unveil the Galaxy S27 series on February 17 - GSMArena.com news",
-          "url": "https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php",
-          "source": "GSMArena.com"
+          "title": "Ben Stiller chooses to ‘forget’ Knicks’ blowout loss to end 2026",
+          "url": "https://www.hitc.com/ben-stiller-chooses-to-forget-knicks-blowout-loss-to-end-2026/",
+          "source": "HITC"
         },
         {
-          "title": "Galaxy Unpacked date for Galaxy S27 series announcement leaks",
-          "url": "https://www.sammobile.com/news/galaxy-s27-unpacked-announcement-date-leaks/",
-          "source": "SamMobile"
+          "title": "Ben Stiller Shrugs Off Knicks Loss and Celebrates 2026 Title",
+          "url": "https://beritajejaring.co.id/en/ben-stiller-knicks-loss-championship",
+          "source": "BeritaJejaring.co.id"
         }
       ]
     },
     {
-      "keyword": "his and hers",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Thu, 31 Dec 2026 18:30:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxVdFys6hEo0ympBAyf6sBSBIPb4WOePJROoX8hoYO2b81hXK8gUoR40ZVvaI",
+      "keyword": "park bo young",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Fri, 1 Jan 2027 17:50:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHbZVxxflGnQ7LFwphP3woNR4GHMK9_pz0-2zQTVgEEx6cFl3YdcfvAn75o-s",
       "news": [
         {
-          "title": "Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials",
-          "url": "https://variety.com/2026/tv/news/netflix-his-hers-most-watched-tv-series-2026-1236986410/",
-          "source": "Variety"
+          "title": "Park Bo Young and Gong Myung reportedly dating as Dispatch reveals 2027's first celebrity couple",
+          "url": "https://www.allkpop.com/article/2027/01/park-bo-young-and-gong-myung-reportedly-dating-as-dispatch-reveals-2027s-first-celebrity-couple",
+          "source": "allkpop"
         },
         {
-          "title": "Jon Bernthal's 6-Part Netflix Thriller Is Officially the Most-Watched TV Show of 2026",
-          "url": "https://www.cbr.com/his-hers-netflix-most-watched-tv-show-2026/",
+          "title": "Park Boyoung and Gong Myoung reportedly date as old Kim Hie-won rumor resurfaces",
+          "url": "https://biz.chosun.com/en/en-entertainment/2027/01/02/XY6AZPZQBFENLDYKQDFTIOMLSM/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "Park Bo-young and Gong Myung — 2027’s First Celebrity Couple Rumor",
+          "url": "https://en.koreadaily.com/park-bo-young-and-gong-myung-dating-rumor/",
+          "source": "The Korea Daily"
+        }
+      ]
+    },
+    {
+      "keyword": "سعید جلیلی",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Fri, 1 Jan 2027 17:50:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXzbK3vfmVni-sL9dsZkgxmEtVS_DP6HStMu-oqU95NJOZkLD0l99R45G5Ngg",
+      "news": [
+        {
+          "title": "زنده حملات آمریکا و اسرائیل به ایران؛ سعید جلیلی کشته شد",
+          "url": "https://www.bbc.com/persian/live/cqkggrwr54nwt",
+          "source": "BBC"
+        },
+        {
+          "title": "رسانه‌های ایران: سعید جلیلی در حملات آمریکا و اسرائیل کشته شد",
+          "url": "https://www.iranintl.com/202701025079",
+          "source": "Iran International"
+        },
+        {
+          "title": "از جانبازی در دفاع مقدس تا حضور در شورای عالی امنیت ملی؛ مروری بر زندگی و سوابق شهید سعید جلیلی",
+          "url": "https://snn.ir/fa/news/1514795/%D8%A7%D8%B2-%D8%AC%D8%A7%D9%86%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%AF%D9%81%D8%A7%D8%B9-%D9%85%D9%82%D8%AF%D8%B3-%D8%AA%D8%A7-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%D8%B4%D9%88%D8%B1%D8%A7%DB%8C-%D8%B9%D8%A7%D9%84%DB%8C-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D9%85%D9%84%DB%8C-%D9%85%D8%B1%D9%88%D8%B1%DB%8C-%D8%A8%D8%B1-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D9%88-%D8%B3%D9%88%D8%A7%D8%A8%D9%82-%D8%B4%D9%87%DB%8C%D8%AF-%D8%B3%D8%B9%DB%8C%D8%AF-%D8%AC%D9%84%DB%8C%D9%84%DB%8C",
+          "source": "خبرگزاری دانشجو | SNN.IR"
+        }
+      ]
+    },
+    {
+      "keyword": "severance",
+      "traffic": 500,
+      "traffic_label": "500+",
+      "pub_date": "Fri, 1 Jan 2027 17:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNB-yzSTudeq0P7U0i52tccbpYz3AqPTLgP---zaNqSKcRu3wMSgQUHMdQGE0",
+      "news": [
+        {
+          "title": "Apple TV's 4-Season Sitcom Is Officially 2026's Most-Watched Comedy After a 3-Year Hiatus",
+          "url": "https://www.cbr.com/apple-tv-ted-lasso-officially-2026-most-watched-comedy/",
           "source": "Comic Book Resources"
         },
         {
-          "title": "The Most-Watched TV Shows Of 2026: Which Are Returning In 2027?",
-          "url": "https://geekvibesnation.com/most-watched-tv-shows-2026-returning-2027/",
-          "source": "Geek Vibes Nation"
-        }
-      ]
-    },
-    {
-      "keyword": "bryan cook",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Thu, 31 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5YSBhjrOAgM5ehlfzxIxoSg2pt6YrGQVXoZjdohwObLNHR_L9HFRb_0mASE4",
-      "news": [
-        {
-          "title": "Bengals' safety Cook being evaluated for concussion, questionable to return vs. Ravens",
-          "url": "https://www.wlwt.com/article/bengals-ravens-bryan-cook-injury-concussion/74825715",
-          "source": "WLWT"
+          "title": "'Severance' & 'Slow Horses' Are Good, But Apple's 2-Part Crime Thriller Is One of 2026's Biggest Shows",
+          "url": "https://movieweb.com/your-friends-and-neighbors-stream-apple-january-2026/",
+          "source": "MovieWeb"
         },
         {
-          "title": "Bengals DB Bryan Cook injured vs Ravens in NFL Week 17",
-          "url": "https://sports.yahoo.com/nfl/articles/bengals-db-bryan-cook-injured-015648081.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Bengals Star Defender Dealing With New Injury, Questionable to Come Back in Raven's Game",
-          "url": "https://www.si.com/nfl/bengals/onsi/bengals-star-defender-dealing-with-new-injury-questionable-to-come-back-in-raven-s-game-01mb7gfjrmdf",
-          "source": "Sports Illustrated"
-        }
-      ]
-    },
-    {
-      "keyword": "miami vice",
-      "traffic": 200,
-      "traffic_label": "200+",
-      "pub_date": "Thu, 31 Dec 2026 18:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKqUrBfzauRFjX7q5c_S5f8_NcKKrELt3WxIiZoywjq1gg0jTtA8Mg6kBkz04",
-      "news": [
-        {
-          "title": "Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set",
-          "url": "https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "‘Like royalty’: Key feature of best-ever holiday",
-          "url": "https://www.news.com.au/technology/motoring/on-the-road/driving-ferraris-new-849-testarossa/news-story/d325ce356c0eb9e36a4cb6f4e41fef07",
-          "source": "News.com.au"
-        },
-        {
-          "title": "Miami Vice: The Director’s Final Cut (4K UHD Review)",
-          "url": "https://thedigitalbits.com/reviews/item/miami-vice-the-director-s-final-cut-4k-uhd-review",
-          "source": "The Digital Bits"
+          "title": "5 Best New Apple TV Series To Binge-Watch This Week (Dec 28–Jan 1)",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/5-best-apple-tv-series-013021138.html",
+          "source": "Yahoo"
         }
       ]
     }

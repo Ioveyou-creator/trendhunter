@@ -1,23 +1,23 @@
 {
-  "generated_at": "2027-01-01T02:57:50+00:00",
+  "generated_at": "2027-01-02T02:54:07+00:00",
   "sources": {
     "google_trends": {
       "ok": true,
       "count": 10,
       "error": null,
-      "fetched_at": "2027-01-01T02:46:25+00:00"
+      "fetched_at": "2027-01-02T02:42:45+00:00"
     },
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 429, r/INEEEEDIT: HTTP 404, r/PokemonTCG: HTTP 429, r/pkmntcgcollections: HTTP 404, r/funkopop: HTTP 404, r/lego: HTTP 429, r/Sneakers: HTTP 404, r/kpop: HTTP 429, r/kpopthoughts: HTTP 404, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 429, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 429",
-      "fetched_at": "2027-01-01T02:57:50+00:00"
+      "error": "모든 서브레딧 실패: r/shutupandtakemymoney: HTTP 404, r/BuyItForLife: HTTP 404, r/INEEEEDIT: HTTP 429, r/PokemonTCG: HTTP 404, r/pkmntcgcollections: HTTP 429, r/funkopop: HTTP 404, r/lego: HTTP 404, r/Sneakers: HTTP 429, r/kpop: HTTP 404, r/kpopthoughts: HTTP 429, r/AsianBeauty: HTTP 404, r/SkincareAddiction: HTTP 404, r/gaming: HTTP 404, r/NintendoSwitch: HTTP 404",
+      "fetched_at": "2027-01-02T02:54:07+00:00"
     },
     "events": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2027-01-01T02:57:50+00:00"
+      "fetched_at": "2027-01-02T02:54:07+00:00"
     }
   },
   "candidates": [
@@ -27,7 +27,7 @@
       "category": "season",
       "score": 44,
       "reasons": [
-        "이벤트 D-44 (2027-02-14), 준비 예정"
+        "이벤트 D-43 (2027-02-14), 준비 예정"
       ],
       "sources": [
         "events"
@@ -41,7 +41,7 @@
       ],
       "event": {
         "date": "2027-02-14",
-        "days_left": 44,
+        "days_left": 43,
         "prep_by": "2027-01-24",
         "status": "upcoming"
       },
@@ -60,51 +60,8 @@
       }
     },
     {
-      "title": "tom holland",
-      "query": "tom holland",
-      "category": "trend",
-      "score": 42,
-      "reasons": [
-        "미국 검색 급상승 2000+",
-        "상품 신호: 출시"
-      ],
-      "sources": [
-        "google_trends"
-      ],
-      "evidence": [
-        {
-          "source": "google_trends",
-          "text": "tom holland (2000+)",
-          "url": ""
-        },
-        {
-          "source": "news",
-          "text": "Tom Holland Drops His Towel in Steamy Bathhouse Scene as Spider-Man Extended Cut Hits Netflix",
-          "url": "https://people.com/tom-holland-drops-towel-in-spider-man-brand-new-day-extended-cut-12434401"
-        },
-        {
-          "source": "news",
-          "text": "Everything New In The ‘Spider-Man: Brand New Day’ Extended Cut On Netflix",
-          "url": "https://www.forbes.com/sites/monicamercuri/2026/12/29/everything-new-in-the-spider-man-brand-new-day-extended-cut-on-netflix/"
-        }
-      ],
-      "id": "11df01f11a",
-      "category_label": "검색 급상승",
-      "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tom+holland&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tom+holland",
-        "naver": "https://search.shopping.naver.com/search/all?query=tom+holland"
-      },
-      "trend": {
-        "status": "new",
-        "prev_rank": null,
-        "rank_change": 0,
-        "streak": 1
-      }
-    },
-    {
-      "title": "emily blunt",
-      "query": "emily blunt",
+      "title": "bad monkey season 2",
+      "query": "bad monkey season 2",
       "category": "trend",
       "score": 39,
       "reasons": [
@@ -117,26 +74,26 @@
       "evidence": [
         {
           "source": "google_trends",
-          "text": "emily blunt (1000+)",
+          "text": "bad monkey season 2 (1000+)",
           "url": ""
         },
         {
           "source": "news",
-          "text": "Emily Blunt’s Sci-Fi Epic Defies Mixed Reviews To Become One of 2026’s Most Popular Movies",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/emily-blunt-sci-fi-epic-140021571.html"
+          "text": "Bad Monkey Star Vince Vaughn And EP Break Down How This Week's Heartbreaking Twist Will Affect Yancy",
+          "url": "https://www.tvline.com/2360363/bad-monkey-season-2-episode-5-jim-death-vince-vaughn-interview/"
         },
         {
           "source": "news",
-          "text": "Digital Domain Releases 'Disclosure Day' Visualization Reel",
-          "url": "https://www.awn.com/news/digital-domain-releases-disclosure-day-visualization-reel"
+          "text": "‘Bad Monkey’ Season 2 Episode 5 Recap & Ending Explained: Who Did Ya-Ya Warn Yancy About?",
+          "url": "https://www.imdb.com/news/ni66172692/?ref_=int_nwr_1"
         }
       ],
-      "id": "ad5335af58",
+      "id": "fe24d80ad6",
       "category_label": "검색 급상승",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=emily+blunt&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=emily+blunt",
-        "naver": "https://search.shopping.naver.com/search/all?query=emily+blunt"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=bad+monkey+season+2&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=bad+monkey+season+2",
+        "naver": "https://search.shopping.naver.com/search/all?query=bad+monkey+season+2"
       },
       "trend": {
         "status": "new",
@@ -151,7 +108,7 @@
       "name": "Valentine's Day",
       "category": "season",
       "date": "2027-02-14",
-      "days_left": 44,
+      "days_left": 43,
       "prep_by": "2027-01-24",
       "lead_days": 21,
       "status": "upcoming",
@@ -168,98 +125,107 @@
   ],
   "other_trends": [
     {
-      "keyword": "colman domingo",
-      "traffic_label": "10000+",
+      "keyword": "rockets",
+      "traffic_label": "5000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=colman+domingo&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=colman+domingo",
-        "naver": "https://search.shopping.naver.com/search/all?query=colman+domingo"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=rockets&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=rockets",
+        "naver": "https://search.shopping.naver.com/search/all?query=rockets"
       }
     },
     {
-      "keyword": "tee higgins",
+      "keyword": "the hunger games",
       "traffic_label": "2000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=tee+higgins&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=tee+higgins",
-        "naver": "https://search.shopping.naver.com/search/all?query=tee+higgins"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=the+hunger+games&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=the+hunger+games",
+        "naver": "https://search.shopping.naver.com/search/all?query=the+hunger+games"
       }
     },
     {
-      "keyword": "new york times",
+      "keyword": "bradley cooper",
       "traffic_label": "1000+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=new+york+times&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=new+york+times",
-        "naver": "https://search.shopping.naver.com/search/all?query=new+york+times"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=bradley+cooper&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=bradley+cooper",
+        "naver": "https://search.shopping.naver.com/search/all?query=bradley+cooper"
       }
     },
     {
-      "keyword": "pacome dadiet",
+      "keyword": "shiloh hill",
+      "traffic_label": "1000+",
+      "links": {
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=shiloh+hill&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=shiloh+hill",
+        "naver": "https://search.shopping.naver.com/search/all?query=shiloh+hill"
+      }
+    },
+    {
+      "keyword": "scarlett johansson thriller streaming free",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=pacome+dadiet&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=pacome+dadiet",
-        "naver": "https://search.shopping.naver.com/search/all?query=pacome+dadiet"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=scarlett+johansson+thriller+streaming+free&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=scarlett+johansson+thriller+streaming+free",
+        "naver": "https://search.shopping.naver.com/search/all?query=scarlett+johansson+thriller+streaming+free"
       }
     },
     {
-      "keyword": "galaxy s27 ultra leaked cost",
+      "keyword": "ben stiller",
       "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=galaxy+s27+ultra+leaked+cost&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=galaxy+s27+ultra+leaked+cost",
-        "naver": "https://search.shopping.naver.com/search/all?query=galaxy+s27+ultra+leaked+cost"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=ben+stiller&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=ben+stiller",
+        "naver": "https://search.shopping.naver.com/search/all?query=ben+stiller"
       }
     },
     {
-      "keyword": "his and hers",
-      "traffic_label": "200+",
+      "keyword": "park bo young",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=his+and+hers&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=his+and+hers",
-        "naver": "https://search.shopping.naver.com/search/all?query=his+and+hers"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=park+bo+young&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=park+bo+young",
+        "naver": "https://search.shopping.naver.com/search/all?query=park+bo+young"
       }
     },
     {
-      "keyword": "bryan cook",
-      "traffic_label": "200+",
+      "keyword": "سعید جلیلی",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=bryan+cook&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=bryan+cook",
-        "naver": "https://search.shopping.naver.com/search/all?query=bryan+cook"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=%D8%B3%D8%B9%DB%8C%D8%AF+%D8%AC%D9%84%DB%8C%D9%84%DB%8C&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=%D8%B3%D8%B9%DB%8C%D8%AF+%D8%AC%D9%84%DB%8C%D9%84%DB%8C",
+        "naver": "https://search.shopping.naver.com/search/all?query=%D8%B3%D8%B9%DB%8C%D8%AF+%D8%AC%D9%84%DB%8C%D9%84%DB%8C"
       }
     },
     {
-      "keyword": "miami vice",
-      "traffic_label": "200+",
+      "keyword": "severance",
+      "traffic_label": "500+",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=miami+vice&LH_Sold=1&LH_Complete=1&_sop=13",
-        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=miami+vice",
-        "naver": "https://search.shopping.naver.com/search/all?query=miami+vice"
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=severance&LH_Sold=1&LH_Complete=1&_sop=13",
+        "ebay_active": "https://www.ebay.com/sch/i.html?_nkw=severance",
+        "naver": "https://search.shopping.naver.com/search/all?query=severance"
       }
     }
   ],
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "dropped": [
     {
-      "id": "d42dd92cfb",
-      "title": "2027 movies",
-      "query": "2027 movies",
-      "score": 37,
+      "id": "11df01f11a",
+      "title": "tom holland",
+      "query": "tom holland",
+      "score": 42,
       "rank": 2
     },
     {
-      "id": "450a5246a4",
-      "title": "xavier restrepo",
-      "query": "xavier restrepo",
-      "score": 37,
+      "id": "ad5335af58",
+      "title": "emily blunt",
+      "query": "emily blunt",
+      "score": 39,
       "rank": 3
     }
   ],
   "history": {
-    "date": "2027-01-01",
-    "previous_date": "2026-12-31",
-    "new_count": 2
+    "date": "2027-01-02",
+    "previous_date": "2027-01-01",
+    "new_count": 1
   }
 }
